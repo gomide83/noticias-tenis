@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "Blumenau Open, de 14 a 20 de dezembro, fecha a temporada de challengers no Brasil",
+  "resumo": "O Blumenau Open vai encerrar a temporada de torneios challenger no Brasil em 2026. A competição acontece de 14 a 20 de dezembro, no Tabajara Tênis Clube, em Blumenau (SC). O torneio distribui US$ 63 mil em premiação e dá 50 pontos no ranking ao campeão.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/blumenau-open-fecha-a-temporada-de-challengers-no-brasil-em-2026.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T22:20:55Z",
+  "criadoEm": "2026-11-28T22:36:28Z",
+  "idsRobo": [
+   "c37a62780fca5899"
+  ],
+  "id": "n-c37a62780fca5899"
+ },
+ {
+  "titulo": "Alphaville recebe torneio M25 e abre espaço para a nova geração brasileira",
+  "resumo": "Barueri (SP) recebe, a partir desta segunda-feira, um torneio internacional masculino da categoria M25. A competição é vista como uma grande oportunidade para jovens brasileiros subirem no ranking no fim do ano. Para vários deles, também é a chance de conquistar o primeiro título profissional da carreira.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/alphaville-sedia-m25-e-da-oportunidade-para-a-nova-geracao.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T22:19:05Z",
+  "criadoEm": "2026-11-28T22:36:28Z",
+  "idsRobo": [
+   "ead809207cba3da6"
+  ],
+  "id": "n-ead809207cba3da6"
+ },
+ {
   "titulo": "Hewitt apresenta teoria \"estranha\" para seu sucesso contra Pete Sampras",
   "resumo": "Lleyton Hewitt encerrou a carreira com vantagem de 5 a 4 no confronto direto com Pete Sampras, mesmo tendo perdido três dos quatro primeiros jogos contra o americano. O australiano sugeriu uma teoria curiosa para explicar por que se saiu tão bem diante do rival.",
   "categoria": "Outros",
