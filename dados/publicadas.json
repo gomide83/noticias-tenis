@@ -1,5 +1,29 @@
 [
  {
+  "titulo": "Ana Candiotto é campeã de duplas do W75 de Florianópolis por W.O. e soma 6º título no ano",
+  "resumo": "A paulista Ana Candiotto conquistou neste sábado o título de duplas do W75 de Florianópolis, ao lado da holandesa Demi Tran, sem precisar entrar em quadra: a dupla foi declarada campeã por W.O. É o sexto título de duplas dela no ano e o 21º da carreira. Com a conquista, a brasileira sobe 87 posições no ranking.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/candiotto-fatura-o-sexto-titulo-do-ano-nas-duplas-sem-precisar-jogar.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Olimpíada Todo Dia",
+    "link": "https://www.olimpiadatododia.com.br/tenis/775602-ana-candiotto-w75-florianopolis-titulo-wo/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T21:29:00Z",
+  "criadoEm": "2026-11-28T21:36:33Z",
+  "idsRobo": [
+   "b6f2f5bcd017d95a",
+   "aae76b98fbd7b800"
+  ],
+  "id": "n-b6f2f5bcd017d95a"
+ },
+ {
   "titulo": "Marcelo Zormann e Ana Candiotto são campeões de duplas em Florianópolis",
   "resumo": "Dois brasileiros conquistaram títulos de duplas neste sábado no Engie Open, em Florianópolis (SC). Ana Candiotto venceu a chave feminina do W75 ao lado da holandesa Demi Tran, e Marcelo Zormann ergueu o troféu no masculino.",
   "categoria": "Brasileiros",
@@ -112,6 +136,24 @@
    "239a2a0907fdd4a7"
   ],
   "id": "n-239a2a0907fdd4a7"
+ },
+ {
+  "titulo": "WTA Finals: surgem novos detalhes sobre a cerimônia com Svitolina e Andreeva",
+  "resumo": "Segundo o Tennis World Italia, surgiram novos detalhes sobre uma cerimônia do WTA Finals envolvendo Elina Svitolina e Mirra Andreeva. A reportagem não traz mais informações no material disponível.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVJqT2tsVF9BY3FFZVNsaFJiMzMySjFzZWxLczZWZ25qYU9yaEI5a1BDZUF2d09CSmlYd0tCd3dMZHZ4ZUhwbnhlSGI4ZWxsWThYTnpHbWUwdEloejN3QllFemN5UjhyaTFuT1RSSTBuOFZMenkxUTVkQnBKVEI5em5zR2R1N0RTQk81VGExel9xN19PWkhVNW9sUXBOV1NBUHNmRFdKOHNJNDFuOEhzQjMtSktDdW9BMjJoend2VXE2bzgzR0QtU2toUUFaMVlSMHo0VWlLd2V4YUU?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T20:00:31Z",
+  "criadoEm": "2026-11-28T21:36:33Z",
+  "idsRobo": [
+   "4ba89a519e41c3b5"
+  ],
+  "id": "n-4ba89a519e41c3b5"
  },
  {
   "titulo": "Copa Davis tem corte de 30% no prêmio; campeão levará US$ 1 milhão",
@@ -729,6 +771,24 @@
   "id": "n-ecc931fb5a87ae17"
  },
  {
+  "titulo": "Dan Evans comenta sua aposentadoria após jogar exibição na Rússia",
+  "resumo": "O britânico Dan Evans, que se aposentou no início deste ano, já começou a disputar partidas de exibição. Depois de jogar um evento na Rússia, ele fez um comentário sobre sua aposentadoria, considerada polêmica, segundo o Yahoo Sports.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/dan-evans-makes-controversial-retirement-140000437.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-28T14:00:00Z",
+  "criadoEm": "2026-11-28T21:36:33Z",
+  "idsRobo": [
+   "a3ecc12f411bf994"
+  ],
+  "id": "n-a3ecc12f411bf994"
+ },
+ {
   "titulo": "Sébastien Grosjean passa a treinar Luca Van Assche",
   "resumo": "O francês Luca Van Assche, treinado desde o fim de 2025 por Sébastien Villette, acrescentou Sébastien Grosjean à sua equipe. O ex-número 4 do mundo, que trabalhou por último com Arthur Fils, começou a parceria nesta semana em Paris.",
   "categoria": "ATP",
@@ -980,6 +1040,24 @@
    "c9900fbac211f884"
   ],
   "id": "n-c9900fbac211f884"
+ },
+ {
+  "titulo": "O único casal a ganhar o título de duplas mistas em Wimbledon",
+  "resumo": "A Revista TÊNIS relembra a história do único casal a conquistar o título de duplas mistas em Wimbledon.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Revista TÊNIS",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWhMMjJVTHkwQjBoZU83WVhvQjJqeFhNNzBaSmRObFBYVXhMUDRCNTVTOUlLcFRxSDdkV2g2cUo5OG16ME9ubU41ZzVwNEhhU29sYmJzTTBfdFRjcWhsTXNnZGhIZ01PeldLOTdXMmZWYTNxRkk4QkF2SEZnanMycm4xc0JJTnBhSnJSN01fR2hEa1owTEg3VGd1dGhtZ1RLaHg2NnAweTNJUmfSAasBQVVfeXFMT3loTDIyVUx5MEIwaGVPN1lYb0IyanhYTTcwWkpkTmxQWFV4TFA0QjU1UzlJS3BUcUg3ZFdoNnFKOThtejBPbm1ONWc1cDRIYVNvbGJic00wX3RUY3FobE1zZ2RoSGdNT3pXSzk3VzJmVmEzcUZJOEJBdkhGZ2pzMnJuMXNCSU5wYUpyUjdNX0doRGtaMExIN1RndXRobWdUS2h4NjZwMHkzSVJn?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T11:27:52Z",
+  "criadoEm": "2026-11-28T21:36:33Z",
+  "idsRobo": [
+   "7599cbb2fcabac4a"
+  ],
+  "id": "n-7599cbb2fcabac4a"
  },
  {
   "titulo": "Espanha confirma Alcaraz na semifinal da Copa Davis contra a Grã-Bretanha",
