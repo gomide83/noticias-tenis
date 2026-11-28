@@ -1,5 +1,179 @@
 [
  {
+  "titulo": "Marcelo Zormann e Ana Candiotto são campeões de duplas em Florianópolis",
+  "resumo": "Dois brasileiros conquistaram títulos de duplas neste sábado no Engie Open, em Florianópolis (SC). Ana Candiotto venceu a chave feminina do W75 ao lado da holandesa Demi Tran, e Marcelo Zormann ergueu o troféu no masculino.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/zormann-candiotto-campeoes-duplas-florianopolis/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T21:02:16Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "55e2dd006569ebf4"
+  ],
+  "id": "n-55e2dd006569ebf4"
+ },
+ {
+  "titulo": "Mouratoglou aponta Ben Shelton como maior ameaça a Alcaraz e Sinner em 2027",
+  "resumo": "Patrick Mouratoglou disse em vídeo no YouTube que, se houver um \"quarto nome\" na disputa com Alcaraz e Sinner em 2027, será Ben Shelton. Ele elogiou o saque do americano e disse que ele será perigoso, embora considere Alcaraz e Sinner \"em outro planeta\". Shelton venceu Alcaraz no US Open de 2026.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/patrick-mouratoglou-names-biggest-threat-210000623.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-28T21:00:00Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "ab6fa76703f708f1"
+  ],
+  "id": "n-ab6fa76703f708f1"
+ },
+ {
+  "titulo": "La Serna vence Dudu Ribeiro e evita final brasileira no Challenger de Florianópolis",
+  "resumo": "O argentino Juan Manuel La Serna, cabeça de chave 4 e 212º do mundo, derrotou o gaúcho Eduardo Ribeiro por duplo 6/3, em 1h20, na semifinal do Challenger 75 de Florianópolis. Com isso, evitou uma decisão 100% brasileira. Ribeiro, número 408 do mundo, cai na semi, mas garante avanço no ranking.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/la-serna-derrota-ribeiro-na-outra-semi-e-evita-final-100-brasileira.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/ribeiro-cai-semi-florianopolis/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T20:57:13Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "ed762a8441ec705a",
+   "4e3e653c55eecb1d"
+  ],
+  "id": "n-ed762a8441ec705a"
+ },
+ {
+  "titulo": "Diretor de torneio de exibição na Rússia quer Sinner e Sabalenka em 2027",
+  "resumo": "O diretor do Troféu North Palmyra, exibição realizada em São Petersburgo, disse querer Jannik Sinner e Aryna Sabalenka na edição de 2027. O evento, que não vale pontos no ranking, gera polêmica por acontecer na Rússia durante a guerra contra a Ucrânia.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/diretor-polemico-torneio-quer-sinner-sabalenka/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T20:30:56Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "93bcd544b893871b"
+  ],
+  "id": "n-93bcd544b893871b"
+ },
+ {
+  "titulo": "Strakhova e Roura decidem o título do W75 de Florianópolis",
+  "resumo": "A ucraniana Valeriya Strakhova e a espanhola Ruth Roura venceram neste sábado e farão a final do W75 de Florianópolis, no saibro do Lagoa Iate Clube. A decisão será no domingo.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/ucraniana-e-espanhola-vencem-e-decidem-o-titulo-em-florianopolis.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T20:26:42Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "3714d077d8714bfb"
+  ],
+  "id": "n-3714d077d8714bfb"
+ },
+ {
+  "titulo": "João Fonseca encerra 2026 como número 1 do Brasil",
+  "resumo": "João Fonseca termina a temporada de 2026 como o tenista brasileiro mais bem colocado no ranking, segundo a Rádio Itatiaia. A reportagem o destaca como referência da nova geração do tênis.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Rádio Itatiaia",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYlo4d2dUME90TjhxaGVSa1NYWHdSVHlGNm1TeHhnbWNlUU9sbGtYZEc0bnQwcEtHZUVjVnZ5cGJFYUd4MnFnOGJtTTB5aUotc0MweURFczh2QW56TTFUN09rMGk5NmRqRDhZY25EVml0aVVPVnJZR0NzaEFTTVdrb3RFSVk1ei1JTGhwMDdOVHp5ZTVKVEsycW1oMmdtQlJYZ1VMandCeVUyejJNS1p4UkE5Tng3TGtwWkh6a0FqUzFCMURVbG1KZ0RR?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T20:14:22Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "239a2a0907fdd4a7"
+  ],
+  "id": "n-239a2a0907fdd4a7"
+ },
+ {
+  "titulo": "Copa Davis tem corte de 30% no prêmio; campeão levará US$ 1 milhão",
+  "resumo": "Segundo o Tennis365, a premiação da Copa Davis deste ano caiu 30% em relação à edição anterior. A Itália, campeã de 2025, dividiu US$ 1,5 milhão, enquanto o vencedor da final entre Itália e Espanha receberá apenas US$ 1 milhão. O site diz que o corte reforça a impressão de declínio da competição, que já sofre com ausências de estrelas nas fases iniciais.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/davis-cup/carlos-alcaraz-prize-money-davis-cup-problems",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-28T20:00:25Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "063f95e55cceca6e"
+  ],
+  "id": "n-063f95e55cceca6e"
+ },
+ {
+  "titulo": "Mensik comenta torcida italiana após derrota para Musetti na Copa Davis",
+  "resumo": "Após perder em sets diretos para Lorenzo Musetti, o tcheco Jakub Mensik disse que dava para sentir que estava jogando na Itália contra a Itália. Ele afirmou que é difícil para as outras equipes quando só um time tem a vantagem da torcida em casa, mas concluiu: \"É o que é\". Tomas Machac também comentou o ambiente.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/jakub-mensik-gives-honest-opinion-200000189.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-28T20:00:00Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "19b7b764d1309390"
+  ],
+  "id": "n-19b7b764d1309390"
+ },
+ {
+  "titulo": "Cobolli evita falar de Alcaraz antes da final da Copa Davis",
+  "resumo": "O italiano Flavio Cobolli não quis comentar sobre Carlos Alcaraz ao ser perguntado sobre o espanhol e pediu \"outra pergunta\". Os dois podem se enfrentar na final da Copa Davis entre Itália e Espanha.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/atp-tour/carlos-alcaraz-flavio-cobolli-davis-cup-clash",
+    "idioma": "en"
+   },
+   {
+    "nome": "SAPO",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWQ2VE5lVncxYU9KZk5iSFVTempoLXhmZzFsNnFrYzIwV1BPTzFUS014MFFSRGJKMjRqNWVrMnI0R19aREljekUtUlNUX2RwUVI2MklyajVlVk1mR0xSQkRaMjhvVEtHTmJuY1ZqWVJBZE42aGdQb19TWkFCeHFTSWhpc0J2eTJ5YW8yeXJ6Q1ExSDF0WkVDbG4tcmRWRW1zWm1XWjZoWXgyWF84cDJCNVZxQQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T19:59:00Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "0fb9b020483add70",
+   "9d14b2fadff3b26c"
+  ],
+  "id": "n-0fb9b020483add70"
+ },
+ {
   "titulo": "Sorteio deste domingo define o rival do Brasil nas eliminatórias da Copa Davis 2027",
   "resumo": "O sorteio das eliminatórias da Copa Davis de 2027 acontece neste domingo, em Bolonha, antes da final, a partir das 8h de Brasília. Nele, o Brasil de João Fonseca conhecerá seu primeiro adversário. Os confrontos das eliminatórias, em casa ou fora, serão disputados entre 5 e 7 de fevereiro.",
   "categoria": "Brasileiros",
@@ -67,6 +241,24 @@
   "id": "n-8d459e51b7294064"
  },
  {
+  "titulo": "Henman aponta o obstáculo para Djokovic conquistar o 25º Grand Slam",
+  "resumo": "Tim Henman comentou as chances de Novak Djokovic conquistar seu 25º título de Grand Slam e apontou o que considera o verdadeiro obstáculo, segundo o Tennis World.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaUZJc2IzU0VZNV9WbVptQm9VMUw0b2tvZUtUZm5xNlQ3VzFBQ1lYcDRXNXdScUx0WjVZTFNGbWE2NXRlS09pdmpTemsyTDAxbGxFSXNKNkNRY2FDVm9jeFNBbmZNcEhQMk1za2pvdnpTOUgzUnQyTkFEN2t6X0ZsUUpCOHBjNDNIYUJJMXRUY1AxSG00eXA4bEc3RU95MWdTdW1nbUFnX1puWXRza1JkRUJXVTZmcDJRNWxqNV85V3NpMDlzSkVHcDFic205MmhmdGRzblYxc1ZUc2c3MENPeUo2dmtvRk9JVVV2UA?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T19:00:34Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "661e79cb563b91b3"
+  ],
+  "id": "n-661e79cb563b91b3"
+ },
+ {
   "titulo": "Shimabukuro e Shi Han ganham convites para a chave principal do Australian Open 2027",
   "resumo": "O japonês Sho Shimabukuro e a chinesa Shi Han garantiram convites (wild cards) para a chave principal do Australian Open de 2027. Os dois conquistaram as vagas competindo em Chengdu, na China.",
   "categoria": "Grand Slam",
@@ -83,6 +275,24 @@
    "ec27e8e8d2ca0bbb"
   ],
   "id": "n-ec27e8e8d2ca0bbb"
+ },
+ {
+  "titulo": "Taylor Fritz se assusta com terremoto em Los Angeles",
+  "resumo": "O americano Taylor Fritz levou um susto neste sábado com um terremoto em Los Angeles. Nas redes sociais, ele escreveu que foi um tremor forte, e o ex-tenista Brad Gilbert respondeu à publicação.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/fritz-se-assusta-com-terremoto-em-los-angeles/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T18:44:27Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "9f285184d8bd9d62"
+  ],
+  "id": "n-9f285184d8bd9d62"
  },
  {
   "titulo": "Alcaraz e Jodar vencem a Grã-Bretanha e levam a Espanha à final da Copa Davis",
@@ -361,6 +571,24 @@
   "id": "n-76b7c40ff14ed26c"
  },
  {
+  "titulo": "Qinwen Zheng: a temporada de 2026 marcada pela recuperação",
+  "resumo": "Qinwen Zheng entrou em 2026 depois de uma grande cirurgia e precisou reconstruir seu jogo sob a expectativa de mais de um bilhão de torcedores. Segundo o Yahoo Sports, a temporada teve momentos difíceis e decisões duras.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/qinwen-zheng-2026-resilience-172006837.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-28T17:20:06Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "bf2b9a354e793cc5"
+  ],
+  "id": "n-bf2b9a354e793cc5"
+ },
+ {
   "titulo": "Bia Haddad planeja retorno ao circuito em 2027",
   "resumo": "Beatriz Haddad Maia planeja voltar a jogar em 2027, segundo reportagem do Playmaker Brasil, que analisa o que ainda se pode esperar da brasileira na WTA.",
   "categoria": "Brasileiros",
@@ -481,6 +709,60 @@
    "c2361411cb5e1c2c"
   ],
   "id": "n-c2361411cb5e1c2c"
+ },
+ {
+  "titulo": "Mouratoglou diz que Zverev acredita estar no nível de Sinner e Alcaraz",
+  "resumo": "Patrick Mouratoglou afirmou que Alexander Zverev acredita estar no mesmo nível de Jannik Sinner e Carlos Alcaraz, segundo o Tennis World.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd1FSbklQSlk0YnNVRldCZklBU1lOZlc5Tk9ZdWVoWXVndGNQSFROemJ2SGUwenNfZG5Ma0VFU2doX2o2WEpyaThTb1ItRTRSclpHa01GUTBCTGRYUFpLdlNTM2N1QjJtTUFKOEJaOVUxdXJLRVJGcGI0OVNORlJLSkR3ajcweXlhNmp2dnZiQWlabHE2ZVN4YUE1X2JER1RtWGlKQUpaaWNaeVNtb3NMM2c2OGtVeHdJWFlKdkxIV1U4bmNTRVdKUTNYR2NqUURLWFgxbTVaeERGdGJTUUNDVU9iMDdXOEk?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T14:00:33Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "ecc931fb5a87ae17"
+  ],
+  "id": "n-ecc931fb5a87ae17"
+ },
+ {
+  "titulo": "Sébastien Grosjean passa a treinar Luca Van Assche",
+  "resumo": "O francês Luca Van Assche, treinado desde o fim de 2025 por Sébastien Villette, acrescentou Sébastien Grosjean à sua equipe. O ex-número 4 do mundo, que trabalhou por último com Arthur Fils, começou a parceria nesta semana em Paris.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "L'Équipe",
+    "link": "https://www.lequipe.fr/Tennis/Actualites/Un-nouvel-entraineur-pour-luca-van-assche-sebastien-grosjean-rejoint-le-staff-du-numero-2-francais/1746901#at_medium=RSS_feeds",
+    "idioma": "fr"
+   }
+  ],
+  "publicadoEm": "2026-11-28T13:30:12Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "cecd238190567fab"
+  ],
+  "id": "n-cecd238190567fab"
+ },
+ {
+  "titulo": "Henman diz que forma e atitude de Sabalenka pioraram e aposta em Rybakina",
+  "resumo": "Em programa da Sky Sports, o ex-número 4 do mundo Tim Henman disse que Elena Rybakina deve ganhar mais Grand Slams que Aryna Sabalenka em 2027. Segundo ele, Rybakina está em ascensão, enquanto a forma e a atitude de Sabalenka declinaram neste ano. Naomi Cavaday e Jonathan Overend também apostaram em Rybakina.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/wta-tour/aryna-sabalenkas-form-attitude-declined-former-british-no-1",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-28T13:15:59Z",
+  "criadoEm": "2026-11-28T21:21:48Z",
+  "idsRobo": [
+   "b4894eabbadf36a6"
+  ],
+  "id": "n-b4894eabbadf36a6"
  },
  {
   "titulo": "Alcaraz perde quase R$ 14 milhões em impostos sobre o prêmio do ATP Finals",
