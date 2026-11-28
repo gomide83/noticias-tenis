@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "Hewitt apresenta teoria \"estranha\" para seu sucesso contra Pete Sampras",
+  "resumo": "Lleyton Hewitt encerrou a carreira com vantagem de 5 a 4 no confronto direto com Pete Sampras, mesmo tendo perdido três dos quatro primeiros jogos contra o americano. O australiano sugeriu uma teoria curiosa para explicar por que se saiu tão bem diante do rival.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/lleyton-hewitt-suggests-strange-theory-for-why-he-had-so-much-success-against-pete-sampras/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-28T22:00:00Z",
+  "criadoEm": "2026-11-28T22:06:29Z",
+  "idsRobo": [
+   "9511a0a84482a551"
+  ],
+  "id": "n-9511a0a84482a551"
+ },
+ {
+  "titulo": "Guto Miguel lidera dez brasileiros no Challenger de Temuco, no Chile",
+  "resumo": "Dez tenistas brasileiros estarão na chave principal do Challenger 75 de Temuco, no Chile, disputado em quadra dura a partir desta segunda-feira. Um dos destaques é Guto Miguel, de 17 anos, que está entrando no top 500 da ATP e terá uma chave difícil.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/guto-lidera-dez-brasileiros-temuco/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-28T21:57:44Z",
+  "criadoEm": "2026-11-28T22:06:29Z",
+  "idsRobo": [
+   "a8ac808d73eeff42"
+  ],
+  "id": "n-a8ac808d73eeff42"
+ },
+ {
   "titulo": "Ana Candiotto é campeã de duplas do W75 de Florianópolis por W.O. e soma 6º título no ano",
   "resumo": "A paulista Ana Candiotto conquistou neste sábado o título de duplas do W75 de Florianópolis, ao lado da holandesa Demi Tran, sem precisar entrar em quadra: a dupla foi declarada campeã por W.O. É o sexto título de duplas dela no ano e o 21º da carreira. Com a conquista, a brasileira sobe 87 posições no ranking.",
   "categoria": "Brasileiros",
@@ -317,6 +353,24 @@
    "ec27e8e8d2ca0bbb"
   ],
   "id": "n-ec27e8e8d2ca0bbb"
+ },
+ {
+  "titulo": "A temporada 2026 de Leylah Fernandez: redenção em Singapura e reação no fim do ano",
+  "resumo": "A canadense Leylah Fernandez teve um 2026 de altos e baixos. Ela começou o ano com dificuldade para repetir a regularidade que já a levou a uma final de Grand Slam e ao top 15. A boa campanha na gira asiática, com destaque para Singapura, mudou o rumo da temporada.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/leylah-fernandez-2026-season-recap-184627237.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-28T18:46:27Z",
+  "criadoEm": "2026-11-28T22:06:29Z",
+  "idsRobo": [
+   "de1b256495777e3f"
+  ],
+  "id": "n-de1b256495777e3f"
  },
  {
   "titulo": "Taylor Fritz se assusta com terremoto em Los Angeles",
