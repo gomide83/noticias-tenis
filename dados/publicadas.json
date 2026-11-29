@@ -1,5 +1,33 @@
 [
  {
+  "titulo": "Resumo do dia dos brasileiros – 28/11",
+  "resumo": "Felipe Meligeni venceu Igor Marcondes por 6/3 e 6/2 e está na final do Challenger de Florianópolis, onde o argentino Juan Manuel La Serna eliminou Eduardo Ribeiro por duplo 6/3 e evitou uma decisão 100% brasileira. Também em Florianópolis, Ana Candiotto foi campeã de duplas do W75 por W.O., ao lado da holandesa Demi Tran, e somou o sexto título no ano, enquanto Marcelo Zormann levou o título de duplas no masculino. Em San Salvador, Guto Miguel, de 17 anos, disputou a semifinal do Challenger depois de entrar no top 500 pela primeira vez, e Lucas Andrade caiu na semi após 3h09min de jogo, mas atingirá seu melhor ranking. João Fonseca, que encerra 2026 como número 1 do Brasil, esteve em evento de patrocinador em Porto Feliz (SP) e relembrou a vitória sobre Djokovic. Neste domingo, o sorteio em Bolonha define o rival do Brasil nas eliminatórias da Copa Davis de 2027, e na próxima semana começam o Challenger de Temuco, com dez brasileiros, e o M25 de Alphaville.",
+  "categoria": "Brasileiros",
+  "fontes": [],
+  "publicadoEm": "2026-11-29T00:06:32Z",
+  "criadoEm": "2026-11-29T00:06:32Z",
+  "idsRobo": [],
+  "id": "resumo-2026-11-28"
+ },
+ {
+  "titulo": "Itália chega à quarta final seguida da Copa Davis com invencibilidade de 1.172 dias",
+  "resumo": "A Itália venceu a Tchéquia por 2 a 1 e garantiu vaga na final da Copa Davis de 2026. Será a quarta final consecutiva dos italianos, que enfrentam a Espanha neste domingo. A campanha mantém uma série invicta de 1.172 dias na competição, e o site Tennishead relembra todas as equipes derrotadas nesse período.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/every-team-italy-has-defeated-during-1172-day-davis-cup-unbeaten-streak-as-they-reach-fourth-consecutive-final/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-29T00:00:00Z",
+  "criadoEm": "2026-11-29T00:06:32Z",
+  "idsRobo": [
+   "b353ce862b21e311"
+  ],
+  "id": "n-b353ce862b21e311"
+ },
+ {
   "titulo": "Lucas Andrade perde semifinal de 3h em San Salvador, mas alcançará seu melhor ranking",
   "resumo": "O brasileiro Lucas Andrade, de 21 anos e 574º do ranking, foi eliminado na semifinal do Challenger 75 de San Salvador, em El Salvador, após uma batalha de 3h09min na noite deste sábado, em quadra dura. Recém-saído do tênis universitário americano, ele encerrou a maior campanha da carreira e vai atingir o melhor ranking da trajetória.",
   "categoria": "Brasileiros",
