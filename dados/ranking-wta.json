@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-19T08:00:00Z",
+ "atualizadoEm": "2026-11-26T08:00:00Z",
  "fonte": "ESPN",
  "jogadores": [
   {
@@ -96,7 +96,7 @@
    "nome": "Maja Chwalinska",
    "pais": "POL",
    "paisNome": "Poland",
-   "pontos": 3004
+   "pontos": 3001
   },
   {
    "posicao": 13,
@@ -284,7 +284,7 @@
   },
   {
    "posicao": 36,
-   "anterior": 37,
+   "anterior": 36,
    "nome": "Peyton Stearns",
    "pais": "USA",
    "paisNome": "USA",
@@ -292,11 +292,11 @@
   },
   {
    "posicao": 37,
-   "anterior": 36,
+   "anterior": 37,
    "nome": "Talia Gibson",
    "pais": "AUS",
    "paisNome": "Australia",
-   "pontos": 1296
+   "pontos": 1292
   },
   {
    "posicao": 38,
@@ -336,7 +336,7 @@
    "nome": "Daria Snigur",
    "pais": "UKR",
    "paisNome": "Ukraine",
-   "pontos": 1223
+   "pontos": 1207
   },
   {
    "posicao": 43,
@@ -372,7 +372,7 @@
   },
   {
    "posicao": 47,
-   "anterior": 48,
+   "anterior": 47,
    "nome": "Katerina Siniakova",
    "pais": "CZE",
    "paisNome": "Czechia",
@@ -380,7 +380,7 @@
   },
   {
    "posicao": 48,
-   "anterior": 47,
+   "anterior": 48,
    "nome": "Kimberly Birrell",
    "pais": "AUS",
    "paisNome": "Australia",
@@ -484,94 +484,86 @@
   },
   {
    "posicao": 61,
-   "anterior": 61,
-   "nome": "Elena-Gabriela Ruse",
-   "pais": "ROM",
-   "paisNome": "Romania",
-   "pontos": 1033
-  },
-  {
-   "posicao": 62,
-   "anterior": 63,
+   "anterior": 62,
    "nome": "Zeynep Sonmez",
    "pais": "TUR",
    "paisNome": "Türkiye",
    "pontos": 1011
   },
   {
-   "posicao": 63,
-   "anterior": 65,
+   "posicao": 62,
+   "anterior": 63,
    "nome": "Yulia Putintseva",
    "pais": "KAZ",
    "paisNome": "Kazakhstan",
    "pontos": 1000
   },
   {
-   "posicao": 64,
-   "anterior": 62,
+   "posicao": 63,
+   "anterior": 64,
    "nome": "Lanlana Tararudee",
    "pais": "THA",
    "paisNome": "Thailand",
    "pontos": 1000
   },
   {
-   "posicao": 65,
-   "anterior": 66,
+   "posicao": 64,
+   "anterior": 65,
    "nome": "Catherine McNally",
    "pais": "USA",
    "paisNome": "USA",
    "pontos": 999
   },
   {
-   "posicao": 66,
+   "posicao": 65,
    "anterior": 67,
-   "nome": "Tamara Korpatsch",
-   "pais": "GER",
-   "paisNome": "Germany",
-   "pontos": 997
-  },
-  {
-   "posicao": 67,
-   "anterior": 68,
    "nome": "Tatjana Maria",
    "pais": "GER",
    "paisNome": "Germany",
    "pontos": 996
   },
   {
-   "posicao": 68,
-   "anterior": 69,
+   "posicao": 66,
+   "anterior": 66,
+   "nome": "Tamara Korpatsch",
+   "pais": "GER",
+   "paisNome": "Germany",
+   "pontos": 996
+  },
+  {
+   "posicao": 67,
+   "anterior": 68,
    "nome": "Claire Liu",
    "pais": "USA",
    "paisNome": "USA",
    "pontos": 972
   },
   {
-   "posicao": 69,
-   "anterior": 64,
-   "nome": "Mayar Sherif",
-   "pais": "EGY",
-   "paisNome": "Egypt",
-   "pontos": 959
+   "posicao": 68,
+   "anterior": 61,
+   "nome": "Elena-Gabriela Ruse",
+   "pais": "ROM",
+   "paisNome": "Romania",
+   "pontos": 968
   },
   {
-   "posicao": 70,
-   "anterior": 71,
+   "posicao": 69,
+   "anterior": 70,
    "nome": "Camila Osorio",
    "pais": "COL",
    "paisNome": "Colombia",
    "pontos": 953
   },
   {
-   "posicao": 71,
-   "anterior": 73,
+   "posicao": 70,
+   "anterior": 71,
    "nome": "Kaitlin Quevedo",
    "pais": "ESP",
    "paisNome": "Spain",
    "pontos": 937
   },
   {
-   "posicao": 72,
+   "posicao": 71,
    "anterior": 72,
    "nome": "Maria Timofeeva",
    "pais": "UZB",
@@ -579,32 +571,40 @@
    "pontos": 932
   },
   {
-   "posicao": 73,
-   "anterior": 74,
+   "posicao": 72,
+   "anterior": 73,
    "nome": "Elisabetta Cocciaretto",
    "pais": "ITA",
    "paisNome": "Italy",
    "pontos": 931
   },
   {
-   "posicao": 74,
-   "anterior": 75,
+   "posicao": 73,
+   "anterior": 74,
    "nome": "Daria Kasatkina",
    "pais": "AUS",
    "paisNome": "Australia",
    "pontos": 928
   },
   {
-   "posicao": 75,
-   "anterior": 76,
+   "posicao": 74,
+   "anterior": 75,
    "nome": "Anna Bondar",
    "pais": "HUN",
    "paisNome": "Hungary",
    "pontos": 913
   },
   {
+   "posicao": 75,
+   "anterior": 69,
+   "nome": "Mayar Sherif",
+   "pais": "EGY",
+   "paisNome": "Egypt",
+   "pontos": 911
+  },
+  {
    "posicao": 76,
-   "anterior": 77,
+   "anterior": 76,
    "nome": "Bianca Andreescu",
    "pais": "CAN",
    "paisNome": "Canada",
@@ -612,7 +612,7 @@
   },
   {
    "posicao": 77,
-   "anterior": 78,
+   "anterior": 77,
    "nome": "Antonia Ruzic",
    "pais": "CRO",
    "paisNome": "Croatia",
@@ -620,7 +620,7 @@
   },
   {
    "posicao": 78,
-   "anterior": 79,
+   "anterior": 78,
    "nome": "Alina Korneeva",
    "pais": "RUS",
    "paisNome": "Russia",
@@ -628,7 +628,7 @@
   },
   {
    "posicao": 79,
-   "anterior": 70,
+   "anterior": 79,
    "nome": "Oleksandra Oliynykova",
    "pais": "UKR",
    "paisNome": "Ukraine",
@@ -700,108 +700,108 @@
   },
   {
    "posicao": 88,
-   "anterior": 88,
-   "nome": "Panna Udvardy",
-   "pais": "HUN",
-   "paisNome": "Hungary",
-   "pontos": 848
-  },
-  {
-   "posicao": 89,
-   "anterior": 89,
-   "nome": "Petra Marcinko",
-   "pais": "CRO",
-   "paisNome": "Croatia",
-   "pontos": 845
-  },
-  {
-   "posicao": 90,
-   "anterior": 91,
+   "anterior": 90,
    "nome": "Aliaksandra Sasnovich",
    "pais": "BLR",
    "paisNome": "Belarus",
    "pontos": 839
   },
   {
-   "posicao": 91,
-   "anterior": 92,
+   "posicao": 89,
+   "anterior": 91,
    "nome": "Maya Joint",
    "pais": "AUS",
    "paisNome": "Australia",
    "pontos": 832
   },
   {
-   "posicao": 92,
-   "anterior": 93,
+   "posicao": 90,
+   "anterior": 92,
    "nome": "Taylor Townsend",
    "pais": "USA",
    "paisNome": "USA",
    "pontos": 831
   },
   {
-   "posicao": 93,
-   "anterior": 94,
+   "posicao": 91,
+   "anterior": 93,
    "nome": "Viktorija Golubic",
    "pais": "SUI",
    "paisNome": "Switzerland",
    "pontos": 831
   },
   {
-   "posicao": 94,
+   "posicao": 92,
    "anterior": 95,
-   "nome": "Taylah Preston",
-   "pais": "AUS",
-   "paisNome": "Australia",
-   "pontos": 828
-  },
-  {
-   "posicao": 95,
-   "anterior": 96,
    "nome": "Sinja Kraus",
    "pais": "AUT",
    "paisNome": "Austria",
    "pontos": 814
   },
   {
-   "posicao": 96,
-   "anterior": 97,
+   "posicao": 93,
+   "anterior": 96,
    "nome": "Darja Vidmanova",
    "pais": "CZE",
    "paisNome": "Czechia",
    "pontos": 812
   },
   {
-   "posicao": 97,
-   "anterior": 99,
+   "posicao": 94,
+   "anterior": 94,
+   "nome": "Taylah Preston",
+   "pais": "AUS",
+   "paisNome": "Australia",
+   "pontos": 808
+  },
+  {
+   "posicao": 95,
+   "anterior": 97,
    "nome": "Fiona Ferro",
    "pais": "FRA",
    "paisNome": "France",
    "pontos": 795
   },
   {
-   "posicao": 98,
-   "anterior": 98,
-   "nome": "Zhang Shuai",
-   "pais": "CHN",
-   "paisNome": "China",
-   "pontos": 792
+   "posicao": 96,
+   "anterior": 89,
+   "nome": "Petra Marcinko",
+   "pais": "CRO",
+   "paisNome": "Croatia",
+   "pontos": 785
   },
   {
-   "posicao": 99,
-   "anterior": 100,
+   "posicao": 97,
+   "anterior": 99,
    "nome": "Francesca Jones",
    "pais": "GBR",
    "paisNome": "Great Britain",
    "pontos": 778
   },
   {
-   "posicao": 100,
-   "anterior": 101,
+   "posicao": 98,
+   "anterior": 100,
    "nome": "Anna Blinkova",
    "pais": "FRA",
    "paisNome": "France",
    "pontos": 776
+  },
+  {
+   "posicao": 99,
+   "anterior": 101,
+   "nome": "Anastasia Zakharova",
+   "pais": "RUS",
+   "paisNome": "Russia",
+   "pontos": 772
+  },
+  {
+   "posicao": 100,
+   "anterior": 102,
+   "nome": "Dayana Yastremska",
+   "pais": "UKR",
+   "paisNome": "Ukraine",
+   "pontos": 770
   }
  ],
- "buscadoEm": "2026-11-28T20:35:36Z"
+ "buscadoEm": "2026-11-30T18:14:37Z"
 }

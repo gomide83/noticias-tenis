@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-19T08:00:00Z",
+ "atualizadoEm": "2026-11-26T08:00:00Z",
  "fonte": "ESPN",
  "jogadores": [
   {
@@ -44,7 +44,7 @@
   },
   {
    "posicao": 6,
-   "anterior": 7,
+   "anterior": 6,
    "nome": "Arthur Fils",
    "pais": "FRA",
    "paisNome": "France",
@@ -52,7 +52,7 @@
   },
   {
    "posicao": 7,
-   "anterior": 6,
+   "anterior": 7,
    "nome": "Flavio Cobolli",
    "pais": "ITA",
    "paisNome": "Italy",
@@ -252,14 +252,6 @@
   },
   {
    "posicao": 32,
-   "anterior": 32,
-   "nome": "Arthur Fery",
-   "pais": "GBR",
-   "paisNome": "Great Britain",
-   "pontos": 1507
-  },
-  {
-   "posicao": 33,
    "anterior": 33,
    "nome": "Ignacio Buse",
    "pais": "PER",
@@ -267,12 +259,20 @@
    "pontos": 1495
   },
   {
-   "posicao": 34,
+   "posicao": 33,
    "anterior": 34,
    "nome": "Luca Van Assche",
    "pais": "FRA",
    "paisNome": "France",
    "pontos": 1492
+  },
+  {
+   "posicao": 34,
+   "anterior": 32,
+   "nome": "Arthur Fery",
+   "pais": "GBR",
+   "paisNome": "Great Britain",
+   "pontos": 1485
   },
   {
    "posicao": 35,
@@ -332,19 +332,19 @@
   },
   {
    "posicao": 42,
-   "anterior": 42,
-   "nome": "Daniel Merida",
-   "pais": "ESP",
-   "paisNome": "Spain",
-   "pontos": 1237
-  },
-  {
-   "posicao": 43,
    "anterior": 43,
    "nome": "Matteo Berrettini",
    "pais": "ITA",
    "paisNome": "Italy",
    "pontos": 1223
+  },
+  {
+   "posicao": 43,
+   "anterior": 42,
+   "nome": "Daniel Merida",
+   "pais": "ESP",
+   "paisNome": "Spain",
+   "pontos": 1220
   },
   {
    "posicao": 44,
@@ -444,7 +444,7 @@
   },
   {
    "posicao": 56,
-   "anterior": 57,
+   "anterior": 56,
    "nome": "Jaime Faria",
    "pais": "POR",
    "paisNome": "Portugal",
@@ -452,7 +452,7 @@
   },
   {
    "posicao": 57,
-   "anterior": 58,
+   "anterior": 57,
    "nome": "Arthur Rinderknech",
    "pais": "FRA",
    "paisNome": "France",
@@ -461,37 +461,29 @@
   {
    "posicao": 58,
    "anterior": 59,
-   "nome": "Rinky Hijikata",
-   "pais": "AUS",
-   "paisNome": "Australia",
-   "pontos": 909
-  },
-  {
-   "posicao": 59,
-   "anterior": 60,
    "nome": "Tomas Machac",
    "pais": "CZE",
    "paisNome": "Czechia",
    "pontos": 899
   },
   {
-   "posicao": 60,
-   "anterior": 61,
+   "posicao": 59,
+   "anterior": 60,
    "nome": "Adrian Mannarino",
    "pais": "FRA",
    "paisNome": "France",
    "pontos": 898
   },
   {
-   "posicao": 61,
-   "anterior": 56,
+   "posicao": 60,
+   "anterior": 61,
    "nome": "Adolfo Daniel Vallejo",
    "pais": "PAR",
    "paisNome": "Paraguay",
    "pontos": 897
   },
   {
-   "posicao": 62,
+   "posicao": 61,
    "anterior": 62,
    "nome": "Mattia Bellucci",
    "pais": "ITA",
@@ -499,7 +491,7 @@
    "pontos": 879
   },
   {
-   "posicao": 63,
+   "posicao": 62,
    "anterior": 63,
    "nome": "Fabian Marozsan",
    "pais": "HUN",
@@ -507,12 +499,20 @@
    "pontos": 875
   },
   {
-   "posicao": 64,
+   "posicao": 63,
    "anterior": 64,
    "nome": "Miomir Kecmanovic",
    "pais": "SER",
    "paisNome": "Serbia",
    "pontos": 871
+  },
+  {
+   "posicao": 64,
+   "anterior": 58,
+   "nome": "Rinky Hijikata",
+   "pais": "AUS",
+   "paisNome": "Australia",
+   "pontos": 848
   },
   {
    "posicao": 65,
@@ -524,14 +524,6 @@
   },
   {
    "posicao": 66,
-   "anterior": 66,
-   "nome": "Facundo Diaz Acosta",
-   "pais": "ARG",
-   "paisNome": "Argentina",
-   "pontos": 836
-  },
-  {
-   "posicao": 67,
    "anterior": 67,
    "nome": "Yannick Hanfmann",
    "pais": "GER",
@@ -539,7 +531,7 @@
    "pontos": 835
   },
   {
-   "posicao": 68,
+   "posicao": 67,
    "anterior": 68,
    "nome": "Ethan Quinn",
    "pais": "USA",
@@ -547,11 +539,19 @@
    "pontos": 831
   },
   {
-   "posicao": 69,
+   "posicao": 68,
    "anterior": 69,
    "nome": "Vit Kopriva",
    "pais": "CZE",
    "paisNome": "Czechia",
+   "pontos": 828
+  },
+  {
+   "posicao": 69,
+   "anterior": 66,
+   "nome": "Facundo Diaz Acosta",
+   "pais": "ARG",
+   "paisNome": "Argentina",
    "pontos": 828
   },
   {
@@ -612,7 +612,7 @@
   },
   {
    "posicao": 77,
-   "anterior": 78,
+   "anterior": 77,
    "nome": "Zachary Svajda",
    "pais": "USA",
    "paisNome": "USA",
@@ -620,7 +620,7 @@
   },
   {
    "posicao": 78,
-   "anterior": 79,
+   "anterior": 78,
    "nome": "Hamad Medjedovic",
    "pais": "SER",
    "paisNome": "Serbia",
@@ -628,7 +628,7 @@
   },
   {
    "posicao": 79,
-   "anterior": 80,
+   "anterior": 79,
    "nome": "Roman Andres Burruchaga",
    "pais": "ARG",
    "paisNome": "Argentina",
@@ -636,7 +636,7 @@
   },
   {
    "posicao": 80,
-   "anterior": 81,
+   "anterior": 80,
    "nome": "Titouan Droguet",
    "pais": "FRA",
    "paisNome": "France",
@@ -644,7 +644,7 @@
   },
   {
    "posicao": 81,
-   "anterior": 82,
+   "anterior": 81,
    "nome": "Kamil Majchrzak",
    "pais": "POL",
    "paisNome": "Poland",
@@ -652,62 +652,54 @@
   },
   {
    "posicao": 82,
-   "anterior": 92,
-   "nome": "Toby Samuel",
-   "pais": "GBR",
-   "paisNome": "Great Britain",
-   "pontos": 722
-  },
-  {
-   "posicao": 83,
-   "anterior": 77,
-   "nome": "James Duckworth",
-   "pais": "AUS",
-   "paisNome": "Australia",
-   "pontos": 707
-  },
-  {
-   "posicao": 84,
-   "anterior": 85,
+   "anterior": 84,
    "nome": "Nikoloz Basilashvili",
    "pais": "GEO",
    "paisNome": "Georgia",
    "pontos": 696
   },
   {
-   "posicao": 85,
+   "posicao": 83,
    "anterior": 83,
+   "nome": "James Duckworth",
+   "pais": "AUS",
+   "paisNome": "Australia",
+   "pontos": 693
+  },
+  {
+   "posicao": 84,
+   "anterior": 85,
    "nome": "Aleksandar Kovacevic",
    "pais": "USA",
    "paisNome": "USA",
    "pontos": 693
   },
   {
-   "posicao": 86,
-   "anterior": 84,
+   "posicao": 85,
+   "anterior": 86,
    "nome": "Chak Lam Coleman Wong",
    "pais": "HKG",
    "paisNome": "Hong Kong",
    "pontos": 692
   },
   {
-   "posicao": 87,
-   "anterior": 86,
+   "posicao": 86,
+   "anterior": 87,
    "nome": "Kyrian Jacquet",
    "pais": "FRA",
    "paisNome": "France",
    "pontos": 688
   },
   {
-   "posicao": 88,
-   "anterior": 101,
+   "posicao": 87,
+   "anterior": 88,
    "nome": "Thiago Seyboth Wild",
    "pais": "BRA",
    "paisNome": "Brazil",
    "pontos": 680
   },
   {
-   "posicao": 89,
+   "posicao": 88,
    "anterior": 89,
    "nome": "Dino Prizmic",
    "pais": "CRO",
@@ -715,8 +707,16 @@
    "pontos": 679
   },
   {
+   "posicao": 89,
+   "anterior": 82,
+   "nome": "Toby Samuel",
+   "pais": "GBR",
+   "paisNome": "Great Britain",
+   "pontos": 679
+  },
+  {
    "posicao": 90,
-   "anterior": 87,
+   "anterior": 90,
    "nome": "Jacob Fearnley",
    "pais": "GBR",
    "paisNome": "Great Britain",
@@ -724,7 +724,7 @@
   },
   {
    "posicao": 91,
-   "anterior": 90,
+   "anterior": 91,
    "nome": "Damir Dzumhur",
    "pais": "BIH",
    "paisNome": "Bosnia and Herzegovina",
@@ -732,7 +732,7 @@
   },
   {
    "posicao": 92,
-   "anterior": 88,
+   "anterior": 92,
    "nome": "Marco Trungelliti",
    "pais": "ARG",
    "paisNome": "Argentina",
@@ -740,7 +740,7 @@
   },
   {
    "posicao": 93,
-   "anterior": 91,
+   "anterior": 93,
    "nome": "Benjamin Bonzi",
    "pais": "FRA",
    "paisNome": "France",
@@ -748,7 +748,7 @@
   },
   {
    "posicao": 94,
-   "anterior": 93,
+   "anterior": 94,
    "nome": "Bu Yunchaokete",
    "pais": "CHN",
    "paisNome": "China",
@@ -756,7 +756,7 @@
   },
   {
    "posicao": 95,
-   "anterior": 94,
+   "anterior": 95,
    "nome": "Jenson Brooksby",
    "pais": "USA",
    "paisNome": "USA",
@@ -764,7 +764,7 @@
   },
   {
    "posicao": 96,
-   "anterior": 95,
+   "anterior": 96,
    "nome": "Marcos Giron",
    "pais": "USA",
    "paisNome": "USA",
@@ -772,7 +772,7 @@
   },
   {
    "posicao": 97,
-   "anterior": 116,
+   "anterior": 97,
    "nome": "Otto Virtanen",
    "pais": "FIN",
    "paisNome": "Finland",
@@ -780,7 +780,7 @@
   },
   {
    "posicao": 98,
-   "anterior": 96,
+   "anterior": 98,
    "nome": "Zsombor Piros",
    "pais": "HUN",
    "paisNome": "Hungary",
@@ -788,7 +788,7 @@
   },
   {
    "posicao": 99,
-   "anterior": 97,
+   "anterior": 99,
    "nome": "Adam Walton",
    "pais": "AUS",
    "paisNome": "Australia",
@@ -796,12 +796,12 @@
   },
   {
    "posicao": 100,
-   "anterior": 98,
+   "anterior": 100,
    "nome": "Michael Zheng",
    "pais": "USA",
    "paisNome": "USA",
    "pontos": 616
   }
  ],
- "buscadoEm": "2026-11-28T20:35:36Z"
+ "buscadoEm": "2026-11-30T18:14:37Z"
 }
