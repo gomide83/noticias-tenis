@@ -1,5 +1,71 @@
 [
  {
+  "titulo": "Ex-treinador de Serena vê Zverev como 3º quando Alcaraz e Sinner estiverem bem",
+  "resumo": "Rick Macci, ex-treinador de Serena Williams, vê um cenário difícil para Alexander Zverev em 2027. Para ele, o alemão é um sólido número 3 quando Carlos Alcaraz e Jannik Sinner estão em plena forma. Zverev ganhou Roland Garros e o US Open em 2026.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/macci-previsao-2027-poucas-chances-zverev/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/atp-tour/alexander-zverev-solid-no-3-carlos-alcaraz-jannik-sinner-fully-fit-legendary-coach",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-30T18:58:35Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "e29c3b1e194811f8",
+   "8b419695c2f2b659"
+  ],
+  "id": "n-e29c3b1e194811f8"
+ },
+ {
+  "titulo": "Alcaraz vence todos os 17 jogos em quadra coberta e iguala Federer e Djokovic",
+  "resumo": "Mesmo com a derrota na final da Copa Davis, Carlos Alcaraz encerrou a temporada com outra marca importante. O espanhol venceu todas as 17 partidas de simples que disputou em quadras cobertas em 2026, igualando feitos de Roger Federer e Novak Djokovic.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/alcaraz-iguala-marcas-de-federer-e-djokovic-em-quadras-cobertas.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "BrasilTenis",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkJwUGczMTFRZzRtdDBnbFRMQl9hbFdOVENybFFQcEdCeWNpUldneFhPRUtxNk01VWZWM0V2RGNQOW1yU0ZVa0tFSWdrRV96OU9SQVd5Q3l5LWQwRlNjVVhvX0xmTDU5TEZYME13SUNUSmdxdnl6Y1FZRTY5dl9EWDJn?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-30T18:56:30Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "02055657c40d66e5",
+   "9d67ca4bb8847ef9"
+  ],
+  "id": "n-02055657c40d66e5"
+ },
+ {
+  "titulo": "J30 de Luque, no Paraguai, tem 23 juvenis brasileiros nas chaves",
+  "resumo": "Os juvenis brasileiros estão em peso no J30 de Luque, disputado nesta semana no saibro paraguaio. São 23 representantes do país, 14 na chave masculina e nove na feminina. O tocantinense Lucas Pontes é o cabeça de chave 1 entre os meninos.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/j30-de-luque-tem-23-brasileiros-nas-chaves-masculina-e-feminina.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-30T18:47:13Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "ca6691243907f54e"
+  ],
+  "id": "n-ca6691243907f54e"
+ },
+ {
   "titulo": "Sinner passou por cirurgia e pode ter longo caminho até voltar ao circuito",
   "resumo": "Jannik Sinner passou por uma cirurgia e pode ter um longo caminho pela frente até voltar a jogar no circuito da ATP, segundo o site Tennishead. A reportagem traça um cronograma para o retorno do italiano, com a avaliação de que \"não é fácil\".",
   "categoria": "ATP",
@@ -259,6 +325,24 @@
   "id": "n-1dfd72b8413aa3a1"
  },
  {
+  "titulo": "Nadal cumprimenta Marc Márquez pela aposentadoria na MotoGP",
+  "resumo": "Rafael Nadal, dono de 22 títulos de Grand Slam, comentou a última corrida de Marc Márquez no Mundial de Motovelocidade, disputada neste fim de semana. O ex-número 1 do mundo cumprimentou o piloto espanhol pela aposentadoria.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/nadal-cumprimenta-idolo-da-motogp-marc-marquez-por-sua-aposentadoria.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-30T17:27:30Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "b13c088a5c959ce8"
+  ],
+  "id": "n-b13c088a5c959ce8"
+ },
+ {
   "titulo": "Navratilova defende Zverev: \"Não existe asterisco em seu número 1\"",
   "resumo": "Martina Navratilova saiu em defesa de Alexander Zverev diante de questionamentos sobre seu status de número 1 do mundo. A lenda do tênis chamou as críticas de ridículas e afirmou que o alemão merece liderar o ranking.",
   "categoria": "ATP",
@@ -468,6 +552,48 @@
    "e94f650b456416e0"
   ],
   "id": "n-42f3bf6bb6eda82e"
+ },
+ {
+  "titulo": "Volandri exalta grupo italiano e Musetti indica Berrettini como futuro capitão",
+  "resumo": "O capitão italiano Filippo Volandri disse que a equipe tetracampeã da Copa Davis é \"o melhor grupo de todos os tempos\" e lembrou de Jannik Sinner. Lorenzo Musetti apontou Matteo Berrettini como futuro capitão da Itália na competição, e Volandri fez uma brincadeira sobre isso. As falas reforçaram que os rumores de briga entre Musetti e Berrettini perderam força.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/somos-o-melhor-grupo-de-todos-os-tempos-exalta-volandri.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/capitao-italianobrinca-berrettini-lembra-sinner/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/lorenzo-musetti-backs-matteo-berrettini-153000621.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/lorenzo-musetti-matteo-berrettini-remark-feud-rumours-davis-cup-win",
+    "idioma": "en"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-lorenzo-musetti-makes-feelings-clear-with-leader-remark-about-matteo-berrettini/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-30T15:30:00Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "5d2f7600c8aad090",
+   "2b29afd573a0d10a",
+   "3d72ad7d9cd44d08",
+   "7e3c27f8ba9c0e14",
+   "38f3703ddc10809b"
+  ],
+  "id": "n-5d2f7600c8aad090"
  },
  {
   "titulo": "Mogi das Cruzes recebe dois torneios femininos que valem pontos no ranking mundial",
@@ -739,6 +865,204 @@
    "056f040d89cd9ee3"
   ],
   "id": "n-056f040d89cd9ee3"
+ },
+ {
+  "titulo": "Elise Mertens anuncia noivado com o treinador Christopher Heyman",
+  "resumo": "A belga Elise Mertens está noiva do treinador Christopher Heyman. O casal, que tornou o relacionamento público em meados de 2023, anunciou a novidade com fotos tiradas em um parque.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-elise-mertens-announces-engagement-to-coach-with-romantic-fall-photos/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-30T09:04:47Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "ab8bec2fd8a32023"
+  ],
+  "id": "n-ab8bec2fd8a32023"
+ },
+ {
+  "titulo": "Alcaraz acredita que vencerá a Copa Davis, mas não garante jogar em 2027",
+  "resumo": "Depois da derrota da Espanha para a Itália na final, Carlos Alcaraz disse acreditar que vai ganhar a Copa Davis em breve. Porém, não prometeu disputar a competição em 2027 e afirmou que vai ouvir o próprio corpo.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/carlos-alcaraz-suggests-if-hell-play-davis-cup-next-year-after-losing-to-italy-in-the-final/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTHc3cVIwOTkzZUFxcWdPLUN2MlVZcFdWQWludkEycVRNNkpKbG01TDNpUmtFR0ItQXN1MmVxei1IMEpsVUQtM1hkM1d2R2NTbzZ3aDJTcXFrNnVrUXlaRVY2VDFCVHNJUGVJUUkwbEc3ZFNjLUVIT2R1d3BMcUlxbG91Q3JsWVZvU2Z5ZzJBdk9sUW9YWG9vbWNPWF9WaTFqM3VxUmcwNHRLdnpCRzJQc21tU0ZEUVNlRkxBalkwOUhtZTlwR1gtVEln?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-30T08:00:00Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "865992983363b97f",
+   "c0df3e1961e95e79"
+  ],
+  "id": "n-865992983363b97f"
+ },
+ {
+  "titulo": "Paulistano conquista três títulos femininos no InterClubes de Brasília",
+  "resumo": "O Clube Athletico Paulistano levou três equipes e nove jogadoras ao InterClubes de Brasília, e todas voltaram campeãs. O clube venceu as categorias 14, 16 e 18 anos do feminino. Em 2025, o Paulistano tinha ido com duas equipes e conquistado o ouro feminino.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/paulistano-fatura-tres-titulos-interclubes-brasilia/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-30T01:10:14Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "aa8558820c56866e"
+  ],
+  "id": "n-aa8558820c56866e"
+ },
+ {
+  "titulo": "Musetti diz que a semana da Copa Davis foi uma das melhores da sua vida",
+  "resumo": "Lorenzo Musetti venceu as cinco partidas que disputou nas finais da Copa Davis, duas delas na decisão contra a Espanha. Ele bateu Rafael Jódar em simples e, ao lado de Andrea Vavassori, superou Carlos Alcaraz e Marcel Granollers nas duplas. O italiano afirmou que a semana foi uma das melhores de sua vida.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/musetti-afirma-que-semana-foi-uma-das-melhores-de-sua-vida.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/musetti-exalta-conquista-copa-davis-vavassori-desabafa/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/lorenzo-musetti-speaks-beating-carlos-223947146.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-30T00:24:14Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "7ee5eae3d63c7082",
+   "f69a01d59cd75ff8",
+   "f593d3aed7ecdce2"
+  ],
+  "id": "n-7ee5eae3d63c7082"
+ },
+ {
+  "titulo": "Wilson Leite é o único brasileiro a vencer nos qualis de challenger no domingo",
+  "resumo": "O carioca Wilson Leite estreou com vitória no qualificatório do Challenger 75 de Temuco, no Chile, batendo o chileno Nicolas Rebolledo por duplo 6/1 no piso duro. Foi a única vitória brasileira do domingo nos qualis de challenger. Ele é o cabeça de chave 3 do quali.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/wilson-leite-salva-o-dia-dos-brasileiros-nos-qualis-de-challenger.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-29T23:40:43Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "6a4fde9be6352137"
+  ],
+  "id": "n-6a4fde9be6352137"
+ },
+ {
+  "titulo": "Oito jogos definem nesta segunda os classificados ao M25 de Alphaville",
+  "resumo": "O qualificatório do M25 de Alphaville, em Barueri (SP), termina nesta segunda-feira com oito jogos. O tênis brasileiro pode colocar mais sete nomes na chave principal. Glauco Pinheiro e Kaue Noatto estão entre os principais candidatos.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/oito-jogos-definem-os-qualificados-para-o-m25-de-alphaville-nesta-segunda.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-29T23:10:37Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "9753f346929ab458"
+  ],
+  "id": "n-9753f346929ab458"
+ },
+ {
+  "titulo": "Guto Miguel desiste do Challenger de Temuco por lesão na coxa esquerda",
+  "resumo": "O goiano Guto Miguel, de 17 anos, desistiu do Challenger de Temuco, no Chile, por causa de uma lesão na coxa esquerda. Ele volta ao Brasil para fazer exames médicos e avaliar a extensão do problema.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Olimpíada Todo Dia",
+    "link": "https://www.olimpiadatododia.com.br/tenis/775786-guto-miguel-lesao-challenger-temuco/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-29T22:46:11Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "7e451e8035b66b50"
+  ],
+  "id": "n-7e451e8035b66b50"
+ },
+ {
+  "titulo": "Roxane Vaisemberg estreia no C6 Masters Tour com título em Curitiba",
+  "resumo": "A segunda etapa do C6 Masters Tour 2026 terminou neste domingo, no Graciosa Country Club, em Curitiba. Roxane Vaisemberg, estreante no circuito, ficou com o título feminino. Pereira e Prieto também foram campeões na etapa.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/roxane-vaisemberg-estreia-no-masters-tour-com-titulo-pereira-e-prieto-campeoes.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-29T22:40:09Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "92f0ea987dc0ad56"
+  ],
+  "id": "n-92f0ea987dc0ad56"
+ },
+ {
+  "titulo": "Felipe Meligeni se emociona após título do Challenger de Florianópolis",
+  "resumo": "Felipe Meligeni conquistou o Challenger 75 de Florianópolis ao vencer o argentino Juan Manuel La Serna na final deste domingo, cedendo apenas dois games. Emocionado, o paulista disse que é difícil colocar em palavras o que foi a semana.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/meligeni-e-dificil-colocar-em-palavras-o-que-foi-essa-semana.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-11-29T22:27:16Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "da661528a979be98"
+  ],
+  "id": "n-da661528a979be98"
+ },
+ {
+  "titulo": "Leon Smith se despede como capitão da Grã-Bretanha na Copa Davis",
+  "resumo": "Leon Smith comandou a Grã-Bretanha pela última vez na Copa Davis no sábado. A equipe britânica perdeu com folga para a Espanha na semifinal.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/leon-smith-shares-thoughts-coaching-220000131.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-29T22:00:00Z",
+  "criadoEm": "2026-11-30T19:07:33Z",
+  "idsRobo": [
+   "d4f3fcd67cab4adf"
+  ],
+  "id": "n-d4f3fcd67cab4adf"
  },
  {
   "titulo": "Resumo do dia dos brasileiros – 28/11",
