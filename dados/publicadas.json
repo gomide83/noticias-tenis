@@ -1,5 +1,129 @@
 [
  {
+  "titulo": "Resumo do dia dos brasileiros – 30/11",
+  "resumo": "No ranking da ATP de 30 de novembro, João Fonseca segue como melhor brasileiro, em 46º, e Thiago Wild fecha o ano em 87º; Guto Miguel, de 17 anos, subiu 48 posições e entrou no top 500, mas desistiu do Challenger de Temuco por lesão na coxa esquerda. Felipe Meligeni, campeão do Challenger de Florianópolis sem perder sets, deu um salto no ranking, e o Brasil bateu o recorde de títulos em Challengers numa temporada, com 11 conquistas. No WTA 125 de Quito, Laura Pigossi estreou com vitória por 6/0 e 6/3, enquanto no Challenger de Temuco todos os brasileiros perderam em simples. Eduarda Gomes, de 14 anos, virou a tenista mais jovem do ranking da WTA, e Leonardo Storck, de 17, ganhou convite para o Challenger do Rio. Entre os juvenis, Gustavo Vasconcellos foi campeão do J30 de San José e Victória Barros é a cabeça de chave 1 do J300 de Bradenton.",
+  "categoria": "Brasileiros",
+  "fontes": [],
+  "publicadoEm": "2026-12-01T00:44:29Z",
+  "criadoEm": "2026-12-01T00:44:29Z",
+  "idsRobo": [],
+  "id": "resumo-2026-11-30"
+ },
+ {
+  "titulo": "Carol Meligeni vence espanhola por duplo 6/2 e vai às oitavas do WTA 125 de Quito",
+  "resumo": "Carolina Meligeni Alves, 289ª do ranking mundial, garantiu nesta segunda-feira vaga nas oitavas de final do WTA 125 de Quito, no Equador. A paulista derrotou a espanhola Maria Teixido, 338ª colocada, por 6/2 e 6/2, em 1h23 de jogo no saibro equatoriano. A adversária teve dificuldades para confirmar o saque no primeiro set.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/carol-meligeni-vai-oitavas-wta-quito/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/carol-meligeni-tambem-passa-sem-sustos-e-avanca-no-equador.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T00:33:38Z",
+  "criadoEm": "2026-12-01T00:44:29Z",
+  "idsRobo": [
+   "bd9ee42bf5884e1b",
+   "62bff694ccd48242"
+  ],
+  "id": "n-bd9ee42bf5884e1b"
+ },
+ {
+  "titulo": "Sabalenka ganhará reality show próprio no YouTube",
+  "resumo": "Aryna Sabalenka, número 3 do mundo e ex-líder do ranking, terá um projeto chamado Aryna's Arena: Unfiltered. O programa foi apresentado no evento YouTube Creator Premieres, no hotel Hollywood Roosevelt. O conteúdo deve mostrar os bastidores da vida da tenista, como as viagens.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/sabalenka-tera-seu-proprio-reality-show/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T00:16:43Z",
+  "criadoEm": "2026-12-01T00:44:29Z",
+  "idsRobo": [
+   "fc68982e826e20fc"
+  ],
+  "id": "n-fc68982e826e20fc"
+ },
+ {
+  "titulo": "Chinesa Shi Han recebe convite para estrear no Australian Open de 2027",
+  "resumo": "A chinesa Shi Han, que venceu Alexandra Eala nesta temporada, recebeu um convite (wildcard) para a chave do Australian Open. Ela fará sua estreia no Grand Slam de Melbourne no ano que vem.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/womens-college-basketball/articles/chinese-wta-player-beat-alexandra-000000736.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T00:00:00Z",
+  "criadoEm": "2026-12-01T00:44:29Z",
+  "idsRobo": [
+   "09a11a0be2596515"
+  ],
+  "id": "n-09a11a0be2596515"
+ },
+ {
+  "titulo": "Wawrinka e Monfils se despedem da Copa Davis no fim de suas carreiras",
+  "resumo": "Com o fim das Finais da Copa Davis de 2026, o Yahoo Sports analisou como foram as atuações de Stan Wawrinka e Gael Monfils no torneio. Os dois veteranos estão encerrando a carreira, e os fãs se preparam para se despedir deles.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/stan-wawrinka-gael-monfils-performed-000000146.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T00:00:00Z",
+  "criadoEm": "2026-12-01T00:44:29Z",
+  "idsRobo": [
+   "185c16dd3ba547b9"
+  ],
+  "id": "n-185c16dd3ba547b9"
+ },
+ {
+  "titulo": "Katie Swan vence W75 na Austrália e chega ao melhor ranking da carreira",
+  "resumo": "A britânica Katie Swan conquistou o torneio W75 de Playford, na Austrália, e deve atingir o 139º lugar do ranking da WTA, o melhor da carreira. Na final, ela derrotou uma ex-número 1 do mundo juvenil. Swan subiu quase mil posições no ranking nos últimos 18 meses.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/british-player-risen-almost-1000-230000356.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-30T23:00:00Z",
+  "criadoEm": "2026-12-01T00:44:29Z",
+  "idsRobo": [
+   "594d4740b725ef47"
+  ],
+  "id": "n-594d4740b725ef47"
+ },
+ {
+  "titulo": "Alcaraz pode alcançar no Australian Open feito histórico que nem Federer conseguiu",
+  "resumo": "Carlos Alcaraz aparece como o grande favorito ao título do Australian Open de 2027, segundo o Yahoo Sports. Jannik Sinner está fora do Grand Slam de quadra dura por problema físico. A reportagem destaca um feito histórico que o espanhol pode atingir em Melbourne e que Roger Federer não alcançou.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/historic-feat-carlos-alcaraz-achieve-230000774.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-30T23:00:00Z",
+  "criadoEm": "2026-12-01T00:44:29Z",
+  "idsRobo": [
+   "c36d1599f6408c32"
+  ],
+  "id": "n-c36d1599f6408c32"
+ },
+ {
   "titulo": "Alcaraz deixa mensagem de apoio a Granollers após derrota na final da Copa Davis",
   "resumo": "Carlos Alcaraz usou as redes sociais para apoiar Marcel Granollers, seu parceiro de duplas na decisão da Copa Davis, no domingo. Os dois foram superados por Lorenzo Musetti e Andrea Vavassori, resultado que garantiu o título da Itália na competição disputada em Bolonha.",
   "categoria": "ATP",
@@ -34,6 +158,24 @@
    "3f3b1bef0d8b2641"
   ],
   "id": "n-3f3b1bef0d8b2641"
+ },
+ {
+  "titulo": "Andy Murray aponta o maior tenista masculino de todos os tempos",
+  "resumo": "Andy Murray revelou quem considera o maior tenista da história no masculino. O britânico é um dos dois jogadores, ao lado de Dominic Thiem, com cinco ou mais vitórias sobre cada integrante do Big 3.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/andy-murray-names-greatest-men-220000674.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-11-30T22:00:00Z",
+  "criadoEm": "2026-12-01T00:44:29Z",
+  "idsRobo": [
+   "befda38509c6c76d"
+  ],
+  "id": "n-befda38509c6c76d"
  },
  {
   "titulo": "Laura Pigossi estreia com vitória em sets diretos no WTA 125 de Quito",
