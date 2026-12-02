@@ -1,5 +1,206 @@
 [
  {
+  "titulo": "Jodar lidera estatística da ATP em 2026 após saltar do 168º para o 10º lugar",
+  "resumo": "O espanhol Rafael Jodar lidera todo o circuito da ATP em uma estatística da temporada de 2026, segundo o Yahoo Sports. Ele subiu 158 posições no ranking no ano, do 168º para o 10º lugar, e conquistou seu primeiro título de ATP.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/rafael-jodar-leads-entire-atp-110000691.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T11:00:00Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "9bbe4479b0e2b32f"
+  ],
+  "id": "n-9bbe4479b0e2b32f"
+ },
+ {
+  "titulo": "Lance! analisa jogo entre Federer e João Fonseca e as transformações do tênis",
+  "resumo": "O Lance! publicou uma análise sobre um jogo entre Roger Federer e João Fonseca. Segundo o portal, a partida revela as transformações pelas quais o tênis passou.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "LANCE!",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaVZLUnlsSzlfOHBHdUdDQl9BUFU4NHkybkdudndod29RQ0Z6YW5UOWpfRGlzVWsyYUtmVXphZDJyc0NaYmU4dFJPTFA5U3VEZy1NN0ZVUzFvNl9KeFdqMk1Ed0t3ZU1TRF9kWXE2WU9UenZBRm5xQkxSTEV0UGNNRUpVd1FaN3BNRThpWEtaTHlrYlZ2Sk00RUJMWjJuQQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T09:10:00Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "a06ae73bd5aab426"
+  ],
+  "id": "n-a06ae73bd5aab426"
+ },
+ {
+  "titulo": "Stubbs responsabiliza líderes políticos por polêmica entre Svitolina e Andreeva",
+  "resumo": "A polêmica entre Elina Svitolina e Mirra Andreeva na cerimônia de premiação do WTA Finals continua repercutindo. Rennae Stubbs, ex-número 1 do mundo nas duplas e ex-técnica de Serena Williams, disse que a responsabilidade por situações como essa é dos líderes políticos.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-fg-take-responsibility-serena-williams-ex-coach-holds-world-leaders-accountable-for-elina-svitolina-mirra-andreeva-controversy/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T09:00:32Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "ce6ff61dfd054ee7"
+  ],
+  "id": "n-ce6ff61dfd054ee7"
+ },
+ {
+  "titulo": "Casper Ruud contrata David Ferrer como novo técnico",
+  "resumo": "Casper Ruud contratou o espanhol David Ferrer como seu novo treinador. Toni Nadal comentou o que, na visão dele, deu errado para o norueguês, que chegou a três finais de Grand Slam entre 2022 e 2023. Em 2026, Ruud não passou da quarta rodada em nenhum dos Grand Slams.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/toni-nadal-pinpoints-exactly-gone-090016543.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T09:00:16Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "680da563ebfc49f8",
+   "656f307ec953b026"
+  ],
+  "id": "n-680da563ebfc49f8"
+ },
+ {
+  "titulo": "World Team Tennis volta após cinco anos com vitória do New York Empire e arena vazia",
+  "resumo": "O World Team Tennis voltou a ser disputado na noite de terça-feira, pela primeira vez em cinco anos. Jogando em casa, o New York Empire venceu na estreia, com participações importantes de Jessica Pegula e Taylor Fritz. Segundo o Yahoo Sports, porém, o Barclays Center estava vazio, em meio a ingressos caros e ao cansaço do público com o tênis.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/jessica-pegula-taylor-fritz-react-090000163.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T09:00:00Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "f7546f0853bee300",
+   "5bef4aa9be5556e4",
+   "0fc0f21fbb03d0f7"
+  ],
+  "id": "n-f7546f0853bee300"
+ },
+ {
+  "titulo": "Wawrinka conta como Federer influenciou o início de sua carreira",
+  "resumo": "Stan Wawrinka falou sobre a influência de Roger Federer em seus primeiros anos no circuito. Para um jovem jogador, ter o melhor do mundo como compatriota poderia ser intimidador, mas o campeão de três Grand Slams diz se lembrar da presença de Federer de outra forma.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-i-dont-need-thatstan-wawrinka-reveals-roger-federers-influence-on-his-early-tennis-years/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T07:27:40Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "96846a683f842b24"
+  ],
+  "id": "n-96846a683f842b24"
+ },
+ {
+  "titulo": "BBC mostra por que jovens tenistas britânicas estão indo para universidades dos EUA",
+  "resumo": "Uma reportagem da BBC Sport investiga por que um número cada vez maior de jovens britânicas está indo para os Estados Unidos jogar tênis no sistema universitário. Uma das descrições que aparecem na matéria compara a experiência a \"Hogwarts\".",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "BBC Sport",
+    "link": "https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro?at_medium=RSS&at_campaign=rss",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T07:25:46Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "4f19d0a0d60a282e"
+  ],
+  "id": "n-4f19d0a0d60a282e"
+ },
+ {
+  "titulo": "Billie Jean King lamenta a morte do investidor Warren Buffett",
+  "resumo": "Billie Jean King se disse profundamente triste com a morte do bilionário investidor e filantropo Warren Buffett. A lenda do tênis chegou a dividir a quadra com ele em uma exibição, e Buffett gostava especialmente da famosa vitória dela sobre Bobby Riggs. A relação entre os dois virou amizade.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-deeply-saddened-billie-jean-king-mourns-the-demise-of-billionaire-investor-philanthropist-warren-buffett/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T04:52:14Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "d8d1a7a3a2282b2e"
+  ],
+  "id": "n-d8d1a7a3a2282b2e"
+ },
+ {
+  "titulo": "Alcaraz vai se preparar para o Australian Open só com exibições, uma delas contra Fonseca",
+  "resumo": "Carlos Alcaraz não deve disputar torneios oficiais antes de defender o título do Australian Open, segundo o Tennis365. O espanhol tem uma exibição marcada contra João Fonseca, depois joga o Six Kings Slam, na Arábia Saudita, no fim de dezembro, e fará exibições em Melbourne contra Alex de Minaur e Casper Ruud, além do One Point Slam. O site avalia a escolha como inteligente e lembra que Alcaraz já explicou que exibições exigem bem menos, física e mentalmente, do que torneios de duas semanas.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/atp-tour/carlos-alcaraz-help-him-win-australian-open",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T03:00:15Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "903da11970b33b19"
+  ],
+  "id": "n-903da11970b33b19"
+ },
+ {
+  "titulo": "Next Gen ATP Finals terá novas regras na edição de Reggio Calabria",
+  "resumo": "A nona edição do Next Gen ATP Finals será disputada de 9 a 13 de dezembro em Reggio Calabria, na Itália. O torneio reúne oito dos melhores tenistas do mundo com até 20 anos e, segundo o Tenis News, terá novas regras neste ano.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/as-novas-regras-nextgen-finals/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T02:01:03Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "badbedd8ddd160e4"
+  ],
+  "id": "n-badbedd8ddd160e4"
+ },
+ {
+  "titulo": "Dez anos depois, Centro Olímpico de Tênis do Rio ainda vive impasse jurídico",
+  "resumo": "Palco do tênis nos Jogos Rio 2016, o Centro Olímpico de Tênis, que tem cerca de 15 quadras, segue em disputa na Justiça. A Prefeitura do Rio de Janeiro tenta responsabilizar judicialmente o consórcio encarregado da obra. A Rio-Urbe autorizou o pagamento de custas judiciais para citar uma das empresas envolvidas na construção.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/centro-olimpico-tenis-rio-vive-impasse-juridico/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T01:46:08Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "79f2b6f19df2a874"
+  ],
+  "id": "n-79f2b6f19df2a874"
+ },
+ {
   "titulo": "Chuva volta a adiar estreia de Victória Barros no J300 de Bradenton",
   "resumo": "A chuva adiou mais uma vez a estreia da brasileira Victória Barros no torneio juvenil J300 de Bradenton, nos Estados Unidos, agora marcada para esta quarta-feira. Número 4 do ranking mundial juvenil e cabeça de chave 1 da competição, ela enfrenta na primeira rodada a tenista da casa Sophia Budacsek.",
   "categoria": "Brasileiros",
@@ -198,6 +399,24 @@
   "id": "n-77ce51dc8edb4eb9"
  },
  {
+  "titulo": "Entre compromissos, Sharapova faz viagem ao Butão",
+  "resumo": "Maria Sharapova, dona de cinco títulos de Grand Slam e ex-número 1 do mundo, fez uma viagem que chamou de inesquecível ao Butão, segundo o TenisBrasil. Integrante do Hall da Fama, ela segue com a vida movimentada fora das quadras, com viagens constantes pelo mundo, a maioria para cumprir compromissos com parceiros comerciais.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/entre-os-muitos-compromissos-sharapova-faz-viagem-inesquecivel-ao-butao.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T23:12:18Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "09d941a103aede59"
+  ],
+  "id": "n-09d941a103aede59"
+ },
+ {
   "titulo": "Ben Stiller e De Niro contam bastidores da participação de Djokovic em filme",
   "resumo": "Novak Djokovic faz uma participação especial na comédia \"Focker in-law\", lançada em novembro, na qual aparece rapidamente como professor de tênis. Os atores Ben Stiller e Robert De Niro contaram os bastidores da gravação com o sérvio.",
   "categoria": "Outros",
@@ -214,6 +433,24 @@
    "19e273ebad2f1c72"
   ],
   "id": "n-19e273ebad2f1c72"
+ },
+ {
+  "titulo": "Medalhista olímpico apoia ideia de Alcaraz de Copa Davis a cada dois anos",
+  "resumo": "Tim Mayotte, ex-número 7 do mundo e medalhista de prata olímpico, defendeu a volta do formato antigo da Copa Davis e sugeriu que ela seja disputada ano sim, ano não. A proposta lembra a ideia de Carlos Alcaraz, que em 2025 disse que o torneio seria mais especial, e teria mais compromisso dos jogadores, se fosse jogado a cada dois ou três anos. Mayotte respondia a Andy Roddick, que criticou o formato atual.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/carlos-alcarazs-davis-cup-olympic-silver-medalist",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T23:00:39Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "43748cb05e42072a"
+  ],
+  "id": "n-43748cb05e42072a"
  },
  {
   "titulo": "Dez brasileiros avançam à segunda rodada do juvenil J30 de Luque, no Paraguai",
@@ -323,6 +560,24 @@
    "3e91888e86d31783"
   ],
   "id": "n-deb102fd7e3636c3"
+ },
+ {
+  "titulo": "Felipe Meligeni conquista o sexto título de Challenger e sobe no ranking",
+  "resumo": "Felipe Meligeni Alves venceu o sexto torneio de nível Challenger da carreira. Com o resultado, o brasileiro avança no ranking mundial.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "ncnews.com.br",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkNoXzhBWTVoYWZMY3RQekhTX3ZaN3U1TVc0OExvQmZBaTJqNzZkcmZkUjNkVmFTRXQyMjc3cVc0eDdoRDZSbmI2Sk9TVFYzMjJFSnRWMEs0WUtoMUp6dm9HWk5XckNjeEZLU3BKX2R0SGJXUWV2SUhxcnhHMGJBT2NDM0FGT3pDSzJ1N3ZYck91bXZt?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T21:16:27Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "e5d4682af7503568"
+  ],
+  "id": "n-e5d4682af7503568"
  },
  {
   "titulo": "Toni Nadal critica as finais da Copa Davis: \"O nível foi realmente baixo\"",
@@ -1109,6 +1364,24 @@
    "5c92fa8e755b7379"
   ],
   "id": "n-5c92fa8e755b7379"
+ },
+ {
+  "titulo": "Musetti fecha 2026 marcado por lesões e termina o ano em 27º",
+  "resumo": "Lorenzo Musetti teve uma temporada frustrante em 2026, segundo balanço publicado pelo Yahoo Sports. As lesões impediram o italiano de disputar todos os torneios que pretendia, e ele caiu para o 27º lugar do ranking no fim do ano. Com isso, Musetti é agora o quarto italiano mais bem colocado.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/lorenzo-musetti-2026-season-review-115009254.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T11:50:09Z",
+  "criadoEm": "2026-12-02T13:24:25Z",
+  "idsRobo": [
+   "7d6456e68adc0f05"
+  ],
+  "id": "n-7d6456e68adc0f05"
  },
  {
   "titulo": "Australian Open planeja nova quadra central para 20 mil pessoas",
