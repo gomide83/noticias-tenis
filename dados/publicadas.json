@@ -1,5 +1,59 @@
 [
  {
+  "titulo": "Fritz já está de volta às quadras no World Team Tennis",
+  "resumo": "Taylor Fritz voltou a jogar pouco depois de encerrar a temporada de 2026 da ATP. O norte-americano está disputando o evento do World Team Tennis. O Yahoo Sports destaca ainda uma estatística em que ele foi o melhor do circuito pelo segundo ano seguido.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/taylor-fritz-now-done-better-180000499.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T18:00:00Z",
+  "criadoEm": "2026-12-02T18:06:57Z",
+  "idsRobo": [
+   "ed3e11e0a4c1a57a"
+  ],
+  "id": "n-ed3e11e0a4c1a57a"
+ },
+ {
+  "titulo": "Federer e João Fonseca terão mais um dia de evento em São Paulo no domingo",
+  "resumo": "A empresa ON anunciou mais um dia de evento com Roger Federer e João Fonseca em São Paulo. O encontro será na manhã de domingo, dia 6, a partir das 9h30. Segundo o Tenis News, a empresa vem sendo criticada por falhas de comunicação com o público e com a imprensa.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/federer-fonseca-terao-mais-um-dia-evento-sao-paulo-domingo/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T17:42:16Z",
+  "criadoEm": "2026-12-02T18:06:57Z",
+  "idsRobo": [
+   "51782c52bf3e25eb"
+  ],
+  "id": "n-51782c52bf3e25eb"
+ },
+ {
+  "titulo": "Jogo de duplas no Challenger de Soma Bay termina com gritos e confusão",
+  "resumo": "Uma partida de duplas no Challenger de Soma Bay, no Egito, disputada na terça-feira, viralizou por causa do final caótico. O argelino Samir Hamza Reguig, que venceu o jogo ao lado do tunisiano Aziz Ouakaa, começou a gritar com os adversários, entre eles o sul-africano Alec Beckley.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/partida-de-duplas-em-challenger-egipcio-tem-gritos-e-confusao-no-final.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T17:39:18Z",
+  "criadoEm": "2026-12-02T18:06:57Z",
+  "idsRobo": [
+   "0a4f82c0c1b41327"
+  ],
+  "id": "n-0a4f82c0c1b41327"
+ },
+ {
   "titulo": "Diretor do ATP de Buenos Aires confirma ausência de João Fonseca em 2027",
   "resumo": "O diretor do ATP 250 de Buenos Aires, Martin Jaite, confirmou que João Fonseca não jogará a edição de 2027 do torneio. Segundo ele, o brasileiro vai priorizar a Copa Davis e o Rio Open. O torneio e a imprensa argentina tratam a ausência como um grande golpe para o evento.",
   "categoria": "Brasileiros",
