@@ -1,5 +1,29 @@
 [
  {
+  "titulo": "Igor Marcondes vai às quartas em Temuco após desistência do adversário",
+  "resumo": "Cabeça de chave 3, Igor Marcondes avançou às quartas de final do Challenger 75 de Temuco, no Chile, depois que o chileno Diego Fernandez Flores desistiu com apenas quatro games e 17 minutos de jogo. Paulo Saraiva também está nas quartas do torneio, disputado em piso duro e com premiação de US$ 107 mil. Segundo o Tenis News, Marcondes segue subindo no ranking.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/marcondes-vai-quartas-temuco-abandono-rival/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/marcondes-e-saraiva-avancam-as-quartas-no-chile.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T20:04:04Z",
+  "criadoEm": "2026-12-02T20:08:36Z",
+  "idsRobo": [
+   "efae76ff6b868c85",
+   "97c79f11aea494d8"
+  ],
+  "id": "n-efae76ff6b868c85"
+ },
+ {
   "titulo": "Paulo Saraiva vai às quartas em Temuco e garante o melhor ranking da carreira",
   "resumo": "Paulo Saraiva, número 446 do mundo, se classificou nesta quarta-feira para as quartas de final do Challenger 75 de Temuco, no Chile, torneio em piso duro com premiação de US$ 107 mil. O brasiliense venceu o americano Ryan Dickerson, 852º colocado, por duplo 6/4. Segundo o Tenis News, o resultado garante a ele o melhor ranking da carreira.",
   "categoria": "Brasileiros",
@@ -34,6 +58,24 @@
    "e50d04adffccd419"
   ],
   "id": "n-e50d04adffccd419"
+ },
+ {
+  "titulo": "Alcaraz diz que deve jogar o Six Kings Slam: \"Vamos ver\"",
+  "resumo": "Carlos Alcaraz comentou se ainda pretende disputar o Six Kings Slam, em meio a dúvidas sobre sua participação, segundo o Tennis365. \"Eu devo jogar esse torneio. Vamos ver\", disse o espanhol.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/carlos-alcaraz-confirms-six-kings-slam-2026-concerns",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T19:00:22Z",
+  "criadoEm": "2026-12-02T20:08:36Z",
+  "idsRobo": [
+   "86b8c70866c1168d"
+  ],
+  "id": "n-86b8c70866c1168d"
  },
  {
   "titulo": "Site analisa as estatísticas de devolução de Swiatek após ano difícil",
@@ -730,6 +772,24 @@
    "9bbe4479b0e2b32f"
   ],
   "id": "n-9bbe4479b0e2b32f"
+ },
+ {
+  "titulo": "Generali amplia parceria com a World Tennis",
+  "resumo": "A seguradora Generali ampliou sua parceria com a World Tennis, com o objetivo de impulsionar o crescimento global do tênis, segundo o site Sonho Seguro. A fonte não trouxe mais detalhes no trecho disponível.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Sonho Seguro",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbXVyb2VIdWpNMm9LUXFXS0pndlRMdXkzeTl5N05DOUpsVjFpRDQtTm1HZmtRakJ0cllzNjRzZUVOMGRsOGo1dDk5UUlaelVUMEV4amZfb0l1ZDBsLThpanhjaHM3bXpFZGhVNXNkU3YzOTZISzZVYzVqWEtlZE9XbW5OVW4zOXlIcW5BdEdUdmk0YUtHM3hSVFNmeVIzazYzVWc0dkdjek15bjZYM25FTG85M2FGUW5HMU9YWmpmLXN5V3hXZ2NR?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T10:43:02Z",
+  "criadoEm": "2026-12-02T20:08:36Z",
+  "idsRobo": [
+   "d59cb3a166f7395d"
+  ],
+  "id": "n-d59cb3a166f7395d"
  },
  {
   "titulo": "Guto Miguel é convidado por Alcaraz para a pré-temporada",
