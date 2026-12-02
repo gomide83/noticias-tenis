@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "Diretor do ATP de Buenos Aires confirma ausência de João Fonseca em 2027",
+  "resumo": "O diretor do ATP 250 de Buenos Aires, Martin Jaite, confirmou que João Fonseca não jogará a edição de 2027 do torneio. Segundo ele, o brasileiro vai priorizar a Copa Davis e o Rio Open. O torneio e a imprensa argentina tratam a ausência como um grande golpe para o evento.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/buenos-aires-imprensa-impactos-sem-fonseca/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T17:21:56Z",
+  "criadoEm": "2026-12-02T17:36:57Z",
+  "idsRobo": [
+   "c6ea7de97585eb58"
+  ],
+  "id": "n-c6ea7de97585eb58"
+ },
+ {
+  "titulo": "Auger-Aliassime visita o Togo, terra natal do pai, e reforça projeto social",
+  "resumo": "Nas férias, o canadense Félix Auger-Aliassime, de 26 anos, viajou ao Togo, país onde nasceu seu pai, Sam Aliassime. Ele tem dedicado parte do período a um projeto social que beneficia milhares de crianças, visitando escolas e comunidades.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/aliassime-visita-pais-natal-do-pai-e-reforca-acoes-sociais.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T17:10:20Z",
+  "criadoEm": "2026-12-02T17:36:57Z",
+  "idsRobo": [
+   "99aae6de387426ce"
+  ],
+  "id": "n-99aae6de387426ce"
+ },
+ {
   "titulo": "João Fonseca não deve jogar o ATP de Buenos Aires, mas torneio mantém esperança",
   "resumo": "Segundo um jornalista da Fox Sports da Argentina, João Fonseca em princípio não jogará o ATP 250 de Buenos Aires, que começa em 8 de fevereiro. O torneio foi lançado oficialmente nesta quarta-feira, e o diretor Martín Jaite disse que a organização ainda conversa com o brasileiro: \"Vamos esperá-lo até o último momento, é um jogador muito importante para o torneio\". Fonseca foi campeão em Buenos Aires em 2025 e caiu na estreia em 2026. Por enquanto, ele está confirmado no Rio Open e deve defender o Brasil contra a Holanda na Copa Davis, de 5 a 7 de fevereiro.",
   "categoria": "Brasileiros",
