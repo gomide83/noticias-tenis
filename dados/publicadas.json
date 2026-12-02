@@ -1,5 +1,77 @@
 [
  {
+  "titulo": "João Fonseca não deve jogar o ATP de Buenos Aires, mas torneio mantém esperança",
+  "resumo": "Segundo um jornalista da Fox Sports da Argentina, João Fonseca em princípio não jogará o ATP 250 de Buenos Aires, que começa em 8 de fevereiro. O torneio foi lançado oficialmente nesta quarta-feira, e o diretor Martín Jaite disse que a organização ainda conversa com o brasileiro: \"Vamos esperá-lo até o último momento, é um jogador muito importante para o torneio\". Fonseca foi campeão em Buenos Aires em 2025 e caiu na estreia em 2026. Por enquanto, ele está confirmado no Rio Open e deve defender o Brasil contra a Holanda na Copa Davis, de 5 a 7 de fevereiro.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/fonseca-nao-jogara-buenos-aires-torneio-tem-esperancas/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T17:03:15Z",
+  "criadoEm": "2026-12-02T17:07:15Z",
+  "idsRobo": [
+   "fc1b1bc7374053c1"
+  ],
+  "id": "n-fc1b1bc7374053c1"
+ },
+ {
+  "titulo": "Dados mostram Alcaraz, Sinner e Zverev como possível novo \"Big 3\" do tênis",
+  "resumo": "Desde 2024, o alemão Alexander Zverev, o italiano Jannik Sinner e o espanhol Carlos Alcaraz lideram o ranking. Segundo o Tenis News, eles são o terceiro trio da história a alcançar esse feito, o que levanta o debate sobre um possível novo Big 3 no esporte.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/os-dados-que-mostram-alcaraz-sinner-zverev-novo-big-3/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T16:47:46Z",
+  "criadoEm": "2026-12-02T17:07:15Z",
+  "idsRobo": [
+   "4116905166181282"
+  ],
+  "id": "n-4116905166181282"
+ },
+ {
+  "titulo": "L'Équipe elege Jodar, Fery, Blockx, Gea e Kouamé como revelações da ATP em 2026",
+  "resumo": "Com a temporada encerrada pelo título da Itália na Copa Davis sobre a Espanha, o jornal francês L'Équipe fez um balanço do ano. O jornal selecionou cinco jogadores que se revelaram em 2026, depois de impressionarem em Grand Slams ou em outros torneios: Jodar, Fery, Blockx, Gea e Kouamé.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "L'Équipe",
+    "link": "https://www.lequipe.fr/Tennis/Actualites/Jodar-fery-blockx-gea-kouame-nos-revelations-atp-en-2026/1747914#at_medium=RSS_feeds",
+    "idioma": "fr"
+   }
+  ],
+  "publicadoEm": "2026-12-02T16:47:00Z",
+  "criadoEm": "2026-12-02T17:07:15Z",
+  "idsRobo": [
+   "617f09d935096426"
+  ],
+  "id": "n-617f09d935096426"
+ },
+ {
+  "titulo": "Landaluce: \"Fonseca vai tirar proveito desse revés para voltar mais forte\"",
+  "resumo": "O espanhol Martin Landaluce, principal nome da edição de 2026 do Next Gen Finals, falou sobre João Fonseca em conversa com a imprensa de seu país antes do torneio que reúne os melhores jovens da temporada. Segundo o TenisBrasil, ele disse acreditar que o brasileiro vai aproveitar o revés para voltar mais forte.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/landaluce-fonseca-vai-tirar-proveito-desse-reves-para-voltar-mais-forte.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T16:42:03Z",
+  "criadoEm": "2026-12-02T17:07:15Z",
+  "idsRobo": [
+   "59586bc78d132e4d"
+  ],
+  "id": "n-59586bc78d132e4d"
+ },
+ {
   "titulo": "Governo austríaco questiona critérios de naturalização após caso Potapova",
   "resumo": "As recentes declarações de Anastasia Potapova na Rússia repercutiram no governo da Áustria. O vice-chanceler e ministro do Esporte, Andreas Babler, defendeu mudanças no processo de naturalização de atletas. Ele falou sobre o tema em entrevista à rádio Ö1.",
   "categoria": "WTA",
