@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Resumo do dia dos brasileiros – 01/12",
+  "resumo": "A terça-feira foi de vitórias para os brasileiros nos Challengers: Felipe Meligeni bateu o colombiano Juan Sebastian Gomez por duplo 6/2 em Bogotá e ficou perto do qualificatório do Australian Open, enquanto Igor Marcondes e Paulo Saraiva avançaram às oitavas em Temuco. No feminino, Laura Pigossi e Carol Meligeni foram às oitavas do WTA de Quito, e Gabriela Cé venceu por duplo 6/1 no W50 de Punta Cana. No M25 de Alphaville, os três brasileiros mais bem cotados estrearam com vitória, e dez brasileiros avançaram no juvenil J30 de Luque, no Paraguai. Fora das quadras, João Fonseca admitiu desgaste mental em 2026 e revelou que buscou ajuda psicológica, além de concorrer ao prêmio de favorito dos fãs da ATP. Leonardo Storck recebeu convite para um Challenger no Rio de Janeiro.",
+  "categoria": "Brasileiros",
+  "fontes": [],
+  "publicadoEm": "2026-12-02T00:37:30Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [],
+  "id": "resumo-2026-12-01"
+ },
+ {
   "titulo": "Brasileiros favoritos estreiam com vitória no M25 de Alphaville",
   "resumo": "Os três brasileiros mais bem cotados do Torneio Internacional Masculino de Tênis, em Barueri (SP), confirmaram o favoritismo e venceram na estreia. Entre eles está Nicolas Zanellato, segundo cabeça de chave. O M25 é disputado nas quadras sintéticas do Alphaville Tênis Clube e distribui US$ 30 mil em prêmios.",
   "categoria": "Brasileiros",
@@ -97,6 +107,24 @@
   "id": "n-326f3494697bb1c1"
  },
  {
+  "titulo": "Nadal não descarta ser treinador: \"Se algum filho meu quiser\"",
+  "resumo": "Rafael Nadal, ex-número 1 do mundo, admitiu que pode se tornar treinador no futuro. Em entrevista ao Brut, o espanhol falou sobre a relação com os filhos e com o esporte e indicou que a possibilidade existe caso algum filho queira. \"Acima de tudo, sou muito feliz por ser pai deles\", disse.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/nadal-possibilidade-treinador/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T23:30:40Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "aaaa29e6b9216f89"
+  ],
+  "id": "n-aaaa29e6b9216f89"
+ },
+ {
   "titulo": "ATP divulga primeiros indicados aos prêmios de 2026; ausência do pai de Jodar gera polêmica",
   "resumo": "A ATP anunciou os primeiros indicados aos prêmios da temporada, com vencedores revelados na Semana de Premiação, a partir de 14 de dezembro. Jodar e Fery concorrem a revelação, e os aposentados Gael Monfils e Stan Wawrinka disputam o prêmio de esportividade. Goran Ivanisevic e Sébastien Villette estão entre os indicados a técnico do ano, categoria em que a ausência do pai e treinador de Rafael Jodar gerou polêmica.",
   "categoria": "ATP",
@@ -177,6 +205,48 @@
   "id": "n-36524632c19941ea"
  },
  {
+  "titulo": "João Fonseca inicia a pré-temporada de olho em 2027",
+  "resumo": "João Fonseca já começou a pré-temporada visando 2027. Segundo análise do Tenis News, a temporada de 2026 foi pesada em vários aspectos para o brasileiro de 20 anos, atual número 46 do mundo, e o momento é de recomeço depois de ele \"recalcular a rota\".",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/o-importante-recomeco-para-joao-fonseca-apos-choque-de-realidade/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T22:00:31Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "c8eb78cca27c0d6c"
+  ],
+  "id": "n-c8eb78cca27c0d6c"
+ },
+ {
+  "titulo": "Wawrinka alerta para onda de lesões e critica calendário dos jogadores",
+  "resumo": "Stan Wawrinka comentou a série de lesões entre os jovens do circuito, lembrando que Jannik Sinner e Carlos Alcaraz tiveram problemas físicos sérios em 2026. Sinner não joga desde Wimbledon e passou por cirurgia no joelho. Para o suíço, o calendário que a maioria dos jogadores monta hoje não é pensado para o longo prazo.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/stan-wawrinka-shares-theory-why-220000396.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/learning-wrong-way-stan-wawrinka-warning-crazy-injury-sinner-modern-tennis",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T22:00:00Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "35d26e4740a4fc41",
+   "5d2d6590f9c58b2a"
+  ],
+  "id": "n-35d26e4740a4fc41"
+ },
+ {
   "titulo": "Rennae Stubbs critica escalação de Alcaraz nas duplas da final da Davis",
   "resumo": "A australiana Rennae Stubbs, treinadora de Serena Williams, criticou em seu podcast a decisão da Espanha de escalar Carlos Alcaraz ao lado de Marcel Granollers no jogo de duplas que decidiu a final da Copa Davis. \"Ele não tem ideia\", disse ela sobre a atuação do número 3 do mundo na modalidade.",
   "categoria": "ATP",
@@ -223,6 +293,78 @@
    "fefcb4069f227782"
   ],
   "id": "n-4361179c3914f001"
+ },
+ {
+  "titulo": "Wawrinka conta como foi enfrentar o Big 3 no auge",
+  "resumo": "No podcast Served, de Andy Roddick, Stan Wawrinka falou sobre como foi enfrentar Roger Federer, Rafael Nadal e Novak Djokovic no auge e evitou comparações. Campeão de três Grand Slams e ex-número 3 do mundo, o suíço se aposentou há um mês, depois de duas décadas de carreira. Segundo o Tennis365, ele citou como vantagem o fato de ter passado despercebido.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/wawrinka-curioso-recurso-sobreviver-big-3/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeXpoN1ZaeFJoUWkxaWcxV3BFTmRlM2tyamdVODk5QU9PeWotMU96dEN6RVgyMjRWWTh5SGcxdXlQQnE3YWFkZnh5a0ktaV85X3VrWk0tTW9ERWxSRnFjRmgyTkN2U0JVbjhtQXhiRnZ3ZUZoMk1EQUJRQzQyenhWanh5ZGRUMUVDR2t5blloeTV6RXpSbFcySHNfVDd4S3U0NlhERV93VFk1ZmI4VkZUTjJvcGxfZjhGS05ScFRSa3VSbE1CdnJHOVIwTFlXMFlfWnFlVThUaXdUSTVVcXcwdWNXZw?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/stan-wawrinka-unique-advantage-had-over-federer-nadal-djokovic-murray",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T21:00:35Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "1e5641a0e8448a0a",
+   "449878c47554e038",
+   "25a139678647133e"
+  ],
+  "id": "n-1e5641a0e8448a0a"
+ },
+ {
+  "titulo": "Zverev supera Sinner e Alcaraz em desempenho nos Grand Slams de 2026",
+  "resumo": "Alexander Zverev teve um retrospecto impressionante nos Grand Slams de 2026, ano em que foi campeão de Roland Garros e do US Open. O alemão termina a temporada como número 1 do mundo, à frente de Jannik Sinner e Carlos Alcaraz. Segundo o Bola Amarela, neste século ele só fica atrás do Big 3 nesses números.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/zverev-supera-sinner-alcaraz-marca-grand-slams/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX2I5dlVRUnhPUXJYb2EzRjFvcW52TDdyT21DUUpFWHBtbGg3M0M2eTNxaU5fNjF3MkZ0MmFNdmo1MXNpZ1lsMG1IVXVCLXUxY1VEQ1NjZEdmXzZ0emYyRGZvYjRLSHNnT0JYbXo4cF9obnA2bUxqUS15M09xRXVfZEd1SksycGtobjFTWGZacjU0N3c5eWhYdDNrZmdMTklxUDBPcEFGSklzSHQwRUhkM0lhYndkVzVJQjVCeFU0TF9vVjU0bGlBMmpB?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T21:00:00Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "78befbbe570a5a41",
+   "424a8c291eade4b6"
+  ],
+  "id": "n-78befbbe570a5a41"
+ },
+ {
+  "titulo": "Paulistano vence as três categorias que disputou no Brasileiro Interclubes",
+  "resumo": "O Clube Athletico Paulistano venceu as três categorias que disputou, nos 14, 16 e 18 anos do feminino, no Master do Campeonato Brasileiro Interclubes de Tênis por Equipes. Com isso, o clube conquistou o bicampeonato feminino da competição, realizada em Brasília no último fim de semana.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/paulistano-vence-as-tres-categorias-que-disputou-no-brasileiro-interclubes.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T20:38:02Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "7b7690adae22d0a3"
+  ],
+  "id": "n-7b7690adae22d0a3"
  },
  {
   "titulo": "João Fonseca admite desgaste mental e revela que buscou ajuda psicológica",
@@ -309,6 +451,48 @@
   "id": "n-4b2cb028765976ab"
  },
  {
+  "titulo": "Elise Mertens anuncia noivado com seu técnico",
+  "resumo": "A belga Elise Mertens, de 31 anos, revelou em publicação nas redes sociais no domingo que vai se casar com seu treinador. O anúncio vem depois de uma temporada de 2026 de grande destaque e poucas semanas após Anna Kalinskaya também anunciar noivado.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/apos-grande-temporada-mertens-anuncia-noivado-com-seu-tecnico.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T20:06:46Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "d2d94762924d32bd"
+  ],
+  "id": "n-d2d94762924d32bd"
+ },
+ {
+  "titulo": "Corretja sai em defesa da equipe espanhola após derrota na final da Davis",
+  "resumo": "Alex Corretja, campeão da Copa Davis em 2000, defendeu os jogadores da Espanha das críticas recebidas depois da derrota para a Itália na final, em Bolonha. Os italianos venceram por 2 a 1 e conquistaram o quarto título consecutivo.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/corretja-sai-defesa-equipe-espanhola-davis/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/alex-corretja-defends-spain-davis-200000040.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T20:00:00Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "0140ed26e4d9e76a",
+   "12ae27fe94005be1"
+  ],
+  "id": "n-0140ed26e4d9e76a"
+ },
+ {
   "titulo": "Gabriela Cé vence por duplo 6/1 e vai às oitavas do W50 de Punta Cana",
   "resumo": "Gabriela Cé, número 354 do mundo e cabeça de chave 6, derrotou a chinesa Baotong Xu por 6/1 e 6/1, em 1h19 de jogo, e avançou às oitavas de final do W50 de Punta Cana, disputado no saibro. Rebeca Pereira caiu na estreia do torneio.",
   "categoria": "Brasileiros",
@@ -357,6 +541,24 @@
   "id": "n-3c429d278ac245f2"
  },
  {
+  "titulo": "Sinner contrata Magnus Norman como técnico para 2027",
+  "resumo": "Jannik Sinner contratou o sueco Magnus Norman como novo treinador para a temporada de 2027, no lugar de Darren Cahill, que está de saída. Norman foi técnico de Stan Wawrinka, que comentou a escolha do italiano.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/stan-wawrinka-gives-honest-opinion-190000834.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T19:00:00Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "6f60c971fc10578d"
+  ],
+  "id": "n-6f60c971fc10578d"
+ },
+ {
   "titulo": "Federer e Nadal voltam a treinar juntos em Mallorca",
   "resumo": "Roger Federer e Rafael Nadal se reencontraram em quadra para um treino em Mallorca, durante as comemorações dos 10 anos da Rafa Nadal Academy. Segundo o Yahoo Sports, é a primeira vez em quatro anos que os dois voltam a jogar juntos, e o espanhol deu a entender que pode haver um novo encontro no futuro.",
   "categoria": "Outros",
@@ -379,6 +581,30 @@
    "d355286302887b48"
   ],
   "id": "n-830b992a7136fc7c"
+ },
+ {
+  "titulo": "Potapova joga exibição na Rússia e é cobrada pela federação austríaca",
+  "resumo": "Anastasia Potapova, número 28 do mundo, disputou um torneio de exibição em São Petersburgo, na Rússia, entre 27 e 29 de novembro. A participação provocou reação de Richard Grasl, presidente da Federação Austríaca de Tênis, que cobrou explicações. A tenista, que tem cidadania austríaca, declarou que ainda se sente russa.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/dirigente-cobra-top-30-torneio-russia/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/anastasia-potapova-says-she-still-175626182.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T17:56:26Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "ec5c88d4b00af5e9",
+   "747150a616d07eaa"
+  ],
+  "id": "n-ec5c88d4b00af5e9"
  },
  {
   "titulo": "Leonardo Storck recebe convite para disputar Challenger no Rio de Janeiro",
@@ -415,6 +641,114 @@
    "608857e8cdf91b73"
   ],
   "id": "n-608857e8cdf91b73"
+ },
+ {
+  "titulo": "Técnico de Rybakina critica calendário e avisa que ela jogará menos",
+  "resumo": "Stefano Vukov, treinador da número 1 do mundo, Elena Rybakina, criticou duramente o calendário do circuito em entrevista ao Meta-Ratings. \"Provavelmente vamos jogar menos na próxima temporada, independentemente das punições. O calendário é simplesmente terrível\", afirmou o croata.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/tecnico-rybakina-detona-calendario/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ2MtZTRCeVdEeV84cUJnNUEyNGxtaUJZaTZ3OHZvUjYzMjVTUjJOa0o2ZTRWZUNsT0R2M2kxUWRWaXBNX2FmVUNDNHdXLVAxNlhIN2wxWENfUW5UZm1TOS1MSDBuTUxDSkh5TGR6eFA0OWJkNGtPY3dqOXpLM1cxaGEydlo5cWNmRloxUFZyR1pLX1VDVm5jMi1FV2pqck1UbXpOVjJIRXByZnBieWVHTkw4bG8xdWZiWHJxVkpjcUlaekt0MEpCZjJtejB4al92czRXaFBHb1h6SUs1YmZuMWNNU1NPTmZGNjBj?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T14:41:47Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "436baeae18bf9fc9",
+   "e532db537d91d639"
+  ],
+  "id": "n-436baeae18bf9fc9"
+ },
+ {
+  "titulo": "Ferrer critica formato da Copa Davis após vice da Espanha: \"Não é justo\"",
+  "resumo": "Capitão da Espanha, David Ferrer criticou o formato atual da Copa Davis depois da derrota para a Itália na final de domingo. Para ele, o formato não faz justiça aos bons jogadores. No jogo decisivo, de duplas, Lorenzo Musetti e Andrea Vavassori venceram Carlos Alcaraz e Marcel Granollers.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/ferrer-critica-formato-davis/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/david-ferrer-davis-cup-format-complaint",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T14:00:43Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "a406e285dfcafc49",
+   "6a5c47fd629e099d"
+  ],
+  "id": "n-a406e285dfcafc49"
+ },
+ {
+  "titulo": "Médico considera otimista a previsão de retorno de Sinner",
+  "resumo": "A data prevista para a volta de Jannik Sinner às quadras foi questionada por um médico, que considera a previsão otimista. O italiano passou recentemente por uma cirurgia no joelho e está fora do Australian Open de 2027. Antes de operar, ele tentou se recuperar sem cirurgia.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/jannik-sinner-projected-return-date-130000204.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T13:00:00Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "d87ede82260f0b74"
+  ],
+  "id": "n-d87ede82260f0b74"
+ },
+ {
+  "titulo": "Australian Open planeja nova quadra central para 20 mil pessoas",
+  "resumo": "O Australian Open trabalha no projeto de uma nova quadra central para 20 mil espectadores em seu complexo, em Melbourne. A atual quadra principal, a Rod Laver Arena, tem capacidade para 15 mil pessoas e costuma lotar em várias sessões. A edição de 2027 do torneio começa em 17 de janeiro.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/australian-open-planeja-quadra-20-mil/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T11:43:51Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "46561ff64787e151"
+  ],
+  "id": "n-46561ff64787e151"
+ },
+ {
+  "titulo": "Roddick volta a criticar a Copa Davis: \"Só mantém o nome\"",
+  "resumo": "O ex-número 1 do mundo Andy Roddick voltou a atacar o formato da Copa Davis ao comentar o tetracampeonato consecutivo da Itália. O norte-americano criticou as mudanças feitas na competição desde 2019, disse que hoje é um evento completamente diferente e questionou a disputa tão no fim do ano.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/roddick-detona-formato-da-davis-so-mantem-o-nome.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/andy-roddick-brutal-verdict-davis-cup-completely-different-event",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T11:16:04Z",
+  "criadoEm": "2026-12-02T00:37:30Z",
+  "idsRobo": [
+   "0bc81617bb5757c5",
+   "b339d380d21ce8d8"
+  ],
+  "id": "n-0bc81617bb5757c5"
  },
  {
   "titulo": "Resumo do dia dos brasileiros – 30/11",
