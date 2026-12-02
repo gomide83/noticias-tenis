@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "Paulo Saraiva vai às quartas em Temuco e garante o melhor ranking da carreira",
+  "resumo": "Paulo Saraiva, número 446 do mundo, se classificou nesta quarta-feira para as quartas de final do Challenger 75 de Temuco, no Chile, torneio em piso duro com premiação de US$ 107 mil. O brasiliense venceu o americano Ryan Dickerson, 852º colocado, por duplo 6/4. Segundo o Tenis News, o resultado garante a ele o melhor ranking da carreira.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/saraiva-quartas-temuco-melhor-ranking/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T19:12:35Z",
+  "criadoEm": "2026-12-02T19:38:18Z",
+  "idsRobo": [
+   "1dac7932b09db057"
+  ],
+  "id": "n-1dac7932b09db057"
+ },
+ {
+  "titulo": "Bertolucci deixa aviso a Sinner sobre o que ele não deve fazer",
+  "resumo": "Bertolucci deixou um aviso a Jannik Sinner, apontando o que o italiano \"não deve mesmo fazer\", segundo o Tennis World Italia. A fonte não trouxe mais detalhes no trecho disponível.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObjdfOXhydUVOMGVzTlhwSHlrbTk1emZUQUlnSmpyeXFHRlFoa0d3LUJ0LXVVbURkMkxHa1VLcWFYdEVJMGg0YkdGUzNNY0V4VjB1UVJIZFJaTU43MFF0alJ0dndqUDVrNlpUVjRjajBwcXd3NEVuUFpfaWxBS1FJcG55dUJXZDNpNlZHbkY4NHdjSmVQUmtrTFRPTmVjZXI5eWZNX1ZPZk5HYmFueWZKQjNzMG5QN2NfYzd5M0lXMmJIZWRVdUU2aVlkZWlJR0M0aEE?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T19:00:42Z",
+  "criadoEm": "2026-12-02T19:38:18Z",
+  "idsRobo": [
+   "e50d04adffccd419"
+  ],
+  "id": "n-e50d04adffccd419"
+ },
+ {
   "titulo": "Site analisa as estatísticas de devolução de Swiatek após ano difícil",
   "resumo": "O Yahoo Sports publicou uma análise das estatísticas de devolução de saque de Iga Swiatek em 2026. Segundo o texto, a ex-número 1 do mundo não conseguiu dar sequência à boa temporada de 2025, ano em que conquistou seu primeiro título de Wimbledon.",
   "categoria": "WTA",
