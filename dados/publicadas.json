@@ -1,5 +1,83 @@
 [
  {
+  "titulo": "Site analisa as estatísticas de devolução de Swiatek após ano difícil",
+  "resumo": "O Yahoo Sports publicou uma análise das estatísticas de devolução de saque de Iga Swiatek em 2026. Segundo o texto, a ex-número 1 do mundo não conseguiu dar sequência à boa temporada de 2025, ano em que conquistou seu primeiro título de Wimbledon.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/iga-swiatek-return-statistics-over-190000773.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T19:00:00Z",
+  "criadoEm": "2026-12-02T19:08:49Z",
+  "idsRobo": [
+   "8af6c27f18becc81"
+  ],
+  "id": "n-8af6c27f18becc81"
+ },
+ {
+  "titulo": "Felipe Meligeni vence a sétima seguida e vai às quartas em Bogotá",
+  "resumo": "Campeão em Florianópolis no último domingo, Felipe Meligeni chegou nesta quarta-feira à sétima vitória consecutiva e se classificou para as quartas de final do Challenger 75 de Bogotá, na Colômbia. O torneio é disputado no saibro e tem premiação de US$ 107 mil. Segundo o Tenis News, o resultado deixa o brasileiro mais perto do top 200.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/meligeni-mantem-embalo-quartas-bogota-aproxima-top-200/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/meligeni-vence-a-setima-seguida-e-se-garante-nas-quartas-em-bogota.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T18:56:40Z",
+  "criadoEm": "2026-12-02T19:08:49Z",
+  "idsRobo": [
+   "7a0046cbabc9ddee",
+   "763bb2e8da077c08"
+  ],
+  "id": "n-7a0046cbabc9ddee"
+ },
+ {
+  "titulo": "Ben Shelton leva multa de 35 dólares em visita à Universidade da Flórida",
+  "resumo": "Ben Shelton voltou à Universidade da Flórida para assistir ao jogo de basquete do Florida Gators contra o Duke Blue Devils, e a visita terminou com uma multa inesperada de 35 dólares. O tenista norte-americano reagiu com bom humor ao episódio, segundo o Yahoo Sports. Antes de se destacar no circuito da ATP, ele jogou tênis universitário.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/college-sports/articles/ben-shelton-drops-2-word-182507384.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T18:25:07Z",
+  "criadoEm": "2026-12-02T19:08:49Z",
+  "idsRobo": [
+   "ce0100f43878dccd"
+  ],
+  "id": "n-ce0100f43878dccd"
+ },
+ {
+  "titulo": "Svitolina foi quem mais venceu jogadoras do top 10 em 2026",
+  "resumo": "Elina Svitolina fechou 2026 com 11 vitórias sobre adversárias do top 10, a maior marca do circuito feminino, uma a mais que a número 1 do mundo, Elena Rybakina, segundo levantamento do Tennis365. Três dessas vitórias vieram na campanha até a final do WTA Finals e outras três no título do Aberto da Itália. A ucraniana terminou a temporada como número 6 do mundo e foi vice do WTA Finals, perdendo a decisão para Mirra Andreeva.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/elina-svitolina-2026-mirra-andreeva-elena-rybakina",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T18:00:32Z",
+  "criadoEm": "2026-12-02T19:08:49Z",
+  "idsRobo": [
+   "8cda81da1139eff8"
+  ],
+  "id": "n-8cda81da1139eff8"
+ },
+ {
   "titulo": "Fritz já está de volta às quadras no World Team Tennis",
   "resumo": "Taylor Fritz voltou a jogar pouco depois de encerrar a temporada de 2026 da ATP. O norte-americano está disputando o evento do World Team Tennis. O Yahoo Sports destaca ainda uma estatística em que ele foi o melhor do circuito pelo segundo ano seguido.",
   "categoria": "ATP",
