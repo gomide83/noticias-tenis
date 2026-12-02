@@ -1,5 +1,77 @@
 [
  {
+  "titulo": "Ruud foi o atleta norueguês que mais pagou imposto no país em 2025",
+  "resumo": "A Noruega divulgou sua lista de rendimentos fiscais de 2025, e Casper Ruud lidera com folga o top 100 dos atletas noruegueses que mais pagaram impostos. Segundo o site Punto de Break, citado pelo TenisBrasil, o tenista pagou quase o dobro do segundo colocado.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/ruud-e-o-atleta-noruegues-que-mais-pagou-imposto-em-seu-pais-em-2025.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T21:05:35Z",
+  "criadoEm": "2026-12-02T21:08:11Z",
+  "idsRobo": [
+   "7cf4e8c8ca47a786"
+  ],
+  "id": "n-7cf4e8c8ca47a786"
+ },
+ {
+  "titulo": "Karolina Pliskova sobe 992 posições no ranking e volta ao top 100 em 2026",
+  "resumo": "A ex-número 1 do mundo Karolina Pliskova voltou ao top 100 da WTA em 2026, depois de subir 992 posições no ranking ao longo do ano, segundo o site Tennishead. A tcheca havia sofrido uma lesão no pé perto do fim da temporada de 2025.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/shes-the-former-world-number-one-player-who-climbed-992-places-in-the-wta-rankings-this-year/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T21:00:00Z",
+  "criadoEm": "2026-12-02T21:08:11Z",
+  "idsRobo": [
+   "e63ab6d25f04b85f"
+  ],
+  "id": "n-e63ab6d25f04b85f"
+ },
+ {
+  "titulo": "CazéTV fecha acordo para transmitir com exclusividade o jogo entre João Fonseca e Alcaraz",
+  "resumo": "Segundo a coluna Outro Canal, do UOL, a CazéTV fechou um acordo para transmitir com exclusividade a partida entre João Fonseca e Carlos Alcaraz. A fonte não trouxe mais detalhes no trecho disponível.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "UOL",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNekFwSFVTLUprQlB4NS03blpyQVNyX3V0dXpDTUV6aklpejZYazFBdGhFclF5eUVFRlg0Z3M4M1lEbFE5RnRTY04wYmpEdG1EOGtxUXJPU0NHVU9uUWEyVlVzRThrZXlkQzBrTDEzbkF3M1NjTGtWSnNhZDRrZnJtdTB4dXdESUo5VTNBV0o3WEVLd3N3bFRMU2tNN2VMc2Q4Y3NWY29IaXRmeXVVTU8wUjNlWVBMMFNJZDBTVmhkLTB4YjM2TEZsS2JRS3hzNENxV2JIWUxDRUlreEV6cEJUMzJWY0VXWkxBTVE?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T20:51:57Z",
+  "criadoEm": "2026-12-02T21:08:11Z",
+  "idsRobo": [
+   "bfe720aad82ac36b"
+  ],
+  "id": "n-bfe720aad82ac36b"
+ },
+ {
+  "titulo": "Resultados dos brasileiros nesta quarta: Meligeni, Marcondes e Saraiva avançam",
+  "resumo": "Felipe Meligeni, cabeça de chave 4, venceu o mexicano Alan Magadan por 7/6 (9/7) e 6/4 nas oitavas do Challenger 75 de Bogotá. Em Temuco, Igor Marcondes avançou com o abandono do chileno Diego Flores quando vencia por 4/0, e Paulo Saraiva bateu o americano Ryan Dickerson por duplo 6/4. No WTA 125 de Quito, Carol Meligeni perdeu para a argentina Julia Riera por 6/4 e 6/1. No W50 de Punta Cana, Luiza Fullana caiu na primeira rodada diante de Laetitia Purchartova, por 6/3, 2/6 e 6/3.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/resultados-quarta-feira-tenis-brasileiros/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T20:44:22Z",
+  "criadoEm": "2026-12-02T21:08:11Z",
+  "idsRobo": [
+   "3766c1aebc8723d8"
+  ],
+  "id": "n-3766c1aebc8723d8"
+ },
+ {
   "titulo": "Carol Meligeni é eliminada por Julia Riera na segunda rodada do WTA 125 de Quito",
   "resumo": "A campanha da paulista Carolina Meligeni no WTA 125 de Quito, no Equador, terminou nesta quarta-feira. Ela foi superada pela argentina Julia Riera, cabeça de chave 3, em sets diretos, com parciais de 6/4 e 6/1, em 71 minutos de jogo. Com a vitória, Riera se classificou para as quartas de final.",
   "categoria": "Brasileiros",
@@ -40,6 +112,24 @@
    "97c79f11aea494d8"
   ],
   "id": "n-efae76ff6b868c85"
+ },
+ {
+  "titulo": "Site lista cinco jogadores que perderiam com convites a Kyrgios e Serena no Australian Open",
+  "resumo": "O Tennis365 publicou uma lista de cinco tenistas que seriam os mais prejudicados caso Nick Kyrgios e Serena Williams recebam convites para o Australian Open. Segundo o site, esses jogadores aguardam com apreensão a decisão do torneio.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/nick-kygios-serena-williams-australian-open-wildcards",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-02T20:00:39Z",
+  "criadoEm": "2026-12-02T21:08:11Z",
+  "idsRobo": [
+   "09a125b2f48119d0"
+  ],
+  "id": "n-09a125b2f48119d0"
  },
  {
   "titulo": "Paulo Saraiva vai às quartas em Temuco e garante o melhor ranking da carreira",
