@@ -10,6 +10,24 @@
   "id": "resumo-2026-12-01"
  },
  {
+  "titulo": "Andrade e Sakamoto perdem para colombianos na estreia em Bogotá",
+  "resumo": "Os brasileiros Andrade e Sakamoto foram eliminados na estreia do Challenger 75 de Bogotá, na Colômbia, ao perderem para tenistas da casa nesta terça-feira. Foram três duelos entre colombianos e brasileiros no dia: no primeiro, o paulista Felipe Meligeni levou a melhor, mas nos dois seguintes os donos da casa venceram.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/colombianos-derrotam-andrade-e-sakamoto-na-estreia-em-bogota.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-02T00:36:30Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "95447771f3c34d6b"
+  ],
+  "id": "n-95447771f3c34d6b"
+ },
+ {
   "titulo": "Brasileiros favoritos estreiam com vitória no M25 de Alphaville",
   "resumo": "Os três brasileiros mais bem cotados do Torneio Internacional Masculino de Tênis, em Barueri (SP), confirmaram o favoritismo e venceram na estreia. Entre eles está Nicolas Zanellato, segundo cabeça de chave. O M25 é disputado nas quadras sintéticas do Alphaville Tênis Clube e distribui US$ 30 mil em prêmios.",
   "categoria": "Brasileiros",
@@ -559,6 +577,66 @@
   "id": "n-6f60c971fc10578d"
  },
  {
+  "titulo": "Jodar, Zverev e Alcaraz lideram estatística de \"atropelos\" em 2026",
+  "resumo": "Um levantamento mostra os tenistas que mais venceram sets por 6/0 ou 6/1 em torneios do ATP Tour na temporada 2026. O jovem espanhol Rafael Jodar, sensação do ano e número 10 do mundo, ganhou 22 sets com esses placares, quatro deles por 6/0. Alexander Zverev e Carlos Alcaraz também aparecem entre os líderes.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/jodar-zverev-e-alcaraz-lideram-atropelos-26/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T18:43:47Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "c7ad247b2dee8bd4"
+  ],
+  "id": "n-c7ad247b2dee8bd4"
+ },
+ {
+  "titulo": "Rick Macci: se Sinner voltar em plena forma, Zverev perde espaço",
+  "resumo": "O técnico Rick Macci acredita que Alexander Zverev pode ficar atrás de Carlos Alcaraz e Jannik Sinner quando o italiano estiver totalmente recuperado. Para ele, se Sinner voltar em plena forma, será \"boa noite\" para o alemão.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/rick-macci-zverev-jannik-comes-184133321.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ3FtTkRoT2Z6dlk5VFdjWkNYNlpEbWhxMlROeGZJamJfdVk3dGcxdjY0ZERwYk1KMDNjakl5VlZ5TGtWMFZKMjNsUjVuNU0xdDVLR09Zenp5eUlkMkhMc01Da0Q2Y0h3bnAyTjB1dnNHd3lWQjVtRTduTXJ6N0VWOUMxOXdTM055MFBYWkJ1WGRBR3M0OHNIc0ZKTUhPX3Jkb3lyVzlUSGJzUkZKWndXOGl6SV8xdmVxUlFDVWpYZWo3dHRTNFgxbEJ2TkRaNWJCRE83eEdJX3RpbVRtZk5XX1BtRnpTTEI1TWo5LTJyTQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T18:41:33Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "22f1b7a328856e08",
+   "b905997ebbcebf08"
+  ],
+  "id": "n-22f1b7a328856e08"
+ },
+ {
+  "titulo": "Bublik explica as razões do sucesso de Zverev em 2026",
+  "resumo": "O cazaque Alexander Bublik comentou os motivos do sucesso de Alexander Zverev, que chegou ao número 1 do mundo e ganhou dois troféus de Grand Slam na temporada 2026. Ele comparou o alemão com Carlos Alcaraz, que, segundo Bublik, já tinha tudo sob controle aos 18 anos.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/bublik-explica-razoes-para-o-sucesso-de-zverev/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T18:15:08Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "dacc4d47f7798d31"
+  ],
+  "id": "n-dacc4d47f7798d31"
+ },
+ {
   "titulo": "Federer e Nadal voltam a treinar juntos em Mallorca",
   "resumo": "Roger Federer e Rafael Nadal se reencontraram em quadra para um treino em Mallorca, durante as comemorações dos 10 anos da Rafa Nadal Academy. Segundo o Yahoo Sports, é a primeira vez em quatro anos que os dois voltam a jogar juntos, e o espanhol deu a entender que pode haver um novo encontro no futuro.",
   "categoria": "Outros",
@@ -581,6 +659,48 @@
    "d355286302887b48"
   ],
   "id": "n-830b992a7136fc7c"
+ },
+ {
+  "titulo": "Kouamé exalta Djokovic: \"Quero ser igual ou até melhor\"",
+  "resumo": "Aos 17 anos e prestes a estrear no Next Gen ATP Finals, o francês Moise Kouamé não esconde a admiração por Novak Djokovic. Uma das revelações do tênis francês na temporada, ele disse que quer igualar ou até superar o sérvio na parte física.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/kouame-exalta-djokovic-quero-ser-igual-ou-ate-melhor.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYTBlMEF5QmVJTkFNUkY5Mm1MWUkwWDJZMlJyUGdRaHNseHpZbWw5TEFieVVMRkdVR1Jsek9VYUVTQ0pHRVJYdks5Q2pKd3EwX0hLaWpzQ3JsX25sZmUtNXo2bVctcEhYUzQzZG1jSnZ6TkxiM3F0Z1p0M3ZERDUwSHhKOEozTEI0dExYaDdVd3NDTEdVNVNKMGhFWGlfVVRoME1YRlA3NnNtOEl3S0w3S2g5WkhRbXdYTDVSbnZEU0x3aENQYUJLaW40a0xtVnBXWF9tQm5JVUd4SmFIeTA0elowNA?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T18:00:41Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "05ceb082ea66749a",
+   "cde46c2534775386"
+  ],
+  "id": "n-05ceb082ea66749a"
+ },
+ {
+  "titulo": "Svitolina é criticada por chamar discurso de Andreeva de \"provocação\"",
+  "resumo": "Elina Svitolina classificou como \"provocação\" o discurso de Mirra Andreeva após a final do WTA Finals, em que a russa a parabenizou pela semana e pela temporada. No podcast de Rennae Stubbs, a jornalista Caitlin Thompson disse não ver provocação alguma nas palavras de Andreeva e questionou a reação da ucraniana. Stubbs lamentou que a guerra esteja entrando no tênis e disse que Svitolina está magoada, mas lembrou que Andreeva é uma adolescente.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/elina-svitolina-criticised-mirra-andreeva-provocation-wta-finals-speech",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T18:00:16Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "3e35175aafba9752"
+  ],
+  "id": "n-3e35175aafba9752"
  },
  {
   "titulo": "Potapova joga exibição na Rússia e é cobrada pela federação austríaca",
@@ -623,6 +743,66 @@
    "5485d48ef841e4e0"
   ],
   "id": "n-5485d48ef841e4e0"
+ },
+ {
+  "titulo": "Alcaraz defende Granollers após derrota nas duplas da final da Davis",
+  "resumo": "Carlos Alcaraz saiu em apoio a Marcel Granollers, seu parceiro de duplas na final da Copa Davis, depois que o espanhol publicou uma mensagem emocionada sobre a derrota decisiva para a Itália. Granollers virou alvo de críticas após o jogo, vencido por Lorenzo Musetti e Andrea Vavassori.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS2tnOTFmWURDbnVJYjRIOGp0WFIzcTVWNlUwQm91Q1MyTXk4U3BBeDRxTHhkOXFNVFBoQXVBTWVxQlp6MExLS3lBZUxONEkzcTVLT254VGxvMFk4bUluMkpJQ1hkX1VFM2JrV3hqaXBtQndIbHJRTHV3SjBjbjdNbG9xUl9rT3pSUFI0T0ZlV252bVpqQ1hMTm9wTUV6WTdwMksxeVVRWXBORk1FVmptQVYxekVFY1BMSnQ3bEhoUDUzYlIxdHNTZTQwZjUyRmR2RnJEZU9KamNxNnk1RHRqRjFuakg0VEMyQjVVdGRXSXZyMk12dFVXNjVmQnQ?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/carlos-alcaraz-consoles-partner-emotional-100317665.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T16:01:52Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "8cf90dcca6746ff2",
+   "75ab92f9a8382354"
+  ],
+  "id": "n-8cf90dcca6746ff2"
+ },
+ {
+  "titulo": "Australian Open anuncia noites beneficentes com Alcaraz, Rybakina e De Minaur",
+  "resumo": "O Australian Open divulgou a programação da semana de abertura de 2027, com noites beneficentes na Rod Laver Arena. Carlos Alcaraz está escalado para três das quatro noites, incluindo um duelo com Alex de Minaur e a disputa de um ponto que vale 1 milhão de dólares. Os atuais campeões Alcaraz e Elena Rybakina e a americana Coco Gauff estão entre as atrações.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-one-point-for-one-million-carlos-alcaraz-coco-gauff-and-more-headline-the-australian-opens-opening-event/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/australian-open-2027-charity-match-011257872.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/carlos-alcarazs-plans-before-2027-australian-open-exhibition-events",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPb0JGRU50Tkc1RVk4ZDBjVmVuUEV0R0VadFlRQWdLNTdYV3VlZklvYTFueWR0UXlLZ0U2WVU1N0ZCX3lBRXZ1b3gydmtwNUYzUUM4bjY1U0hoc1pFWUhFQ0E2TW5aWXNVc0wtZktuX2YtcmM1c0xhOUJWQzNhdDZWWTI2SEpBeHMxS0tZU1E3N1czVFl1R3FPbWFkRTM1S3NrYUgyb0VnMGQwd0pkZElialdSc3g1N1EtNjdHWVJqdUJaRmFVSEg2cEVTVFBvU1UwUlE2V0tYVjg4QWJKU3RrNE03UzFNX3k2enpscHBRaDc0UQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T16:00:41Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "5165110589536944",
+   "ac4e6fda7e9a5ff4",
+   "3636dbea7ff82807",
+   "82fb8f2139358b27"
+  ],
+  "id": "n-5165110589536944"
  },
  {
   "titulo": "Laura Pigossi e Carol Meligeni vão às oitavas do WTA de Quito",
@@ -691,6 +871,30 @@
   "id": "n-a406e285dfcafc49"
  },
  {
+  "titulo": "Eala define calendário de 2027 e diz que Olimpíadas são sonho de uma vida",
+  "resumo": "Alexandra Eala contou que começará 2027 na Nova Zelândia e seguirá para o Australian Open, em Melbourne. Depois, joga em Dubai e Doha, Indian Wells e Miami. A filipina também apontou os Jogos Olímpicos de Los Angeles, em 2028, como um grande objetivo: \"Acho que é o sonho de uma vida inteira jogar nas Olimpíadas\".",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/eala-revela-um-grande-objetivo/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/alex-eala-outlines-2027-schedule-huge-goal-olympics",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T13:07:50Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "b7f58534644e5f44",
+   "8363910bb832492f"
+  ],
+  "id": "n-b7f58534644e5f44"
+ },
+ {
   "titulo": "Médico considera otimista a previsão de retorno de Sinner",
   "resumo": "A data prevista para a volta de Jannik Sinner às quadras foi questionada por um médico, que considera a previsão otimista. O italiano passou recentemente por uma cirurgia no joelho e está fora do Australian Open de 2027. Antes de operar, ele tentou se recuperar sem cirurgia.",
   "categoria": "ATP",
@@ -707,6 +911,24 @@
    "d87ede82260f0b74"
   ],
   "id": "n-d87ede82260f0b74"
+ },
+ {
+  "titulo": "Shnaider vence \"Batalha dos Sexos\" e diz que qualquer top 500 bateria a nº 1 da WTA",
+  "resumo": "Diana Shnaider enfrentou um homem pela primeira vez no torneio de exibição Northern Palmyra Trophies, contra o aposentado Dan Evans, em jogo anunciado como \"Batalha dos Sexos\", e saiu vencedora. Mesmo assim, a russa afirmou que qualquer jogador do top 500 da ATP poderia vencer a número 1 do mundo da WTA.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-diana-shnaider-claims-any-atp-top-five-hundred-player-could-beat-the-wta-world-no-one/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T12:06:04Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "2c8775aaf3dd0f0b"
+  ],
+  "id": "n-2c8775aaf3dd0f0b"
  },
  {
   "titulo": "Australian Open planeja nova quadra central para 20 mil pessoas",
@@ -749,6 +971,102 @@
    "b339d380d21ce8d8"
   ],
   "id": "n-0bc81617bb5757c5"
+ },
+ {
+  "titulo": "Presidente da federação italiana causa polêmica: \"Não ligamos para o tênis no mundo\"",
+  "resumo": "Depois do quarto título seguido da Itália na Copa Davis, o presidente da federação italiana, Angelo Binaghi, disse que o país não se importa com o tênis no resto do mundo e que, quanto pior ele for, mais chances a Itália tem de ser a número 1. Ele também afirmou querer que o italiano se torne a língua do tênis mundial: \"Chega desse inglês\". As declarações foram criticadas por fãs de Carlos Alcaraz nas redes sociais.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-enough-with-this-english-jannik-sinners-federation-boss-says-italy-isnt-interested-in-world-tennis/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/insult-tennis-isn-t-insane-085912143.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-01T10:02:22Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "6e7f046b7973422d",
+   "96459d73df060d19"
+  ],
+  "id": "n-6e7f046b7973422d"
+ },
+ {
+  "titulo": "Meligeni pede calma a Guto Miguel: \"É muito fácil ser odiado e rotulado\"",
+  "resumo": "Fernando Meligeni comentou a polêmica de Guto Miguel no Challenger 75 de San Salvador, onde o brasileiro venceu na estreia e respondeu a provocações do italiano Matteo Covato com a frase \"é por isso que você é 700 do mundo\". O ex-top 25 disse que não tira a razão do jovem, mas que ele precisa se acalmar e que essa declaração não cabe hoje. \"O Guto não é um bad boy, é um baita de um menino\", afirmou, alertando que no circuito \"é muito fácil você ser odiado, ser rotulado\".",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/meligeni-pede-cuidado-a-guto-miguel-e-muito-facil-ser-odiado-e-rotulado/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T02:39:48Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "64aa92a4a31736d3"
+  ],
+  "id": "n-64aa92a4a31736d3"
+ },
+ {
+  "titulo": "Marcos Daniel diz que tênis brasileiro vive momento especial",
+  "resumo": "Ex-número 56 do mundo e hoje auxiliar-técnico do time brasileiro da Copa Davis, o gaúcho Marcos Daniel foi o entrevistado da semana no podcast do TenisBrasil. Ele falou da conquista e do trabalho desenvolvido pelo tênis italiano e disse acreditar que o Brasil tem boas chances de vencer a Holanda no saibro, em fevereiro.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/tenis-brasileiro-vive-momento-especial-garante-marcos-daniel.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T02:13:30Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "28fb364bef0d0d9f"
+  ],
+  "id": "n-28fb364bef0d0d9f"
+ },
+ {
+  "titulo": "Meligeni projeta até cinco brasileiros no top 100 em 2027",
+  "resumo": "No programa New Balls Please, Fernando Meligeni avaliou o momento do tênis masculino profissional do Brasil e disse ver um 2027 próspero, projetando até cinco brasileiros no top 100. A temporada de 2026 foi de bons resultados para o país, principalmente no circuito ATP Challenger, com recorde de troféus.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/meligeni-ve-um-2027-prospero-para-o-tenis-brasileiro-e-projeta-ate-cinco-top-100/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T02:06:42Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "df7843a0074c5ea7"
+  ],
+  "id": "n-df7843a0074c5ea7"
+ },
+ {
+  "titulo": "Meligeni contesta reclamações de grandes nomes sobre a Copa Davis",
+  "resumo": "No programa New Balls Please, Fernando Meligeni contestou as reclamações de grandes nomes do tênis sobre o formato da Copa Davis. Ele lembrou que Jannik Sinner não jogou a competição no ano passado nem neste ano e que Carlos Alcaraz achou o formato estranho depois do vice-campeonato da Espanha.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/meligeni-contesta-reclamacoes-alcaraz-sinner-copa-davis/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-01T01:17:07Z",
+  "criadoEm": "2026-12-02T01:08:22Z",
+  "idsRobo": [
+   "04656f0007bb2e5e"
+  ],
+  "id": "n-04656f0007bb2e5e"
  },
  {
   "titulo": "Resumo do dia dos brasileiros – 30/11",
