@@ -1,5 +1,23 @@
 [
  {
+  "titulo": "Moya diz que Alcaraz e Sinner poderiam bater Nadal no auge em Roland Garros",
+  "resumo": "Carlos Moya, campeão de Roland Garros em 1998 e ex-número 1 do mundo, treinou Rafael Nadal nos últimos oito anos de carreira do espanhol. Em conversa com o site CLAY, ele afirmou que tanto Carlos Alcaraz quanto Jannik Sinner poderiam derrotar seu ex-pupilo no auge no Aberto da França, segundo o Tenis News.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/alcaraz-sinner-poderiam-bater-nadal-auge-roland-garros/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T12:05:44Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "3333463c3986982e"
+  ],
+  "id": "n-3333463c3986982e"
+ },
+ {
   "titulo": "Coco Gauff volta aos treinos e já inicia a pré-temporada para 2027",
   "resumo": "Coco Gauff já começou a preparação para 2027. Apenas 12 dias depois de seu último compromisso oficial, a americana de 22 anos voltou à quadra e mostrou nas redes sociais o primeiro treino. \"Primeiro dia de pré-temporada\", escreveu. Segundo o TenisBrasil, ela vai priorizar os torneios de Grand Slam.",
   "categoria": "WTA",
@@ -115,6 +133,43 @@
   "id": "n-dbd34c011c8e00e8"
  },
  {
+  "titulo": "Next Gen Finals começa dia 9 com premiação milionária e ingressos sobrando",
+  "resumo": "O Next Gen Finals reúne oito dos melhores jovens tenistas do circuito entre 9 e 13 de dezembro, em Reggio Calabria, na Itália, com dois grupos de quatro jogadores, semifinais e final. Segundo o Tenis News, o torneio terá mais de R$ 11 milhões em premiação, e Martin Landaluce, Moise Kouame e Rei Sakamoto estão entre os participantes. O TenisBrasil informa que, a menos de uma semana do início, a venda de ingressos não decolou e ainda há muitos lugares disponíveis.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/nextgen-finals-premiacao/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/vendas-para-o-next-gen-finals-nao-decolam-e-ainda-ha-muitos-ingressos.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/next-gen-atp-finals-preview-223000864.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM0JpMkNJOE56SW9IV1lzQ2pnME9vZzdBUDhGLVAwYTNuck1RM0Z1WXBVLVIwd2VkUUItQ0tXVG1lQzJQRnJERHoyX0NqeEF2YXE1WHZpbVdaS0FKX1pQQ0dUX0ZSazVhdnNoMVpvN21VRUp2TXVGRmw3THNrMmtnNzJkaU5rUm9mV1VreEtKc1J2R2lYZmtCYzZ0WE4yMFY0SE1jYUctdTJ3ZEtUWUhPWXRaTnZzNWdNWi1RdjJ5dzBON29MRzlERTdOd1Q4bmh5MEY5SHpVMkdRU3RyQ193Ul8zZlZEQQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T11:00:34Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "28a99e6f30a3d2e5",
+   "6adaa6fc2b260708",
+   "539d4f7e2fde26cc",
+   "737ab6f4b2b56a32",
+   "d8d3c5e343f2ef11"
+  ],
+  "id": "n-28a99e6f30a3d2e5"
+ },
+ {
   "titulo": "Federer chega a São Paulo para eventos com João Fonseca no fim de semana",
   "resumo": "Roger Federer, dono de 20 títulos de Grand Slam, chega a São Paulo nesta sexta-feira para os eventos com João Fonseca, organizados pela On, marca da qual o suíço é sócio e que patrocina o brasileiro. No sábado (5), a partir das 19h30, os dois dividem a quadra pela primeira vez, e há um evento extra no domingo (6). Segundo o TenisBrasil, Federer não vinha ao Brasil desde a turnê de exibições de 2012. A CazéTV vai transmitir o encontro, de acordo com o Tenis News.",
   "categoria": "Brasileiros",
@@ -189,6 +244,30 @@
   "id": "n-5f0a5c7b643da21c"
  },
  {
+  "titulo": "Cuiabano Leonardo Storck, de 17 anos, recebe convite para Challenger no Rio",
+  "resumo": "O tenista cuiabano Leonardo Storck, de 17 anos, recebeu um convite e vai disputar a chave principal de um torneio ATP Challenger no Rio de Janeiro. A informação é do Estadão MT e do site rdmonline.com.br. As fontes não trouxeram mais detalhes no trecho disponível.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "rdmonline.com.br",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT3lWNTJjSzd0Yjl0ZEdkWEg4ZjFGdzVuOC1vNkxORk5GR3BaSkJjWFlIa0oxdWh3cjRBMXBLZjhuUTBxb251TmY4dmUxdVV1VlJKRE5vTWk5WHRWRzhXZ2VtQWhBZDJaV3VXeWh0UGYtamhFMGo1TDRLT3hKZHVYX29VWUV0WGZ6bTE0NWR3V0hzZ1RRZXMwbWFUb3d3cjV3WXhNS3h1eHBuWXdkM0dnUjMzTkthdHM1REhLTHQ2ajlvT0ZNdFE?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Estadão MT",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTVBFTmlBUENUTHJNcm5OUHFGZDBKVzB2VlRRNlJfY2lTM2R5dEItVmhES0ZBaUxWUXc2dzJFSkNvWkVlNjlfZldaTk82c0ZaZUZ1Y1lqMzVQLWxUMk9FR0NpaFZobVNzMzF3U0szcTloOWplVG5BRzR6cTdWZWVFeUJ1M2N4NmFRb2NJN0VuZzdsbTJPUzQ0UzIzZFJUcHVZUWxBMDhHWm9JQWh3VzNHWjBiNnZkNFdhdHpMYXhYaEVRTGZlRDZWclhDWXpMQ3FkcVE?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T10:26:00Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "7e058f7f46e8558c",
+   "a550434da03620d2"
+  ],
+  "id": "n-7e058f7f46e8558c"
+ },
+ {
   "titulo": "Guto Miguel conta como é treinar com Carlos Alcaraz",
   "resumo": "O brasileiro Luis \"Guto\" Miguel, campeão juvenil de Roland Garros, teve a oportunidade de treinar com Carlos Alcaraz durante o ATP Finals de Turim neste ano. Segundo o Yahoo Sports, ele contou como é o espanhol nos treinos.",
   "categoria": "Brasileiros",
@@ -238,6 +317,102 @@
   "id": "n-35f14d4669c128fb"
  },
  {
+  "titulo": "Rennae Stubbs acusa imprensa de distorcer sua opinião sobre Alcaraz nas duplas",
+  "resumo": "Rennae Stubbs, técnica de Serena Williams, criticou duramente a forma como um veículo de imprensa noticiou sua opinião sobre o desempenho de Carlos Alcaraz em duplas e chamou a cobertura de \"patética\". Segundo o Yahoo Sports, ela havia dito em seu podcast que notou uma falha em um aspecto do jogo de duplas do espanhol durante o torneio de duplas mistas do US Open.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/pathetic-serena-williams-coach-blasts-091531307.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T09:15:31Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "f182db4fbac18b00"
+  ],
+  "id": "n-f182db4fbac18b00"
+ },
+ {
+  "titulo": "Bublik sobre Alcaraz: \"Se ele quiser, supera Federer, Nadal e Djokovic\"",
+  "resumo": "Alexander Bublik fez muitos elogios a Carlos Alcaraz. \"Se ele quiser, supera Federer, Nadal e Djokovic. Não tenho dúvidas\", disse o cazaque, segundo o site Bola Amarela. De acordo com o Tennis365, ele afirmou ainda que o espanhol é talvez \"um em 100 milhões\" e que já domina o tênis quase por completo.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/carlos-alcaraz-1-in-100-million-mastered-tennis-alexander-bublik",
+    "idioma": "en"
+   },
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMndfSnJtNHF0Mk1HQkpsdVN1NmxQVldxY3BQSm11RU1mQThJb1QtMU9QQ0I0QnFLNGJZLWpwQ2g2T1JrOEpjeGVhNnlHYzRpVkxVTXZXM1lIb1dZalg0WThXdENMSDJMY3loQ2F0eDNEVzNsRlJ6TDZTdlNfYkJpY0xaWTJzUWdHbi1EVFFjNnVsZnZ6VzBQOHg3TkFoakVWZXdzS2szY3BRT0d3Y2R1MUVQRQ?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "BrasilTenis",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcHlOdmpTT2JMdllqMFhuYVN0Z2tROUsxX2tWZlVpUFNvQlJBc19STnduYzBJWkJLcFZaTnM0c2NwMl9yYWx0eHRpQXQ4TktGYUpKTjEzLXdTR2RacGg0QWlMbExaWjdKeGI1S2FhTFpHZlBBX0FYdm9wN0p5bU1SSG9xaXNXWjY4SnJ4b0RFbGR5MWpwcGFpa204QzM3T2VGRU1rcjJoVUI5Z2dvTVEw?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T09:00:48Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "c7507707bb289561",
+   "3cfba82855e501dc",
+   "1d6e8cc91639b71e"
+  ],
+  "id": "n-c7507707bb289561"
+ },
+ {
+  "titulo": "Toni Nadal critica a Copa Davis: \"O nível foi mesmo muito baixo\"",
+  "resumo": "Toni Nadal não poupou críticas à Copa Davis e disse que \"o nível foi mesmo muito baixo\", segundo o Tennis World Italia. A fonte não trouxe mais detalhes no trecho disponível.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOWpVOGFKMG5QSE9TUVg0c3BZMFNnMUQ5UVUtS0pTb21XamVJZlVPZVNOdmtKdWxXelpmZWNQUHVxR21jb1pXcnRrZFR1Zl81X1hXZmY3bDQ4MDdtdWtfTjVzSkpQbHZkanZURWxKd2p3MVhKR3lCX3NUV0Q4dXZwTW11OU5yQU5TR1VpMWFFei1GejVqTHNSZndtU191NnZ4Y0Yzelh2Q1A0WnBFbWcxaGVwNFU2eE9tTkJoUEs2N2FyUV82UXoyRGVyYXZlOE5QT094ODdNRkVidlZDRnd4cg?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T09:00:30Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "ad67946e1d56b860"
+  ],
+  "id": "n-ad67946e1d56b860"
+ },
+ {
+  "titulo": "Sinner inicia recuperação após cirurgia e aparece ao lado de Magnus Norman",
+  "resumo": "Jannik Sinner compartilhou imagens de sua recuperação depois da cirurgia no joelho feita em 24 de novembro. Segundo o Tenis News, o italiano, ex-número 1 do mundo, está longe dos torneios desde julho e foi operado depois que outros tratamentos não deram o resultado esperado. De acordo com o TenisBrasil e o Tennis World Italia, ele apareceu pela primeira vez ao lado do novo técnico, Magnus Norman.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/sinner-inicia-recuperacao-apos-cirurgia/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaFZrYlFPM1lGNG4zbG9IVHRHMlc0WGo5Z2dydU5uajNmWXVfRHBlZ1I1Ny1hdllxLTF0TFhteDR5S1FZWkl4ZjdoN1BFLXRnclhDUVdCV3ZGQ1ExMlpYRmJkdW9mc1J0Wm5Uemp4Z0tiOHAtaDBYbFJrNVNiVWluZzRGVlZoQVNSUUs1OWFPUjNzM0h0djNvelpGdFJlUQ?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbmZyWkJrSG9tdng5eHRTcC11RWU4M3hYTnVtM0QxNXF5Z056OExtWXZVRk4zakRUY2czMDRzcmIxMW5ocTl4bHNDYm5BQjctX3BCQ0hnV0RDeXN5c3BYUEc2aHQwODNuV3lNMS1lWUtUektzT2s4dHpXRFZMR2dfM0ZMcy1ta3cxMnlIVXlpZG1FUXNVYU1HalZrMDVHSDVCVzlINkk1aDFxbGdmTnJpY0ZsRmN0dVdRV0NJblRFcXhJamZCNWZabDgwOFRlek9FWG5vNWRMdlNsTW8tRjVGT3NqWjhLUQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T08:00:29Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "d6d1d2e851fd4461",
+   "baccfa3c17e0ea89",
+   "e10b0ea3ce1e3bec"
+  ],
+  "id": "n-d6d1d2e851fd4461"
+ },
+ {
   "titulo": "Kyrgios volta de suspensão por doping em 12 de dezembro",
   "resumo": "Nick Kyrgios deve voltar às quadras em 12 de dezembro, depois de cumprir suspensão por doping. Segundo a BBC, o retorno do australiano será em Melbourne, na primeira edição de uma competição disputada entre estados.",
   "categoria": "ATP",
@@ -254,6 +429,60 @@
    "0e86aff6182b635e"
   ],
   "id": "n-0e86aff6182b635e"
+ },
+ {
+  "titulo": "Ausência do circuito pode custar caro a Sinner no ranking",
+  "resumo": "Afastado dos torneios para tratar a lesão, Jannik Sinner pode ter prejuízos consideráveis no circuito. Sem competir desde julho, o italiano ainda é o número 2 do ranking da ATP, mas tem muitos pontos para defender no primeiro semestre, segundo o Tenis News.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/consequencias-sinner-periodo-ausente/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaWFidWpFYkpPdXNKQ1Z4RmRZY1NoNXNaem52TDNSemt5WFhlYmMtNWFUX3FyWTlXNGsxX2FIdFdMLTJROHQtRHRzT0c5OGpKUDJfS1JTSktNRkFxd1I0QTB4NEhSU3M2WG9TLVkxZ19Nc2NQeGpEVDVqeUF4b1FFLU5TVENrLVp5?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T04:32:23Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "572f4b24abc0346d",
+   "75aabe88a80b91b0"
+  ],
+  "id": "n-572f4b24abc0346d"
+ },
+ {
+  "titulo": "CBT reúne jovens tenistas em encontro nacional de treinamento em Itajaí",
+  "resumo": "Começou nesta quinta-feira, no Itamirim Clube de Campo, em Itajaí (SC), o Encontro Nacional de Treinamento 2026, promovido pela Confederação Brasileira de Tênis (CBT). O evento vai até sábado e reúne os jovens atletas de melhor ranking nacional nas categorias 12, 14, 16 e 18 anos, segundo o TenisBrasil e o Tenis News. De acordo com o site bra1.com.br, os jovens treinam e aprendem com ex-profissionais.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/cbt-promove-encontro-nacional-de-treinamento-2026-em-itajai.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/cbt-encontro-treinamento-26/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "bra1.com.br",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbWtnUjl3amtNV29rVktJRjRiYUJqemxReFFET290ZG8teTJtOWNieGpMT1BuY3dEWFdBSkFFUUlRaHpybjJNTG1kVm5BY191YTNkVjhTZVBkdExjckUwWG1KNVpzcnhQYkV1NFNpaXpPdUVaZTY1ekZKbm1welZkdGdCNGc2NzN0akluc09rU19JcUt6UHo3MXo5TVh4ek94WU53bzVXUUVGaUVyVk5zbWFTTi1ZYVhBTTFPclNlcU0waVpES0NUZ2ExaUZ6VGI5QV9uZEp3?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T03:16:17Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "178f09c45f3af98c",
+   "8ffc5a18c7b91d58",
+   "5a766b89aebc0e9c"
+  ],
+  "id": "n-178f09c45f3af98c"
  },
  {
   "titulo": "Thiago Wild: \"Jogo tênis para pescar e poder fazer churrasco\"",
@@ -290,6 +519,24 @@
    "3acd61e5323fdf40"
   ],
   "id": "n-3acd61e5323fdf40"
+ },
+ {
+  "titulo": "Dolgopolov defende Svitolina depois de entrevista polêmica",
+  "resumo": "Aleksandr Dolgopolov, ex-top 20 e vice-campeão da primeira edição do Rio Open, em 2014, foi às redes sociais defender a compatriota Elina Svitolina. A ucraniana criticou tenistas russas e bielorrussas em entrevista concedida na quarta-feira, segundo o Tenis News.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/vice-campeao-rio-open-defende-svitolina-entrevista-polemica/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T01:14:16Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "ab09de03b738b5be"
+  ],
+  "id": "n-ab09de03b738b5be"
  },
  {
   "titulo": "Marcondes e Zormann viram sobre chilenos e vão à semifinal em Temuco",
@@ -374,6 +621,102 @@
    "b7b59b187ee6509d"
   ],
   "id": "n-b3415eaa500d366a"
+ },
+ {
+  "titulo": "Zverev e Marcelo Melo curtem férias nas Maldivas antes da pré-temporada",
+  "resumo": "Os amigos Alexander Zverev, atual número 1 do mundo, e o brasileiro Marcelo Melo passam dias de folga nas Maldivas antes de começarem a pré-temporada. Zverev terminou o ano com dois títulos de Grand Slam e a liderança do ranking. Melo já foi número 1 do mundo nas duplas, segundo o Tenis News.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/zverev-e-melo-curtem-ferias-nas-maldivas/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-03T20:57:31Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "06752903efd6574f"
+  ],
+  "id": "n-06752903efd6574f"
+ },
+ {
+  "titulo": "Campeã olímpica Federica Pellegrini critica caso de doping de Sinner",
+  "resumo": "A ex-nadadora italiana Federica Pellegrini opinou sobre o caso de doping de Jannik Sinner e falou em \"tratamento especial\". Segundo o Tenis News, ela lembrou que o tenista recebeu em 2025 uma suspensão de apenas três meses, entre fevereiro e maio, enquanto atletas com casos parecidos tiveram prejuízos bem maiores. Sinner havia testado positivo para clostebol.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/pellegrini-opiniao-doping-sinner/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNanQtYlhZTmFpM2NDbE1DeThWWGhnTUtoQVBvRU1Fb0F6LVBkSjlETEE0YTNfdjBWN0NCRDFiU05nNjA3V1pNR1Y4ZGpNUExDcHZYU19xLXJlaVNBOWlXYVpGb2xBYTA1ZW1oeWNsWktJbC1Kd2Zzbk41QUw3bEFuUU9YLThYWHhlSk9xTGJnbEpTR2NLZGQ3c0NHcHE?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-03T19:57:41Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "1188b21906c0dd9b",
+   "6a4654475608eda6"
+  ],
+  "id": "n-1188b21906c0dd9b"
+ },
+ {
+  "titulo": "Masters 1000 de Roma terá teto retrátil na quadra central",
+  "resumo": "O Masters 1000 de Roma anunciou a construção de um teto retrátil para a quadra central. O torneio é um dos principais da temporada europeia de saibro. Segundo o Tenis News, o presidente da Federação Italiana, Angelo Binaghi, comentou a obra.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/masters-de-roma-tera-teto-retratil/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-03T17:39:30Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "d47b144ed73eedc8"
+  ],
+  "id": "n-d47b144ed73eedc8"
+ },
+ {
+  "titulo": "Auger-Aliassime visita o Togo, terra natal do pai, e ajuda comunidades carentes",
+  "resumo": "O canadense Felix Auger-Aliassime aproveita os dias longe do circuito para visitar o Togo, país africano onde nasceu seu pai. Nascido em Montreal, o número 17 do mundo e ex-top 5 está ajudando comunidades carentes durante a viagem, segundo o Tenis News.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/aliassime-ferias-ajudar-comunidades-carentes/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-03T17:03:46Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "f57f1258ab718b57"
+  ],
+  "id": "n-f57f1258ab718b57"
+ },
+ {
+  "titulo": "Djokovic sobre Federer e Nadal: \"Nunca disse uma palavra ruim sobre eles\"",
+  "resumo": "O Tennis365 reuniu o que Novak Djokovic já disse sobre sua relação com Roger Federer e Rafael Nadal. \"Nunca disse uma única palavra ruim sobre eles e nunca direi. Eu os admirava e ainda admiro\", afirmou o sérvio.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/roger-federer-rafael-nadal-who-novak-djokovic-always-gotten-along-better-with",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-03T16:00:42Z",
+  "criadoEm": "2026-12-04T12:39:22Z",
+  "idsRobo": [
+   "cc9c564f787e9916"
+  ],
+  "id": "n-cc9c564f787e9916"
  },
  {
   "titulo": "Djokovic lidera estatística à frente de Alcaraz e Sinner mesmo fora do top 10",
