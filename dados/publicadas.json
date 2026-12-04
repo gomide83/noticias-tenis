@@ -1,5 +1,23 @@
 [
  {
+  "titulo": "Eala fecha temporada histórica com homenagem da revista GQ",
+  "resumo": "Alexandra Eala foi escolhida pela edição filipina da revista GQ para sua primeira lista de personalidades do ano. A jovem de 21 anos, número 15 do mundo, encerra assim o melhor ano da carreira com mais uma homenagem, segundo o TenisBrasil.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/eala-fecha-temporada-historica-com-nova-homenagem.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T13:31:08Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "f787991fb739ab22"
+  ],
+  "id": "n-f787991fb739ab22"
+ },
+ {
   "titulo": "Federer e João Fonseca se encontram neste sábado em São Paulo: horário e onde assistir",
   "resumo": "O encontro entre Roger Federer e João Fonseca acontece neste sábado (5), a partir das 20h, no Ginásio do Pacaembu, em São Paulo, segundo o Tenis News. O evento promete um bate-bola entre os dois e uma série de atividades, além de DJ e uma festa depois. A CNN Brasil também publicou o horário e onde assistir ao que chamou de encontro de gerações.",
   "categoria": "Brasileiros",
@@ -109,6 +127,24 @@
    "a6a18e058f025b29"
   ],
   "id": "n-da4f5458963293e2"
+ },
+ {
+  "titulo": "Os cinco tenistas com cinco ou mais vitórias sobre Alcaraz e Sinner",
+  "resumo": "O Yahoo Sports listou os cinco jogadores que somam cinco ou mais vitórias contra Carlos Alcaraz e Jannik Sinner na carreira. Segundo o site, o domínio da dupla seguiu evidente em 2026, apesar de longos períodos afastados.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/five-players-five-more-wins-120000884.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T12:00:00Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "557850637c8d4979"
+  ],
+  "id": "n-557850637c8d4979"
  },
  {
   "titulo": "Djokovic pode se tornar em 2027 o finalista de Grand Slam mais velho da Era Aberta",
@@ -577,6 +613,42 @@
   "id": "n-0e86aff6182b635e"
  },
  {
+  "titulo": "Steve Johnson fala sobre as chaves caso Sinner só volte depois de Wimbledon",
+  "resumo": "Steve Johnson comentou como podem ficar as chaves dos torneios se Jannik Sinner ficar afastado até Wimbledon, segundo o Tennis World Italia. A fonte não trouxe mais detalhes no trecho disponível.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRDJqbEdiSDFJNHIxaVVZM3c5VXZRUURweHhYMTJubnNhSFExLWMwN1RfanV1dkR6UF8tNWE3ZVd1Nkdlb1JDQUEwZXBMTHJHUHRjMko3T2RmVXZzWU5xLXRHM2djSzNRNmtyc0FUTmR0YTlJVDNHeUUzWXFxUmFlSVg5cVczVGdnWlNyb1Z2UHhzeFdxczBmNzhxVDZ2c2F2M1hzYUJqWDFuRlR4emtVYjFGNUFTaVdoTFhHZDJjMGtkZ3I4aWdWYmg0Uy1mWDc3d1J1bURXb2Jlc1ViXzEtdFZR?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T06:00:39Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "4b266c5c2440c2c4"
+  ],
+  "id": "n-4b266c5c2440c2c4"
+ },
+ {
+  "titulo": "Rublev revela a escolha de Medvedev que considera \"nojenta\"",
+  "resumo": "Em uma conversa conjunta no estúdio Bolshe, Andrey Rublev brincou sobre uma bebida de que Daniil Medvedev gosta. Segundo o EssentiallySports, Rublev a apontou sem hesitar como a coisa mais nojenta que alguém pode colocar num copo.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-andrey-rublev-reveals-daniil-medvedevs-most-disgusting-choice/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T05:10:19Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "33dec77390db544c"
+  ],
+  "id": "n-33dec77390db544c"
+ },
+ {
   "titulo": "Ausência do circuito pode custar caro a Sinner no ranking",
   "resumo": "Afastado dos torneios para tratar a lesão, Jannik Sinner pode ter prejuízos consideráveis no circuito. Sem competir desde julho, o italiano ainda é o número 2 do ranking da ATP, mas tem muitos pontos para defender no primeiro semestre, segundo o Tenis News.",
   "categoria": "ATP",
@@ -806,6 +878,78 @@
   "id": "n-b3c22415c07f5161"
  },
  {
+  "titulo": "Os cinco jogadores com mais vitórias em quadra dura na ATP em 2026",
+  "resumo": "O Yahoo Sports levantou os cinco tenistas que mais venceram em quadras duras na temporada de 2026 da ATP. O calendário terminou com o título de Carlos Alcaraz em Turim.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/five-atp-players-recorded-most-000000151.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T00:00:00Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "a97b5a19d295b6d2"
+  ],
+  "id": "n-a97b5a19d295b6d2"
+ },
+ {
+  "titulo": "Edberg conta bastidores pouco conhecidos da rivalidade com Becker",
+  "resumo": "Stefan Edberg compartilhou algo que pouca gente sabe sobre sua rivalidade com Boris Becker, segundo o Yahoo Sports. Os dois protagonizaram um dos grandes duelos da história de Wimbledon, com três confrontos no torneio.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/stefan-edberg-shares-very-few-000000799.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T00:00:00Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "ac7219a1c56f56a4"
+  ],
+  "id": "n-ac7219a1c56f56a4"
+ },
+ {
+  "titulo": "Rusedski vê em Eala o \"fator especial\" de Alcaraz no tênis feminino",
+  "resumo": "Rusedski afirmou que Alexandra Eala tem no tênis feminino o mesmo fator \"it\", um carisma especial, de Carlos Alcaraz. A informação é do título publicado pela fonte, que não trouxe mais detalhes no trecho disponível.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "懂球帝",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yRmJQYmgwd3hoSGRXalFxZ1BPd2R0bS1icGxVYksyd2lTTmNVeUVVVG9aQVdLeVgySFRwaG0xNThBU0s3OWxKd0pQVGdLMUk?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-03T23:08:42Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "e445612b115624ec"
+  ],
+  "id": "n-e445612b115624ec"
+ },
+ {
+  "titulo": "Onde Coco Gauff está no ranking histórico de premiações da WTA",
+  "resumo": "O Yahoo Sports analisou a posição de Coco Gauff entre as maiores premiações da história do circuito da WTA após 2026. Segundo o site, a americana fez possivelmente sua temporada mais regular até aqui, apesar de ter deixado escapar chances de título.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/where-coco-gauff-now-ranks-230000448.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-03T23:00:00Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "0bffe85a921d4cdb"
+  ],
+  "id": "n-0bffe85a921d4cdb"
+ },
+ {
   "titulo": "Brasileiros dominam torneio juvenil no Paraguai com três semifinalistas",
   "resumo": "Três dos quatro semifinalistas da chave masculina do J30 de Luque, no Paraguai, são brasileiros: Paulo Dias, Thomas Amaral e Miguel Ferraz. O torneio é disputado nesta semana no saibro do Rakiura Resort. Segundo o TenisBrasil, Dias, cabeça de chave 5, avançou depois de vencer um duelo entre brasileiros.",
   "categoria": "Brasileiros",
@@ -866,6 +1010,24 @@
   "id": "n-16a44399a88b23cc"
  },
  {
+  "titulo": "Quem venceu Grand Slams desde o último título masculino americano de Roddick",
+  "resumo": "O Yahoo Sports relacionou todos os tenistas da ATP que ganharam um Grand Slam desde a conquista de Andy Roddick. Ele segue como o último homem dos Estados Unidos campeão de simples em um torneio desse nível.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/every-atp-player-won-grand-220000819.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-03T22:00:00Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "6b85e9de2c1675a7"
+  ],
+  "id": "n-6b85e9de2c1675a7"
+ },
+ {
   "titulo": "Sabalenka volta a falar da Batalha dos Sexos: \"Voltaria a jogá-la, mas...\"",
   "resumo": "Aryna Sabalenka voltou a comentar a Batalha dos Sexos e disse que jogaria de novo, mas com ressalvas, segundo o Tennis World Italia. A fonte não trouxe mais detalhes no trecho disponível.",
   "categoria": "WTA",
@@ -884,6 +1046,24 @@
   "id": "n-ed841885784985bf"
  },
  {
+  "titulo": "O tenista sem Grand Slam que se aposentou com vantagem sobre Nadal",
+  "resumo": "O Yahoo Sports relembra o jogador da ATP que encerrou a carreira com mais vitórias que derrotas contra Rafael Nadal, mesmo sem nunca ter vencido um Grand Slam. Segundo o site, só dois homens têm saldo positivo contra o espanhol em pelo menos dez jogos, e um deles é Novak Djokovic.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/atp-player-retired-winning-record-210000346.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-03T21:00:00Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "9166affd0e3d51e2"
+  ],
+  "id": "n-9166affd0e3d51e2"
+ },
+ {
   "titulo": "Zverev e Marcelo Melo curtem férias nas Maldivas antes da pré-temporada",
   "resumo": "Os amigos Alexander Zverev, atual número 1 do mundo, e o brasileiro Marcelo Melo passam dias de folga nas Maldivas antes de começarem a pré-temporada. Zverev terminou o ano com dois títulos de Grand Slam e a liderança do ranking. Melo já foi número 1 do mundo nas duplas, segundo o Tenis News.",
   "categoria": "Brasileiros",
@@ -900,6 +1080,24 @@
    "06752903efd6574f"
   ],
   "id": "n-06752903efd6574f"
+ },
+ {
+  "titulo": "Como a premiação de Eala em 2026 se compara à de outras jovens estrelas",
+  "resumo": "O Yahoo Sports comparou o que Alexandra Eala ganhou em premiações em 2026 com os valores de Mirra Andreeva, Iva Jovic e Victoria Mboko. Para o site, a filipina fez mais uma excelente temporada no circuito da WTA.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/alex-eala-2026-prize-money-203000461.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-03T20:30:00Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "dca23e4c6e2408df"
+  ],
+  "id": "n-dca23e4c6e2408df"
  },
  {
   "titulo": "Campeã olímpica Federica Pellegrini critica caso de doping de Sinner",
@@ -969,6 +1167,24 @@
   "id": "n-ccfcf4ba80b16971"
  },
  {
+  "titulo": "Ex-técnico de Serena explica por que Alcaraz será o maior da história",
+  "resumo": "Um antigo treinador de Serena Williams afirmou que Carlos Alcaraz será o maior tenista de todos os tempos, segundo o Yahoo Sports. O site destaca que, aos 23 anos, o espanhol já se firmou como uma lenda do esporte.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/why-carlos-alcaraz-greatest-tennis-180000815.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-03T18:00:00Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "a65f78bd21a0f846"
+  ],
+  "id": "n-a65f78bd21a0f846"
+ },
+ {
   "titulo": "Masters 1000 de Roma terá teto retrátil na quadra central",
   "resumo": "O Masters 1000 de Roma anunciou a construção de um teto retrátil para a quadra central. O torneio é um dos principais da temporada europeia de saibro. Segundo o Tenis News, o presidente da Federação Italiana, Angelo Binaghi, comentou a obra.",
   "categoria": "Outros",
@@ -1005,6 +1221,42 @@
   "id": "n-f57f1258ab718b57"
  },
  {
+  "titulo": "Zverev confirma presença em 2027 em torneio que perdeu por lesão",
+  "resumo": "Alexander Zverev está confirmado para 2027 em um torneio da ATP do qual precisou desistir neste ano por causa de lesão, segundo o Yahoo Sports. O alemão ainda comemora a melhor temporada da carreira, com seus dois primeiros títulos de Grand Slam.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/alexander-zverev-confirmed-2027-atp-170000819.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-03T17:00:00Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "22484c84ee9bd26e"
+  ],
+  "id": "n-22484c84ee9bd26e"
+ },
+ {
+  "titulo": "Nove tenistas deixaram o top 10 em 2026; veja quem pode voltar",
+  "resumo": "Cinco jogadores da ATP e quatro da WTA saíram do top 10 nesta temporada, segundo o Yahoo Sports. Entre eles estão Novak Djokovic, Felix Auger-Aliassime, Alex de Minaur e Lorenzo Musetti. O site avalia as chances de retorno em 2027.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/nine-players-dropped-top-10-170000662.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-03T17:00:00Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "307f6a21eabf7e04"
+  ],
+  "id": "n-307f6a21eabf7e04"
+ },
+ {
   "titulo": "Djokovic sobre Federer e Nadal: \"Nunca disse uma palavra ruim sobre eles\"",
   "resumo": "O Tennis365 reuniu o que Novak Djokovic já disse sobre sua relação com Roger Federer e Rafael Nadal. \"Nunca disse uma única palavra ruim sobre eles e nunca direi. Eu os admirava e ainda admiro\", afirmou o sérvio.",
   "categoria": "ATP",
@@ -1021,6 +1273,24 @@
    "cc9c564f787e9916"
   ],
   "id": "n-cc9c564f787e9916"
+ },
+ {
+  "titulo": "Bertolucci diz admirar a esportividade de Alcaraz",
+  "resumo": "O italiano Paolo Bertolucci disse que a esportividade de Carlos Alcaraz também o impressiona. \"Admiro-o\", afirmou, segundo o Tennis World Italia.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYnIxelBBYVhVZ01TNmRYZ25NU2JyTDFQNzYycTMyRjNKdVREcWMweGV5ek5XSGs0WUVsdUNrS05jS0tjOHRpRE9XcE8zSEYzcW5jdGVCdFgtYlZkLW9ySTBMUno1cFhzZnZxbXBLX3kyTnBSQXFoZTlDZ3RZM3d1cWlwUWQ2SGYwWnMwLTVkcnVLNFAtbF9UWDBWV2NiTHh3SGt4azNkWU4wN2tUSmFtWnA1eUJNYTk2YmdTeTNudndQV0dVdHJHcERHRTRXbVBZZmow?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-03T16:00:37Z",
+  "criadoEm": "2026-12-04T13:37:29Z",
+  "idsRobo": [
+   "2309e992dda2a946"
+  ],
+  "id": "n-2309e992dda2a946"
  },
  {
   "titulo": "Djokovic lidera estatística à frente de Alcaraz e Sinner mesmo fora do top 10",
