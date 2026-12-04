@@ -1,5 +1,77 @@
 [
  {
+  "titulo": "Igor Marcondes é o sexto brasileiro confirmado no Challenger do Rio de Janeiro",
+  "resumo": "Igor Marcondes é o sexto tenista brasileiro confirmado no Corcovado Tennis Open, torneio da série ATP Challenger disputado no Rio de Janeiro, segundo o Jornal DR1. A fonte não trouxe mais detalhes no trecho disponível.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Jornal DR1",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR1ZJOHFvd055R1hmY256MldneVg4a3N1cjZOSGVrb3Y5YnF0WFktSVl2MVpYZjJrMFFsdmtzd0N2aHltek1nTXVGTFJZQ3UwUjAzTGJXaERmUEI2OFhyUW9Bd2hLNFpNRnRLaXBXbjFxaUVvWk9OVGlWM014WGRwQ18xTkFJaXZCWTg1SDlTTWFkM3FRcjNPRERza2tqdU8yZXI1WmpzeDdkSE5yYkxuZmxSc0otcldyTWdFVnBWMWs2SGlRYXVUWEdfUUN2c0RqdG1Vd1k3cGQxQWhoSnhtUw?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T15:00:00Z",
+  "criadoEm": "2026-12-04T15:07:42Z",
+  "idsRobo": [
+   "335d528ea500c09d"
+  ],
+  "id": "n-335d528ea500c09d"
+ },
+ {
+  "titulo": "Djokovic deveria ter outra meta em 2027 além dos Grand Slams, avalia site",
+  "resumo": "O site Tennishead avalia que Novak Djokovic, dono de 24 títulos de Grand Slam em simples, talvez precise mudar sua mentalidade em relação a esses torneios na temporada de 2027. Para o site, o sérvio deveria ter um novo objetivo que não envolva a busca por mais títulos desse nível.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/novak-djokovic-should-have-a-new-goal-for-2027-which-does-not-involve-chasing-grand-slam-titles/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T15:00:00Z",
+  "criadoEm": "2026-12-04T15:07:42Z",
+  "idsRobo": [
+   "74533c7fc9bb9df1"
+  ],
+  "id": "n-74533c7fc9bb9df1"
+ },
+ {
+  "titulo": "World Team Tennis prometeu participação societária, mas jogadores dizem não saber",
+  "resumo": "A World Team Tennis afirmou que os jogadores receberiam participação no negócio, mas a informação foi novidade para os próprios tenistas, segundo o Yahoo Sports. \"Você ganhou participação?\", perguntavam os jogadores uns aos outros.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/world-team-tennis-said-players-144152995.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T14:41:52Z",
+  "criadoEm": "2026-12-04T15:07:42Z",
+  "idsRobo": [
+   "7c44ab1037b9709f"
+  ],
+  "id": "n-7c44ab1037b9709f"
+ },
+ {
+  "titulo": "Morre Fuad Mattar, empresário e pai do ex-tenista Luiz Mattar",
+  "resumo": "Morreu nesta sexta-feira (4) o empresário Fuad Mattar, pai do ex-tenista e também empresário Luiz Mattar. Segundo o Tenis News, amigos lamentaram a morte e lembraram dele como uma pessoa muito especial, que fazia tudo muito bem-feito.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/morre-fuad-mattar-pai-luiz-mattar/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T14:38:39Z",
+  "criadoEm": "2026-12-04T15:07:42Z",
+  "idsRobo": [
+   "8a8668834a8efc73"
+  ],
+  "id": "n-8a8668834a8efc73"
+ },
+ {
   "titulo": "Sem João Fonseca, ATP de Buenos Aires deve quebrar sequência do Brasil",
   "resumo": "Sem a participação de João Fonseca, o ATP de Buenos Aires deve interromper uma sequência do Brasil no torneio, segundo o LANCE!. A fonte não trouxe mais detalhes no trecho disponível.",
   "categoria": "Brasileiros",
