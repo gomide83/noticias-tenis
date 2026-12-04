@@ -1,5 +1,59 @@
 [
  {
+  "titulo": "Bertolucci lembra que Sonego foi decisivo no primeiro título de Sinner na Davis",
+  "resumo": "O italiano Paolo Bertolucci recordou que Lorenzo Sonego foi decisivo para a primeira conquista de Jannik Sinner na Copa Davis, segundo o Tennis World Italia. A fonte não trouxe mais detalhes no trecho disponível.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZmJBOWtmM244eVBRYmhQakNGU1VkaW9MSEJWcU11Q1I4MzFpSXg5cDVMeU93N194V0pfYnYtUUJCU0lDZW1VNUlqa2Z0b2oxWnFqbkg2dHpwYzRuNlVvRllzRy14YWE4VDV5UWl6WWx2WERBYzV0dHlucHZlYUM2clhoSUdYMXlWVWF6OExrWkFCMzVpM1U1M1hSOU90ZXZybjNGb0syV3llbE1TLUExNkQzWUdvcnc2M082WXJNVGp4VENQYjVMNjNfUkpod3ZMYnNVc2wzdzdoaVA5LVlvWjFWd3RUcFJVN1RGdlZxTXphRVk?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T18:00:35Z",
+  "criadoEm": "2026-12-04T18:37:54Z",
+  "idsRobo": [
+   "2f1417e0adadb3a2"
+  ],
+  "id": "n-2f1417e0adadb3a2"
+ },
+ {
+  "titulo": "Eala supera Andreeva e Rybakina e estabelece recorde da WTA em 2026",
+  "resumo": "Alexandra Eala superou Mirra Andreeva e Elena Rybakina e estabeleceu um recorde da WTA na temporada de 2026, segundo o Yahoo Sports. A filipina terminou o ano na 15ª posição do ranking, a melhor da carreira, depois de uma campanha marcante.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/alex-eala-beats-mirra-andreeva-180000112.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T18:00:00Z",
+  "criadoEm": "2026-12-04T18:37:54Z",
+  "idsRobo": [
+   "d177b8a7831c23a9"
+  ],
+  "id": "n-d177b8a7831c23a9"
+ },
+ {
+  "titulo": "Tomas Machac se separa do técnico Daniel Vacek após sete anos",
+  "resumo": "O tcheco Tomas Machac, que já venceu Novak Djokovic e Carlos Alcaraz, encerrou a parceria de sete anos com o técnico Daniel Vacek, segundo o Yahoo Sports. O compatriota não vai acompanhá-lo no circuito no ano que vem. O site cita ainda o sueco Mikael Tillstrom.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/player-beat-novak-djokovic-carlos-180000992.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T18:00:00Z",
+  "criadoEm": "2026-12-04T18:37:54Z",
+  "idsRobo": [
+   "fd1f65b963c0007d"
+  ],
+  "id": "n-fd1f65b963c0007d"
+ },
+ {
   "titulo": "Laura Pigossi vence outra alemã e vai à semifinal do WTA 125 de Quito",
   "resumo": "Laura Pigossi, número 255 do mundo, derrotou nesta sexta-feira a alemã Marie Vogt, de 21 anos, e garantiu vaga na semifinal do WTA 125 de Quito, no Equador. O torneio é disputado no saibro e distribui US$ 115 mil em premiação. Segundo o Tenis News, a campanha vai render à paulistana um grande salto no ranking.",
   "categoria": "Brasileiros",
@@ -34,6 +88,24 @@
    "46fb89686f675e3d"
   ],
   "id": "n-46fb89686f675e3d"
+ },
+ {
+  "titulo": "Lenda russa não quer que Mirra Andreeva seja \"outra Maria Sharapova\"",
+  "resumo": "Uma lenda do tênis russo disse ao Tennis365 que não quer que Mirra Andreeva se torne outra Maria Sharapova. \"Não quero que ela ganhe cinco Grand Slams e pare por aí\", afirmou.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/i-dont-want-mirra-andreeva-to-become-another-maria-sharapova-russian-legend",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T16:30:14Z",
+  "criadoEm": "2026-12-04T18:37:54Z",
+  "idsRobo": [
+   "7a52f1cfc8b00a5e"
+  ],
+  "id": "n-7a52f1cfc8b00a5e"
  },
  {
   "titulo": "Francisco Cerundolo conta o que Nadal fez antes do duelo dos dois em Wimbledon",
@@ -1014,6 +1086,42 @@
    "75aabe88a80b91b0"
   ],
   "id": "n-572f4b24abc0346d"
+ },
+ {
+  "titulo": "On volta a ser criticada pela venda de ingressos do evento com Fonseca e Federer",
+  "resumo": "A On, marca que organiza o encontro entre João Fonseca e Roger Federer em São Paulo, voltou a receber críticas por causa dos ingressos do evento, segundo o site CidadeMarketing. A fonte não trouxe mais detalhes no trecho disponível.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "CidadeMarketing",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcUdVblJMXzVKTVl3b1YwRDY3TlVpaEVQc1c2VjdveHVQRzlUcE44dWIwUzNCUThfNnJPa0dvUG1UckZDUXRzeVAxbWkyR0JfWnFlbVJmUTRQZl9VR0JjdUpOZTZEaWJVV1BwUVNMRVZsNTg3TmRzVWhxcm01RU10TUgwLUFlay02eEw2ZV9BQWhiQVZOT2V0VnVicHF3UGJYa2hMOG5hODdvc2c2TmF6MEJ0Snk5QVFOWWFOY2dVT09FdUdGWWVvbVQxQmsyZzJsNEo1amNjeWItbndlN2xr0gHkAUFVX3lxTFBzczdtbV9VcVVNY3RNWWk2V2lBcUhXSVJYTkRJa0xPSERqeUZsQmV1T1d6ZGNnY2JJbkVJOVhnZ18zd281MzhEQ3lMQzBFMWQyNXhxRWhXaDkwa0o3NHJyRFlzaHdaX0JBcnVaWmJYVjdaYUVXM09iZXpTekEzc1BqcHFQMUxYRFowa2FqdGxhMW9URHhuNl9DbUs5bW1HcXlXb2JWRFpHc2I3T1l4QjFKZkRhN3AybnZ1djRZX3ZyWmpWV01Yd1NrX01RQTF6YnFyWDZ1ZGR4RG5jVF9NdmcteUdfQw?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T03:50:02Z",
+  "criadoEm": "2026-12-04T18:37:54Z",
+  "idsRobo": [
+   "61de64a23b5415d1"
+  ],
+  "id": "n-61de64a23b5415d1"
+ },
+ {
+  "titulo": "João Fonseca admite pressão e conta que procurou ajuda psicológica",
+  "resumo": "João Fonseca falou abertamente sobre a pressão que sente na carreira e revelou que procurou ajuda psicológica, segundo o Estadão. A fonte não trouxe mais detalhes no trecho disponível.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Estadão",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT21YYmh0NEtLVG8yR0l3SjQxOGdIMi15UmJCVkNnc2FSZXBzR0puMm4yRVdTZ1RKc0VHWnU4VHBXVzk1UVp3QVV4WHV5SUlQMzRRelZlWUhYN2NjeGFWRV91amJsRWFMSThWZVlXMm8zd05HakluTDdGUFh0ZWNNUFhycFhHM0ZhNllubjZiZU9yS0YzbHdieUpwRXMtc0Foak03blpqcXd1ZXpaSzNjMEFJS3dWLUlLbUlOU1JBcGtaajNXMXFYcW9B?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T03:21:00Z",
+  "criadoEm": "2026-12-04T18:37:54Z",
+  "idsRobo": [
+   "b5ff0b15db2dd83b"
+  ],
+  "id": "n-b5ff0b15db2dd83b"
  },
  {
   "titulo": "CBT reúne jovens tenistas em encontro nacional de treinamento em Itajaí",
