@@ -1,5 +1,24 @@
 [
  {
+  "titulo": "Assessoria confirma: João Fonseca começa a temporada 2027 no ATP 250 de Brisbane",
+  "resumo": "João Fonseca vai abrir a temporada de 2027 no ATP 250 de Brisbane, na Austrália, torneio que começa no dia 4 de janeiro. Segundo o Tenis News, a informação foi confirmada nesta sexta-feira com a assessoria de imprensa do brasileiro de 20 anos, que já definiu seus primeiros torneios do ano.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/fonseca-inicia-temporada-brisbane/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-04T15:15:00Z",
+  "criadoEm": "2026-12-04T15:37:45Z",
+  "idsRobo": [
+   "0f0cf9b2d39bc91e",
+   "f8291cd5e9c8be5b"
+  ],
+  "id": "n-0f0cf9b2d39bc91e"
+ },
+ {
   "titulo": "Igor Marcondes é o sexto brasileiro confirmado no Challenger do Rio de Janeiro",
   "resumo": "Igor Marcondes é o sexto tenista brasileiro confirmado no Corcovado Tennis Open, torneio da série ATP Challenger disputado no Rio de Janeiro, segundo o Jornal DR1. A fonte não trouxe mais detalhes no trecho disponível.",
   "categoria": "Brasileiros",
@@ -36,6 +55,24 @@
   "id": "n-74533c7fc9bb9df1"
  },
  {
+  "titulo": "Ash Barty conta o que achou \"estranho\" ao entrar no Hall da Fama do tênis",
+  "resumo": "A australiana Ash Barty será incluída no Hall da Fama Internacional do Tênis em 2027. Aos 30 anos, ela, que se aposentou com 25, revelou o que achou \"estranho\" na homenagem, segundo o Yahoo Sports.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/ash-barty-reveals-she-found-150000528.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T15:00:00Z",
+  "criadoEm": "2026-12-04T15:37:45Z",
+  "idsRobo": [
+   "dd733a21419dd38b"
+  ],
+  "id": "n-dd733a21419dd38b"
+ },
+ {
   "titulo": "World Team Tennis prometeu participação societária, mas jogadores dizem não saber",
   "resumo": "A World Team Tennis afirmou que os jogadores receberiam participação no negócio, mas a informação foi novidade para os próprios tenistas, segundo o Yahoo Sports. \"Você ganhou participação?\", perguntavam os jogadores uns aos outros.",
   "categoria": "Outros",
@@ -70,6 +107,24 @@
    "8a8668834a8efc73"
   ],
   "id": "n-8a8668834a8efc73"
+ },
+ {
+  "titulo": "Alcaraz e Sinner são convidados para torneio da ATP que evitam há anos",
+  "resumo": "Carlos Alcaraz e Jannik Sinner foram convidados para disputar um torneio da ATP que ambos vêm deixando de lado há anos, segundo o Tennis365. O espanhol não joga o evento desde 2024, e o italiano nunca participou dele.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/carlos-alcaraz-jannik-sinner-invited-atp-event",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-04T14:30:16Z",
+  "criadoEm": "2026-12-04T15:37:45Z",
+  "idsRobo": [
+   "9d463844ed4b698f"
+  ],
+  "id": "n-9d463844ed4b698f"
  },
  {
   "titulo": "Sem João Fonseca, ATP de Buenos Aires deve quebrar sequência do Brasil",
