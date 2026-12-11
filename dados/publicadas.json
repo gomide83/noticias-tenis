@@ -1,5 +1,65 @@
 [
  {
+  "titulo": "Berrettini relembra duelos com o Big 3: 'Pressão brutal'",
+  "resumo": "Em entrevista ao podcast Supernova, apresentado por Alessandro Cattelan, o italiano Matteo Berrettini contou que se sentia intimidado por Roger Federer, Rafael Nadal e Novak Djokovic. Ex-finalista de Wimbledon, ele relembrou os confrontos com os integrantes do Big 3 e contou histórias dos bastidores.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/berrettini-recorda-duelos-contra-o-big-3-pressao-brutal.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/matteo-berrettini-explains-felt-facing-100000340.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T13:34:28Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "a85f3b7c793e95c1",
+   "b150f67088b1139c"
+  ],
+  "id": "n-a85f3b7c793e95c1"
+ },
+ {
+  "titulo": "Tsitsipas explica o que diferenciava o Big 3 dos demais tenistas",
+  "resumo": "O grego Stefanos Tsitsipas, ex-top 3 do mundo, explicou a razão do sucesso de Roger Federer, Rafael Nadal e Novak Djokovic. \"Eles me fizeram perceber diferentes maneiras de entender o tênis, de ganhar pontos e de jogar\", afirmou.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/tsitsipas-explica-distincao-big-3/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T13:30:06Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "b4243e17d9970dba"
+  ],
+  "id": "n-b4243e17d9970dba"
+ },
+ {
+  "titulo": "ATP 500 de Acapulco confirma Shelton, Cobolli e Tiafoe para 2027",
+  "resumo": "O ATP 500 de Acapulco, no México, anunciou os primeiros grandes nomes da edição que começa em 20 de fevereiro. Estão confirmados o americano Ben Shelton, que teve um grande ano no circuito, o italiano Flavio Cobolli e o americano Frances Tiafoe. Segundo o Tenis News, esta pode ser a última edição do torneio, porque a ATP, ao reformular o calendário, está comprando os direitos do evento.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/acapulco-anuncia-primeiro-grande-nome/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T13:09:14Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "4fc8ee5f4fc72944"
+  ],
+  "id": "n-4fc8ee5f4fc72944"
+ },
+ {
   "titulo": "World Tennis reforça combate à violência contra mulheres",
   "resumo": "A World Tennis, antiga ITF, reforçou seu compromisso no combate à violência contra mulheres, segundo o TenisBrasil.",
   "categoria": "Outros",
@@ -124,6 +184,24 @@
    "8b0656c9d9c54266"
   ],
   "id": "n-8b0656c9d9c54266"
+ },
+ {
+  "titulo": "Bublik fala do duelo com Alcaraz e faz confissão sobre o próprio nível",
+  "resumo": "Segundo o Tennis World Italia, o cazaque Alexander Bublik falou abertamente sobre o duelo com Carlos Alcaraz e fez uma confissão sobre o próprio nível de jogo.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUlhuNUxNUjhzVFFoVWpwakVlMjRfd1FtcW81bWJTUlhEY3I4UTV1d0JrSTVvN2l1dTJaNkFBaTZORmp5Z3ExSkF4YVVMYXVRSzFxZHY4NTJjYjc2Y2wtNENaMWp3a2wxRlhYaU9kSzFXMjhaYTk4T1VhdkdBMGQyZmdtMEhGR1U4LWxQRDcwQUJXUFQ1UVVuS241T0tpMXVTcjU3cVFLZjRURFl5dHpKNnliczBjVU9HNUFUOFBfaWZYX3FKUzhGZnlRZFZTSlJVSFRPYkdGQjgtbUJZdGI2c0dXWDFzaWM?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T12:00:32Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "2c6375f84ac8d76a"
+  ],
+  "id": "n-2c6375f84ac8d76a"
  },
  {
   "titulo": "Moise Kouame responde às críticas por sonhar com 25 títulos de Grand Slam",
@@ -274,6 +352,24 @@
    "51d078ec047610dc"
   ],
   "id": "n-51d078ec047610dc"
+ },
+ {
+  "titulo": "Calendário da ATP vai forçar mudanças drásticas de Alcaraz e Sinner, diz análise",
+  "resumo": "Uma análise publicada pelo Yahoo Sports afirma que o calendário da ATP vai obrigar Carlos Alcaraz e Jannik Sinner a fazer mudanças drásticas, o que prejudicaria o tênis. O texto lembra que Alcaraz ficou cinco meses afastado do circuito, entre abril e setembro.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/why-atp-schedule-force-carlos-110000863.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T11:00:00Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "bde8b7b0dbeff259"
+  ],
+  "id": "n-bde8b7b0dbeff259"
  },
  {
   "titulo": "WTA Finals pode voltar à Europa, com Londres e Manchester em estudo",
@@ -499,6 +595,24 @@
   "id": "n-11b23dd38fc24c39"
  },
  {
+  "titulo": "O que Federer disse ao comparar Alcaraz com o Big 3",
+  "resumo": "Aos 23 anos, Carlos Alcaraz já tem sete títulos de Grand Slam e é o homem mais jovem a completar o Career Grand Slam. O Yahoo Sports relembrou o que Roger Federer disse sobre as comparações do espanhol com o Big 3 depois do primeiro título dele em Wimbledon.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/roger-federer-said-comparing-carlos-090000275.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T09:00:00Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "65bc1fefcc5d3785"
+  ],
+  "id": "n-65bc1fefcc5d3785"
+ },
+ {
   "titulo": "Reforma de US$ 25 milhões da sede do torneio de Washington enfrenta oposição",
   "resumo": "O Rock Creek Tennis Center, casa do ATP/WTA de Washington, vai passar por uma grande reforma de US$ 25 milhões. Uma reunião nesta semana mostrou a divisão de moradores sobre o futuro do complexo, que fica em um parque federal, e opositores dizem que o local não deve virar um centro de entretenimento.",
   "categoria": "Outros",
@@ -626,6 +740,24 @@
   "id": "n-4b855a31255032e5"
  },
  {
+  "titulo": "As cinco maiores polêmicas do tênis em 2026",
+  "resumo": "O site EssentiallySports listou as cinco maiores polêmicas do tênis em 2026, da revolta por premiação ao caos no WTA Finals. Segundo o texto, o ano foi marcado por tensões sobre a privacidade dos jogadores, justiça financeira, processos judiciais e a cultura das redes sociais.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-tennis-five-biggest-controversies-of-twenty-twenty-six-from-prize-money-revolt-to-wta-finals-chaos/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T03:13:18Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "c65025891f119d4d"
+  ],
+  "id": "n-c65025891f119d4d"
+ },
+ {
   "titulo": "Guto Miguel enfrenta Alcaraz no São Paulo Super Match, no Nubank Parque",
   "resumo": "Neste sábado (12), o Nubank Parque recebe pela primeira vez um jogo de tênis: o São Paulo Super Match, com o duelo entre o jovem brasileiro Guto Miguel e o espanhol Carlos Alcaraz. Com a saída de João Fonseca, o evento confirmou Guto e também terá um jogo entre Venus Williams e Naná Silva.",
   "categoria": "Brasileiros",
@@ -678,6 +810,42 @@
    "263cbde7204c32ad"
   ],
   "id": "n-89a291887177398f"
+ },
+ {
+  "titulo": "Os cinco tenistas revelação da temporada 2026 da ATP",
+  "resumo": "O EssentiallySports escolheu os cinco tenistas revelação da temporada 2026 da ATP. Segundo o site, enquanto os grandes nomes mantiveram o domínio, cinco desafiantes mudaram a hierarquia do circuito, com trajetórias que vão do tênis universitário da Virgínia à quadra central e a Turim.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-top-five-atp-breakout-stars-of-the-year-twenty-twenty-six/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T02:07:45Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "910be7f9cd0880f2"
+  ],
+  "id": "n-910be7f9cd0880f2"
+ },
+ {
+  "titulo": "Alex Eala vai começar 2027 no WTA de Auckland",
+  "resumo": "A filipina Alexandra Eala vai abrir sua temporada de 2027 da WTA no ASB Classic, em Auckland, na Nova Zelândia, segundo o Yahoo Sports.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/alex-eala-performed-2026-asb-020000929.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T02:00:00Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "11b9a5cd30f5e3d1"
+  ],
+  "id": "n-11b9a5cd30f5e3d1"
  },
  {
   "titulo": "Landaluce vence Blanch e garante vaga na semifinal do Next Gen Finals",
@@ -880,6 +1048,24 @@
   "id": "n-204bf5f25039d03b"
  },
  {
+  "titulo": "Relembre o jogo mais longo do circuito ATP em 2026, com quase seis horas",
+  "resumo": "O Yahoo Sports relembrou a partida mais longa do circuito ATP em 2026, que durou quase seis horas. O texto também cita a vitória de Juan Manuel Cerúndolo sobre Jannik Sinner na segunda rodada de Roland Garros, uma das maiores zebras da história do tênis.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/happened-longest-atp-tour-match-220000830.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T22:00:00Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "424fd63df91dec4a"
+  ],
+  "id": "n-424fd63df91dec4a"
+ },
+ {
   "titulo": "Favoritas avançam às quartas no torneio de Mogi das Cruzes",
   "resumo": "Cinco das oito cabeças de chave do torneio de Mogi das Cruzes (SP), o São Paulo Tennis Classic, já estão nas quartas de final. Entre elas está a paulista Ana Candiotto, segunda favorita, que venceu a compatriota Beatriz Rodrigues. Pietra Rivoli também venceu, e as quartas de simples e duplas são disputadas nesta sexta-feira no Kosmos Clube.",
   "categoria": "Brasileiros",
@@ -976,6 +1162,24 @@
   "id": "n-6ce222df51d7aca7"
  },
  {
+  "titulo": "Coco Gauff e Taylor Fritz apontam sua maior conquista em 2026",
+  "resumo": "Coco Gauff e Taylor Fritz, de novo entre os principais tenistas americanos da temporada, escolheram sua maior conquista de 2026. Fritz somou dois títulos ao currículo no ano, segundo o Yahoo Sports.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/coco-gauff-taylor-fritz-both-210000787.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T21:00:00Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "f29694c3806b30ec"
+  ],
+  "id": "n-f29694c3806b30ec"
+ },
+ {
   "titulo": "Mouratoglou diz que Alcaraz e Sinner são melhores que o Big 3",
   "resumo": "Em entrevista ao jornal italiano Corriere della Sera, o técnico francês Patrick Mouratoglou, ex-treinador de Serena Williams e Simona Halep, afirmou que Jannik Sinner e Carlos Alcaraz são melhores que os tenistas do Big 3.",
   "categoria": "ATP",
@@ -992,6 +1196,24 @@
    "1ff75dfdb6009a03"
   ],
   "id": "n-1ff75dfdb6009a03"
+ },
+ {
+  "titulo": "Técnico de Tiafoe revela meta para 2027 e o que precisa melhorar",
+  "resumo": "Frances Tiafoe fez a melhor temporada da carreira em 2026 sob o comando do técnico Mark Kovacs, que o conhece desde os 12 anos. Kovacs revelou o objetivo da dupla para 2027 e o que o americano precisa melhorar para alcançá-lo, segundo o Yahoo Sports.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/frances-tiafoe-coach-states-goal-200000984.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T20:00:00Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "b26908f7ba0fffdd"
+  ],
+  "id": "n-b26908f7ba0fffdd"
  },
  {
   "titulo": "Cadu Lino e Pedro Chabalgoity ganham convites para o Challenger de Blumenau",
@@ -1217,6 +1439,24 @@
   "id": "n-478dcb37d8aa26cc"
  },
  {
+  "titulo": "Iva Jovic pode alcançar nova meta no ranking em 2027, diz quem já treinou Serena",
+  "resumo": "Quem já treinou Serena Williams apontou a meta de ranking que a americana Iva Jovic, de 19 anos, pode alcançar até o fim de 2027. Jovic surgiu rapidamente como um dos talentos jovens mais empolgantes do circuito da WTA, segundo o Yahoo Sports.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/serena-williams-former-coach-states-160000310.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T16:00:00Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "8d5e8ee3c1efe07c"
+  ],
+  "id": "n-8d5e8ee3c1efe07c"
+ },
+ {
   "titulo": "Coco Gauff fala contra racismo e misoginia no tênis",
   "resumo": "Em entrevista publicada nesta semana pela revista Sports Illustrated, Coco Gauff se posicionou contra o racismo e a misoginia presentes no tênis, relembrando episódios da sua temporada de 2026.",
   "categoria": "WTA",
@@ -1251,6 +1491,42 @@
    "7ad839ba377f1b51"
   ],
   "id": "n-7ad839ba377f1b51"
+ },
+ {
+  "titulo": "Carlos Moyà defende Alcaraz: 'Eu também ia a Ibiza'",
+  "resumo": "Segundo o site Bola Amarela, o ex-tenista Carlos Moyà saiu em defesa de Carlos Alcaraz e disse que também ia a Ibiza.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZGFuaG0wNjNVNFJjcVRPOEpkZ0JwR1Q4X2FFS2tiTkljWFhzRElndjdjelpjOHIwMmVOcUh0TVBtUm1QUmFORU8xSXgyMUw2QWZFVDBhSlBHMnlJVHJ3NFhkdjhpZW1HVWlwdjRlMjNBTE1mUlRyX3ZpaG5ITWhQakl2MlJmYWs?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T14:10:20Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "8ca3d6f9603019fb"
+  ],
+  "id": "n-8ca3d6f9603019fb"
+ },
+ {
+  "titulo": "Juan Manuel Cerúndolo elogia Alcaraz: 'Sua aura o torna único'",
+  "resumo": "Segundo o Tennis World Italia, o argentino Juan Manuel Cerúndolo elogiou Carlos Alcaraz e disse que a aura do espanhol o torna único.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb3ZxaDkxYVFsaDd6NHhrTGtJRFVOR1ptVWx6Q1hNS2tUSmplMy10ZlFNX0VRdzYyLW41dlUxYzVEV1J2VzU5dFR1ODZqOHMyRmMwVUV2ckVvMmZMZXM2UVRTQnp2U1Vmd3VFLWFmRkRTdFBQbDVLc2NqVkdJcTRaOXRtd3doZm5ZaVFPc0IwNVRtOG1YdEZ5UEQtSE5ZNmplS2dnd0tkaml5S1pGWTVVSFVRUlZxQ3AxcDR6YXU2Z21qWS1FWWtQbS1yN0ltZGp6aXViWE5n?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T14:00:33Z",
+  "criadoEm": "2026-12-11T13:38:18Z",
+  "idsRobo": [
+   "9a26d4c5e85d50c0"
+  ],
+  "id": "n-9a26d4c5e85d50c0"
  },
  {
   "titulo": "Após polêmicas, Svitolina confirma presença no WTA 250 de Auckland",
