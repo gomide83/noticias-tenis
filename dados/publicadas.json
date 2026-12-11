@@ -1,5 +1,83 @@
 [
  {
+  "titulo": "Moise Kouame responde às críticas por sonhar com 25 títulos de Grand Slam",
+  "resumo": "O jovem francês Moise Kouame, que teve uma temporada de destaque, respondeu às críticas que recebeu depois de dizer que sonha em conquistar 25 Grand Slams.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/moise-kouame-responds-after-receiving-criticism-for-stating-his-dream-to-win-25-grand-slams/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T12:00:00Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "c6c2aca3f2fbd31e"
+  ],
+  "id": "n-c6c2aca3f2fbd31e"
+ },
+ {
+  "titulo": "Monfils explica por que perdeu o interesse pelo tênis no fim da carreira",
+  "resumo": "O francês Gael Monfils, ex-top 10 que se aposentou em 2026, explicou por que perdeu a motivação na reta final da carreira. No ano, ele cancelou a turnê de despedida depois que Elina Svitolina, mãe de sua filha, terminou o casamento de repente.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/monfils-reflexao-perdeu-interesse-tenis/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T11:49:42Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "850355524d3d421e"
+  ],
+  "id": "n-850355524d3d421e"
+ },
+ {
+  "titulo": "Casper Ruud treina com Rafael Nadal em Mallorca",
+  "resumo": "Fazendo a pré-temporada na academia de Rafael Nadal, em Mallorca, com o novo treinador David Ferrer, Casper Ruud bateu bola com o ex-número 1 do mundo nesta quinta-feira.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/ruud-treina-nadal-preparacao-pre-temporada/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/ruud-treina-com-nadal-na-academia-do-espanhol-em-mallorca.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T11:36:26Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "053bbd8dede4aa88",
+   "3e4133cd7ec02015"
+  ],
+  "id": "n-053bbd8dede4aa88"
+ },
+ {
+  "titulo": "Guto Miguel é eleito campeão mundial juvenil da temporada pela World Tennis",
+  "resumo": "A World Tennis, antiga ITF, anunciou nesta sexta-feira seus campeões da temporada, e Guto Miguel foi o escolhido no juvenil masculino. O brasileiro terminou o ano como número 1 do mundo, com o título de Roland Garros e um vice no US Open. Com isso, ele iguala João Fonseca.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/guto-miguel-iguala-joao-fonseca-campeao-mundial/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T11:16:29Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "51d078ec047610dc"
+  ],
+  "id": "n-51d078ec047610dc"
+ },
+ {
   "titulo": "WTA Finals pode voltar à Europa, com Londres e Manchester em estudo",
   "resumo": "A WTA já planeja os próximos anos do WTA Finals e a Inglaterra entrou na discussão como possível sede. Segundo o jornal The Times, Londres e Manchester estão sendo consideradas.",
   "categoria": "WTA",
@@ -369,6 +447,54 @@
   "id": "n-8aa88d92386498d6"
  },
  {
+  "titulo": "Sinner é o atleta mais pesquisado no Google da Itália em 2026",
+  "resumo": "Jannik Sinner foi o atleta mais pesquisado do ano no Google na Itália, segundo relatório da empresa. O italiano também lidera as buscas do país em outras categorias, o que mostra o espaço crescente do tênis por lá.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/jannik-sinner-lidera-termos-de-pesquisa-no-google-italiano.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/sinner-lidera-internet-na-italia-e-tenis-ganha-espaco/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T00:58:01Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "b2d7b14e964fd5b7",
+   "aeda872c6cf412ed"
+  ],
+  "id": "n-b2d7b14e964fd5b7"
+ },
+ {
+  "titulo": "Ex-treinadora de Serena elogia evolução do saque de Coco Gauff",
+  "resumo": "Rennae Stubbs, ex-número 1 do mundo nas duplas e ex-treinadora de Serena Williams, comentou a temporada de Coco Gauff, que para muitos ficou abaixo das expectativas. Segundo ela, a americana consertou aos poucos o saque, sobretudo o segundo serviço.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/treinadora-de-serena-destaca-foco-de-gauff-apos-ano-desastroso/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/coco-gauff-improving-disastrous-part-game-ex-world-no-1-major-struggles",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T23:49:15Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "ed686c432f49df24",
+   "70273cf21a54401f"
+  ],
+  "id": "n-ed686c432f49df24"
+ },
+ {
   "titulo": "Mateus Alves vence em La Paz e faz primeiras quartas de Challenger no ano",
   "resumo": "O paulista Mateus Alves, 412º do ranking e sétimo favorito do Challenger 50 de La Paz, na Bolívia, venceu o argentino Nicolas Hollender por duplo 6/2. É a primeira vez no ano que ele chega às quartas de final em torneios desse nível; o próximo adversário é o cabeça de chave 1.",
   "categoria": "Brasileiros",
@@ -393,6 +519,72 @@
   "id": "n-cfd9d6da706c34cf"
  },
  {
+  "titulo": "Novo chefe da Tennis Australia promete ambições ousadas para o Australian Open",
+  "resumo": "Andrew Abdo, sucessor de Craig Tiley no comando da Tennis Australia, revelou planos para expandir o Australian Open. Entre as metas estão contratos de transmissão mais lucrativos e o desenvolvimento da próxima geração de estrelas do tênis australiano.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/novo-chefe-da-tennis-australia-revela-ambicoes-ousadas-para-expandir-o-ao.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "懂球帝",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1NDVDX29vMmlnb2tIcHZkU2gwVmp0TU1RRTBWUXVnLTdHQmVjR2dQcnVHa0FmcjZZZjl6SDhzQXBueFkxV3VIcGxGdHJKZzg?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T22:14:02Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "204bf5f25039d03b",
+   "b090d328611c2d5e"
+  ],
+  "id": "n-204bf5f25039d03b"
+ },
+ {
+  "titulo": "Favoritas avançam às quartas no torneio de Mogi das Cruzes",
+  "resumo": "Cinco das oito cabeças de chave do torneio de Mogi das Cruzes (SP), o São Paulo Tennis Classic, já estão nas quartas de final. Entre elas está a paulista Ana Candiotto, segunda favorita, que venceu a compatriota Beatriz Rodrigues. Pietra Rivoli também venceu, e as quartas de simples e duplas são disputadas nesta sexta-feira no Kosmos Clube.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/pietra-rivoli-e-favoritas-vencem-no-w15-de-mogi/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/candiotto-lidera-favoritas-rumo-as-quartas-de-final-em-mogi-das-cruzes.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T21:51:55Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "658e97d1762755cb",
+   "c800987fff6e6bef"
+  ],
+  "id": "n-658e97d1762755cb"
+ },
+ {
+  "titulo": "Dementieva avalia temporada de Sabalenka: 'Algo a incomodava'",
+  "resumo": "A russa Elena Dementieva, ex-top 3 e campeã olímpica em Pequim 2008, comentou a temporada de Aryna Sabalenka, que ficou abaixo do esperado por muitos. Segundo ela, algo incomodava a bielorrussa, mas Dementieva não se juntou aos críticos.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/dementieva-resume-ano-sabalenka-algo-incomodava/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T21:45:27Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "3f83d3edfffe802d"
+  ],
+  "id": "n-3f83d3edfffe802d"
+ },
+ {
   "titulo": "ATP reduz espaço das duplas e aumenta premiação dos tenistas de simples",
   "resumo": "Segundo o site Playmaker Brasil, a ATP aprovou uma reforma que reduz o espaço das duplas no circuito e aumenta a premiação dos tenistas de simples.",
   "categoria": "ATP",
@@ -409,6 +601,120 @@
    "20c04c855bbd836c"
   ],
   "id": "n-20c04c855bbd836c"
+ },
+ {
+  "titulo": "São Paulo fica em terceiro na primeira Copa das Federações de Masters",
+  "resumo": "São Paulo conquistou o terceiro lugar na classificação geral da primeira Copa das Federações de Masters, realizada em Recife (PE). O Paraná foi o campeão e Pernambuco ficou com o vice. O torneio teve equipes em categorias por idade, como 30+ e 40+.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/sao-paulo-conquista-terceiro-lugar-na-primeira-copa-das-federacoes-de-masters/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T21:22:53Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "6b6dfb751fc97864"
+  ],
+  "id": "n-6b6dfb751fc97864"
+ },
+ {
+  "titulo": "Mouratoglou diz que Alcaraz e Sinner são melhores que o Big 3",
+  "resumo": "Em entrevista ao jornal italiano Corriere della Sera, o técnico francês Patrick Mouratoglou, ex-treinador de Serena Williams e Simona Halep, afirmou que Jannik Sinner e Carlos Alcaraz são melhores que os tenistas do Big 3.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/mouratoglou-afirma-que-alcaraz-e-sinner-sao-melhores-que-o-big-3/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T20:02:07Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "1ff75dfdb6009a03"
+  ],
+  "id": "n-1ff75dfdb6009a03"
+ },
+ {
+  "titulo": "Cadu Lino e Pedro Chabalgoity ganham convites para o Challenger de Blumenau",
+  "resumo": "O Blumenau Open confirmou os dois primeiros convites para a chave principal do ATP Challenger 50, que será disputado de 14 a 20 de dezembro no Tabajara Tênis Clube. Os wildcards vão para os jovens brasileiros Carlos Eduardo Lino, o Cadu Lino, de Blumenau, e Pedro Chabalgoity.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/cadu-lino-e-pedro-chabalgoity-recebem-wildcards-para-o-blumenau-open.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T19:48:12Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "0ecc87fcc8eea192"
+  ],
+  "id": "n-0ecc87fcc8eea192"
+ },
+ {
+  "titulo": "Bublik e Kafelnikov elegem o pai de Jódar como técnico do ano",
+  "resumo": "Mesmo fora da lista de indicados ao prêmio de melhor técnico da ATP, Rafael Jódar, pai e treinador do jovem espanhol Rafael Jódar, foi apontado como o melhor treinador de 2026 por Alexander Bublik e Yevgeny Kafelnikov, no podcast Hardcourt.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/bublik-e-kafelnikov-elegem-pai-de-jodar-como-tecnico-do-ano.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T18:59:34Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "a743715ced66cd23"
+  ],
+  "id": "n-a743715ced66cd23"
+ },
+ {
+  "titulo": "Guto Miguel fala da emoção de enfrentar Alcaraz e do que o impressionou nos treinos",
+  "resumo": "Guto Miguel disse que o duelo com Carlos Alcaraz é muito emocionante, segundo o LANCE!. Depois de treinar com o espanhol, o brasileiro também apontou o que mais o impressionou nele, de acordo com o Yahoo Sports.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "LANCE!",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcncteG1BZFJ4S0ZXSm1yLTVyejVtM0ZkbWkxOC1RQzZlTEZ2UW9BNm5GQ3RpQlJKY3E1RXQwSklCUU1rWlNjdVhMeHBmWGZxUGFha09oU29nVWI2M005VVdBUmRFUUlSbnFkakRlQ3BUOVZaOS03RzJqc0Q3dm92aEFHVlhac2NHNEJDQjRwWWdlS2toQlE?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/guto-miguel-pinpoints-found-most-180000466.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T18:34:20Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "921752e03197712f",
+   "030e7c0a6cf1e561"
+  ],
+  "id": "n-921752e03197712f"
+ },
+ {
+  "titulo": "Victoria Mboko volta a treinar e define retorno após lesão no joelho",
+  "resumo": "Seis meses depois de sofrer uma lesão no joelho esquerdo, a canadense Victoria Mboko, 21ª do mundo, voltou aos treinos. Ela já tem três compromissos para janeiro: a United Cup, o WTA 500 de Adelaide e o Australian Open, em Melbourne.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/mboko-retoma-os-treinos-e-define-volta-apos-grave-lesao.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T18:24:32Z",
+  "criadoEm": "2026-12-11T12:07:51Z",
+  "idsRobo": [
+   "a618c11ec8addbff"
+  ],
+  "id": "n-a618c11ec8addbff"
  },
  {
   "titulo": "Francisco Cerundolo conta como é Djokovic nos bastidores depois de treinar com ele",
