@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "Alcaraz chega a São Paulo depois de férias em Miami e na Costa Rica",
+  "resumo": "Carlos Alcaraz, atual número 3 do mundo, desembarcou em São Paulo depois de dias de folga em Miami e na Costa Rica, onde jogou golfe de segunda até esta sexta-feira. O espanhol tem exibição marcada na capital paulista neste sábado contra o brasileiro Guto Miguel.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/alcaraz-sao-paulo-apos-ferias/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T18:30:59Z",
+  "criadoEm": "2026-12-11T18:37:47Z",
+  "idsRobo": [
+   "473e92d6d54986c4"
+  ],
+  "id": "n-473e92d6d54986c4"
+ },
+ {
+  "titulo": "Cirstea, Badosa, Vacherot e Collignon são destaques de exibição na França",
+  "resumo": "A romena Sorana Cirstea, a espanhola Paula Badosa, o monegasco Valentin Vacherot e o belga Raphael Collignon estão entre os destaques da nona edição do Open de Bourg-de-Péage, na França. O torneio de exibição começa nesta sexta-feira, no Complexe Vercors, e terá sete partidas de simples.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/cirstea-badosa-vacherot-e-collignon-agitam-exibicao-na-franca.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T18:25:44Z",
+  "criadoEm": "2026-12-11T18:37:47Z",
+  "idsRobo": [
+   "a7af656c30c224da"
+  ],
+  "id": "n-a7af656c30c224da"
+ },
+ {
   "titulo": "Alcaraz x Guto Miguel e Venus x Naná Silva: veja onde assistir ao Super Match",
   "resumo": "O São Paulo Super Match acontece neste sábado, 12 de dezembro, no Nubank Parque, em São Paulo, com Carlos Alcaraz e Venus Williams enfrentando os jovens brasileiros Guto Miguel e Nauhany Leme da Silva, a Naná. A CazéTV transmite o evento com exclusividade.",
   "categoria": "Brasileiros",
@@ -40,6 +76,24 @@
    "2b606a2a78e28236"
   ],
   "id": "n-3858fcc57d0853f6"
+ },
+ {
+  "titulo": "Ex-técnico de Serena diz que Coco Gauff tem a melhor qualidade do circuito em um quesito",
+  "resumo": "Aos 22 anos, Coco Gauff já conquistou mais do que a maioria dos tenistas profissionais sonha. Segundo o Yahoo Sports, quem já treinou Serena Williams afirmou que a americana tem uma característica que é a melhor do circuito da WTA.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/coco-gauff-told-she-trait-180000638.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T18:00:00Z",
+  "criadoEm": "2026-12-11T18:37:47Z",
+  "idsRobo": [
+   "6e650e8fbbd25920"
+  ],
+  "id": "n-6e650e8fbbd25920"
  },
  {
   "titulo": "Leonardo Storck ganha novo patrocinador durante o Corcovado Tennis Open",
