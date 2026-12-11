@@ -1,5 +1,47 @@
 [
  {
+  "titulo": "David Ferrer conta que ligou para Nadal antes de aceitar treinar Casper Ruud",
+  "resumo": "O espanhol David Ferrer, ex-top 3 como tenista, contou os bastidores do acerto para treinar o norueguês Casper Ruud e revelou que conversou com Rafael Nadal antes de tomar a decisão. Ferrer e Ruud fazem a pré-temporada na academia de Nadal, na Espanha. Recentemente, Ferrer fez sua última participação como capitão da Espanha na Copa Davis.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/ferrer-conversou-nadal-antes-acertar-ruud/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/david-ferrer-admits-he-called-rafael-nadal-right-before-deciding-to-coach-casper-ruud/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T15:00:00Z",
+  "criadoEm": "2026-12-11T15:07:54Z",
+  "idsRobo": [
+   "7ccd9de7c607eba8",
+   "6b5a7c400fb013e3"
+  ],
+  "id": "n-7ccd9de7c607eba8"
+ },
+ {
+  "titulo": "Venus Williams: 'A moda sempre ocupou um lugar importante na minha vida'",
+  "resumo": "Em vídeo do jornal francês L'Équipe, a americana Venus Williams falou sobre sua relação com a moda e disse que ela sempre ocupou um lugar importante em sua vida.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "L'Équipe",
+    "link": "https://www.lequipe.fr/Tennis/Video/La-mode-a-toujours-occupe-une-place-importante-dans-ma-vie-rencontre-avec-venus-williams/20247450#at_medium=RSS_feeds",
+    "idioma": "fr"
+   }
+  ],
+  "publicadoEm": "2026-12-11T14:43:00Z",
+  "criadoEm": "2026-12-11T15:07:54Z",
+  "idsRobo": [
+   "1e8e6359b76541ad"
+  ],
+  "id": "n-1e8e6359b76541ad"
+ },
+ {
   "titulo": "Três cidades do Sul disputam o confronto Brasil x Holanda na Copa Davis",
   "resumo": "Três cidades do sul do país estão na disputa para receber o confronto entre Brasil e Holanda pela Copa Davis, nos dias 5, 6 e 7 de fevereiro de 2027. Uma cidade catarinense entrou na briga, segundo o Tenis News. A Confederação Brasileira de Tênis vai definir o local nas próximas semanas.",
   "categoria": "Brasileiros",
@@ -70,6 +112,24 @@
    "97f15699acfc7372"
   ],
   "id": "n-97f15699acfc7372"
+ },
+ {
+  "titulo": "Fãs de Djokovic criticam Nadal mesmo após esclarecimento sobre o 25º Grand Slam",
+  "resumo": "Mesmo depois de Rafael Nadal esclarecer seus comentários sobre as chances de Novak Djokovic conquistar mais um Grand Slam, torcedores do sérvio seguiram criticando o espanhol nas redes sociais, segundo o Tennis365. Um dos comentários chamou a atitude de Nadal de \"mesquinha\".",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/missing-point-novak-djokovic-fans-slam-rafael-nadal-clarifying-grand-slam-comments",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T14:00:15Z",
+  "criadoEm": "2026-12-11T15:07:54Z",
+  "idsRobo": [
+   "66e524ebf1e1d46a"
+  ],
+  "id": "n-66e524ebf1e1d46a"
  },
  {
   "titulo": "Berrettini conta como é sua relação com Flavio Cobolli",
@@ -382,6 +442,24 @@
    "850355524d3d421e"
   ],
   "id": "n-850355524d3d421e"
+ },
+ {
+  "titulo": "Coco Gauff vai pela primeira vez a um jogo de hóquei e torce pelo Florida Panthers",
+  "resumo": "Coco Gauff assistiu nesta quinta-feira (10) ao primeiro jogo de hóquei da sua vida, entre Florida Panthers e Pittsburgh Penguins, pela NHL. A americana torceu pelos Panthers e disse que ficou muito nervosa, segundo o Yahoo Sports.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/nhl/articles/nervous-coco-gauff-turns-cheerleader-114418216.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T11:44:18Z",
+  "criadoEm": "2026-12-11T15:07:54Z",
+  "idsRobo": [
+   "3534e93151809485"
+  ],
+  "id": "n-3534e93151809485"
  },
  {
   "titulo": "Coco Gauff conta que teve problemas na China 'por seguir as regras'",
@@ -1162,6 +1240,24 @@
   "id": "n-ed686c432f49df24"
  },
  {
+  "titulo": "Coco Gauff brinca com quem der spoiler de 'Vingadores: Doomsday'",
+  "resumo": "Coco Gauff fez nas redes sociais um aviso bem-humorado a quem pensar em contar detalhes do filme \"Vingadores: Doomsday\" antes de ela assistir. A americana encerrou sua temporada de 2026 em 22 de novembro, defendendo os Estados Unidos nos playoffs da Billie Jean King Cup em Delray Beach, na Flórida.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/betta-lock-doors-coco-gauff-233549998.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T23:35:49Z",
+  "criadoEm": "2026-12-11T15:07:54Z",
+  "idsRobo": [
+   "ccb99d00702fac24"
+  ],
+  "id": "n-ccb99d00702fac24"
+ },
+ {
   "titulo": "Mateus Alves vence em La Paz e faz primeiras quartas de Challenger no ano",
   "resumo": "O paulista Mateus Alves, 412º do ranking e sétimo favorito do Challenger 50 de La Paz, na Bolívia, venceu o argentino Nicolas Hollender por duplo 6/2. É a primeira vez no ano que ele chega às quartas de final em torneios desse nível; o próximo adversário é o cabeça de chave 1.",
   "categoria": "Brasileiros",
@@ -1262,6 +1358,24 @@
    "424fd63df91dec4a"
   ],
   "id": "n-424fd63df91dec4a"
+ },
+ {
+  "titulo": "Equipe masculina de tênis da Universidade do Arizona ganha reforço e divulga calendário",
+  "resumo": "O time masculino de tênis da Universidade do Arizona anunciou um reforço no meio da temporada para o elenco de 2027 e divulgou o calendário da primavera americana, segundo o Yahoo Sports.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/college-sports/articles/wildcat-wrap-arizona-men-tennis-220000241.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T22:00:00Z",
+  "criadoEm": "2026-12-11T15:07:54Z",
+  "idsRobo": [
+   "fa4457cfa0030526"
+  ],
+  "id": "n-fa4457cfa0030526"
  },
  {
   "titulo": "Favoritas avançam às quartas no torneio de Mogi das Cruzes",
@@ -1394,6 +1508,24 @@
    "d21933be0bc58898"
   ],
   "id": "n-d21933be0bc58898"
+ },
+ {
+  "titulo": "TenisBrasil abre a enquete 'Melhores do Ano' e colunista lista seus escolhidos",
+  "resumo": "Está em andamento a tradicional enquete \"Melhores do Ano\" do TenisBrasil, que revisita os grandes e alguns maus momentos da temporada. Em coluna, um dos colaboradores do site apresentou suas próprias escolhas.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/os-meus-melhores-do-ano.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T20:20:38Z",
+  "criadoEm": "2026-12-11T15:07:54Z",
+  "idsRobo": [
+   "e0d05d1c65832ba0"
+  ],
+  "id": "n-e0d05d1c65832ba0"
  },
  {
   "titulo": "Mouratoglou diz que Alcaraz e Sinner são melhores que o Big 3",
