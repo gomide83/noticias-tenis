@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "Badosa rebate Tsitsipas: \"Ele não sabe o que fala\"",
+  "resumo": "Os ex-namorados Paula Badosa e Stefanos Tsitsipas voltaram a trocar farpas. O grego havia dito que está mais tranquilo depois de deixar de se relacionar com alguém da mesma profissão, e a espanhola respondeu que ele não sabe o que fala.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/badosa-dispara-contra-tsitsipas/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T12:27:19Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "e51d97c8247215ff"
+  ],
+  "id": "n-e51d97c8247215ff"
+ },
+ {
+  "titulo": "Ruud lidera inscritos do ATP 250 de Hong Kong; Bublik defende o título",
+  "resumo": "O norueguês Casper Ruud encabeça a lista de inscritos do ATP 250 de Hong Kong, um dos torneios que abrem a temporada de 2027. O evento será disputado em quadra sintética de 4 a 10 de janeiro, no Victoria Park, e terá também os russos Andrey Rublev e Karen Khachanov. Alexander Bublik defende o título.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/ruud-lidera-lista-de-hong-kong-e-bublik-defende-titulo.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T12:20:05Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "8b0656c9d9c54266"
+  ],
+  "id": "n-8b0656c9d9c54266"
+ },
+ {
   "titulo": "Moise Kouame responde às críticas por sonhar com 25 títulos de Grand Slam",
   "resumo": "O jovem francês Moise Kouame, que teve uma temporada de destaque, respondeu às críticas que recebeu depois de dizer que sonha em conquistar 25 Grand Slams.",
   "categoria": "ATP",
@@ -16,6 +52,42 @@
    "c6c2aca3f2fbd31e"
   ],
   "id": "n-c6c2aca3f2fbd31e"
+ },
+ {
+  "titulo": "Lleyton Hewitt e outras lendas australianas vão participar de cerimônia no Australian Open",
+  "resumo": "Quatro lendas do tênis australiano, entre elas Lleyton Hewitt, vão participar de uma cerimônia no Australian Open de 2027, segundo o Yahoo Sports.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/four-australian-tennis-legends-including-120000135.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T12:00:00Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "61b5ae1361252856"
+  ],
+  "id": "n-61b5ae1361252856"
+ },
+ {
+  "titulo": "Estrela do tênis brasileiro pode disputar jogo classificatório da Copa Davis em SC",
+  "resumo": "Segundo o portal 4oito, um dos destaques do tênis brasileiro pode jogar uma partida do classificatório da Copa Davis em Santa Catarina. Os detalhes do confronto ainda não foram divulgados na notícia.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "4oito",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamlvU2stZjQ4VUNKUmlRNkNVVGhYOEE4M2ZneEJUbjI2WXEwMklBZWRqMDFOT3JyVWoyRTNQSXRPMDJVQTZ3TFBpb2ktZy1xZ0xtYmExRFVNZGFSbkhvU3NvVmZyT2ZnNVdlYzdfbFI1Ym8wYjNybXk1dE9DZEsxLWI5UXN1dmlpRjdoUDBoVWdJUlg0eEVHTWhQOVFkSDRVelh1UWE4UkhRbWJQdXY4YlZ6Y09JYklUM2F3Y0Nn?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T11:50:00Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "36454c67f9222769"
+  ],
+  "id": "n-36454c67f9222769"
  },
  {
   "titulo": "Monfils explica por que perdeu o interesse pelo tênis no fim da carreira",
@@ -58,6 +130,24 @@
    "3e4133cd7ec02015"
   ],
   "id": "n-053bbd8dede4aa88"
+ },
+ {
+  "titulo": "Sinner prepara volta enquanto corre risco de cair no ranking",
+  "resumo": "Jannik Sinner enfrenta duas batalhas ao mesmo tempo: a recuperação de uma grave lesão no joelho e a possibilidade de uma queda forte no ranking da ATP. Segundo o EssentiallySports, o plano de retorno do italiano começa a tomar forma.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-jannik-sinners-comeback-plan-takes-shape-as-he-faces-a-risky-ranking-collapse/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T11:22:22Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "317443a1f27d274b"
+  ],
+  "id": "n-317443a1f27d274b"
  },
  {
   "titulo": "Guto Miguel é eleito campeão mundial juvenil da temporada pela World Tennis",
@@ -222,6 +312,24 @@
   "id": "n-25b8acf2370207a6"
  },
  {
+  "titulo": "Há 43 anos, Wilander, especialista no saibro, vencia o Australian Open na grama",
+  "resumo": "Em 11 de dezembro de 1983, o sueco Mats Wilander, conhecido pelo jogo no saibro, surpreendeu ao conquistar o Australian Open, então disputado na grama, derrotando Ivan Lendl na final.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tennis Majors",
+    "link": "https://www.tennismajors.com/australian-open-news/december-11-1983-the-day-mats-wilander-triumphed-on-the-australian-open-grass-311805.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T09:22:45Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "f9870887c4b6fcb7"
+  ],
+  "id": "n-f9870887c4b6fcb7"
+ },
+ {
   "titulo": "João Fonseca confirma lesão no joelho e está fora da exibição contra Alcaraz",
   "resumo": "João Fonseca confirmou uma lesão no joelho, mas disse que o problema não preocupa e que estará no Australian Open, segundo o Estadão. O patrocinador do evento confirmou a ausência do brasileiro no jogo de exibição contra Carlos Alcaraz em São Paulo.",
   "categoria": "Brasileiros",
@@ -245,6 +353,67 @@
    "55ba719afc30a0ed"
   ],
   "id": "n-5f51e65eda01b938"
+ },
+ {
+  "titulo": "Reforma de US$ 25 milhões da sede do torneio de Washington enfrenta oposição",
+  "resumo": "O Rock Creek Tennis Center, casa do ATP/WTA de Washington, vai passar por uma grande reforma de US$ 25 milhões. Uma reunião nesta semana mostrou a divisão de moradores sobre o futuro do complexo, que fica em um parque federal, e opositores dizem que o local não deve virar um centro de entretenimento.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-not-an-entertainment-tournament-dc-open-faces-local-opposition-over-twenty-five-million-project/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T08:03:06Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "ab79902f33bedbd2"
+  ],
+  "id": "n-ab79902f33bedbd2"
+ },
+ {
+  "titulo": "Sakamoto vence Basile, e italiano é eliminado do Next Gen Finals",
+  "resumo": "O japonês Rei Sakamoto derrotou o italiano Basile no Next Gen ATP Finals, em Reggio Calabria. Com a derrota, Basile se despediu do torneio e disse que tentou fazer o que pôde.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY21scnhqT3JEM1VnTHpEUnVnTXJ0aklFbUJVODdFMVl0b25VRnJwc1VfUHllbFZtaFJFMjhPTlkwRkZHcVpMeG9fUUlYRGd2Ym9xS2kwTmZCV0pyZHlRWXJBeUxybkFKdmFTTjhNZ25iQkFkMXdsRmpmT2VVYjhLUmt1UjJ5U01kRzlsSHlyaUNkbmxrVWU4aHJ3Sjc3LW45cElHdVhZdU5oVHhvSFpUNzZCcGw4engySEIwUnJhWERabTNwQ3pkN3RGbGFsaUVOWm1lTE5PU3BYXy1X?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T08:00:29Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "8cd06b609e8299cf",
+   "0b145d057a1fce97"
+  ],
+  "id": "n-8cd06b609e8299cf"
+ },
+ {
+  "titulo": "Andreescu conta que quase desistiu antes de voltar ao top 100",
+  "resumo": "A canadense Bianca Andreescu, campeã de Grand Slam que já venceu Serena Williams, voltou ao top 100 da WTA após uma ótima temporada de 2026, que começou fora do top 200. Ela admitiu que teve muitas dúvidas e que quase desistiu duas ou três vezes, e disse ter se surpreendido com a recuperação.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/grand-slam-winner-bianca-andreescu-beat-serena-williams-almost-quit",
+    "idioma": "en"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/bianca-andreescu-shares-she-surprised-000000668.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T07:45:51Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "f5e2330cdfc25ccc",
+   "6dbd3e94cb46cb6c"
+  ],
+  "id": "n-f5e2330cdfc25ccc"
  },
  {
   "titulo": "Sinner deve perder o Australian Open de 2027 após cirurgia no joelho",
@@ -287,6 +456,30 @@
    "a5ee86ae94612ac1"
   ],
   "id": "n-f17b1356b69a1b36"
+ },
+ {
+  "titulo": "Preparador de Alcaraz detalha pré-temporada e vê chance de ano histórico",
+  "resumo": "O preparador físico de Carlos Alcaraz detalhou no Instagram as etapas da pré-temporada do espanhol com foco em 2027. Segundo ele, a pré-temporada não é começar do zero, mas se preparar para tudo o que vem pela frente, e a próxima pode ser uma temporada histórica.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/preparador-de-alcaraz-se-anima-pode-ser-uma-temporada-historica/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/inside-carlos-alcarazs-pre-season-2027-physio-full-training-plan",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T06:15:16Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "4b855a31255032e5",
+   "a1248e9cdee4a25d"
+  ],
+  "id": "n-4b855a31255032e5"
  },
  {
   "titulo": "Guto Miguel enfrenta Alcaraz no São Paulo Super Match, no Nubank Parque",
@@ -715,6 +908,133 @@
    "a618c11ec8addbff"
   ],
   "id": "n-a618c11ec8addbff"
+ },
+ {
+  "titulo": "Madison Keys desiste do Australian Open de 2027 e desmente boatos de divórcio",
+  "resumo": "Ex-campeã do Australian Open, Madison Keys não disputará o torneio em 2027. Depois do anúncio, a americana rebateu boatos sobre o fim do casamento publicando uma selfie com o marido, Bjorn Fratangelo. Com as ausências de Keys e de Jannik Sinner, outros cinco ex-campeões seguem na disputa em Melbourne.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/madison-keys-shuts-down-bizarre-165650734.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Rádio Itatiaia",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYjRrcElqZlFfUEVwaFFPY1lyT3NNUDFLQ0xMNlZNbEozXzFjNWk1WHVNSzFpZ01MRFlZa1VKR2N1cWJFMVFuREdVOGtwWTZHWmxBYkxSRnoxbHhJN3psU2RxRjZ5cGdPd2tYLVd5dlNpSnM1VDdpZlMzY1FZUW9OVGVsa21aWkc0cHg5dmZhVW1haG8zdHkxRzlfQW80RGhzLTRrTjdWMVhoQ0FVd1ZPaGVVZDNHN0tnRktlVUtyM3VWZw?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T17:00:00Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "fc2dd9024f9f5a5d",
+   "95e8c2413ee2829e",
+   "da7323766e7c4ef8"
+  ],
+  "id": "n-fc2dd9024f9f5a5d"
+ },
+ {
+  "titulo": "Henry Patten e Orlando Luz criticam cortes da ATP nas duplas",
+  "resumo": "A reforma da ATP, que reduz premiação e vagas nos torneios de duplas a partir de 2028, recebeu críticas de jogadores da modalidade. O britânico Henry Patten, número 1 do seu país, chamou a decisão de \"dia triste para o tênis\" e disse que duplistas vão perder o emprego. O brasileiro Orlando Luz também criticou a medida.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/atp-tour-reduce-doubles-prize-233048940.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "UOL",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaW50aGg2R0hQVkZwU1lSN242SDM3enZSYW1nWllweTVoXzZmelRuT2RUcDJVTnhOYkg5dkI3ZU4yY3hDQ005b3g4eTI3V2h4dEFXcXA5cVZzRGZkTEp6RjRfYlhZcmFCZTBjT2lHcXpnRmZXTGhRdjdrYmctZlFJeGN5N3Nva0Rmel8tNUVmYkI5UFY4MlpsVk1kMlV2YThVaFNPWXl5VnR0UDNSY0Z0Rk1tMmI0RTB3QzEwTWNpQ2p2T0NRZ1k0?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Jornal da Cidade Online",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeFVpNWhhSFo4YWJRdExyWEtlaUNobmlNN2lmMFZjYjI0YTZLREN3RGZCNVBTMV9ReWF2c29iUXdfU242bk5NbExjNWVsWS1HZEtXYTZKRlM2N255Z09IVG5CR0ZFcUJpZ1VGUjlpeHZsZjJZd29pZzVLdXF4NUg1ZlR2clhPelYzNHhHdkxLMEJmQ2dJU1NDNU1rTHNhdkl4TVVZV3BseXJnM2YtM09mWERkeDIta3RQUG1fYTQzV0FxcTFVOHfSAcsBQVVfeXFMTWFCR2txbV9ZMGhQN3dZb2FXdmFWN1RMeVh6Y0hhZ0Mtb25aMVl1S3VucGxxLUZCUXFOYVNsWjJidTljZ1pIU1R2d0VkVzZWQmRqdHZYZG5iTlgxREdzYVNVaTRxcmlzalU3X2VTWnFOZXRodGt4alF5SlNDYkI5U0JUbGptTEhEYXdIZjZvRVNmcjZqZFdlV0FWTmtndjBkS094bmFabU1uYTU3bkRLNEV5aS1aVUtuQ1hhM2VxWG4wQ29tTEVteGU2Zjg?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T16:54:12Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "233e97f0c71f4bb2",
+   "fc54f4c623fb1511",
+   "d0486fe56656a6e6"
+  ],
+  "id": "n-233e97f0c71f4bb2"
+ },
+ {
+  "titulo": "Kumstat atropela Kouame e é o primeiro semifinalista do Next Gen Finals",
+  "resumo": "O tcheco Jan Kumstat, de 19 anos e 163º do mundo, venceu o francês Moise Kouame por 4/0, 4/1 e 4/2 em 58 minutos, em Reggio Calabria, e foi o primeiro garantido nas semifinais. Na estreia, ele já havia batido o japonês Rei Sakamoto por 4/1, 4/1 e 4/1, um recorde do torneio. Kouame, que torceu o tornozelo esquerdo no fim da partida, enfrenta Sakamoto nesta sexta-feira por vaga na semifinal.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis Majors",
+    "link": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-crushes-kouame-in-58-minutes-and-is-first-into-the-next-gen-atp-finals-semi-finals-868240.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/definido-primeiro-semifinalista-nextgen-finals/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "L'Équipe",
+    "link": "https://www.lequipe.fr/Tennis/Actualites/Moise-kouame-n-a-pas-existe-face-a-jan-kumstat-sa-qualification-en-demies-des-finales-next-gen-en-jeu-vendredi/1749864#at_medium=RSS_feeds",
+    "idioma": "fr"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/jan-kumstat-breaks-time-record-143000962.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T16:46:16Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "295da99e6fcc3edf",
+   "008d4f680f487ca1",
+   "5f2e877e6da7906a",
+   "bdd32e5f903b3a62"
+  ],
+  "id": "n-295da99e6fcc3edf"
+ },
+ {
+  "titulo": "Humbert contrata Greg Rusedski para tentar chegar ao top 10",
+  "resumo": "O francês Ugo Humbert contratou o ex-número 4 do mundo Greg Rusedski como técnico, pelo menos até o Australian Open, depois do fim da parceria com Jérémy Chardy em Estocolmo. Em Gotemburgo, antes do UTS, Humbert explicou que queria muito um treinador canhoto.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis Majors",
+    "link": "https://www.tennismajors.com/atp/humbert-picks-rusedski-to-chase-the-top-10-i-really-wanted-a-left-hander-868227.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T16:35:46Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "478dcb37d8aa26cc"
+  ],
+  "id": "n-478dcb37d8aa26cc"
+ },
+ {
+  "titulo": "Coco Gauff fala contra racismo e misoginia no tênis",
+  "resumo": "Em entrevista publicada nesta semana pela revista Sports Illustrated, Coco Gauff se posicionou contra o racismo e a misoginia presentes no tênis, relembrando episódios da sua temporada de 2026.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/gauff-ergue-a-voz-contra-racismo-e-misoginia/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T15:06:48Z",
+  "criadoEm": "2026-12-11T12:37:52Z",
+  "idsRobo": [
+   "f128225264a23f3f"
+  ],
+  "id": "n-f128225264a23f3f"
  },
  {
   "titulo": "Francisco Cerundolo conta como é Djokovic nos bastidores depois de treinar com ele",
