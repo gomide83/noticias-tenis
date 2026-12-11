@@ -1,5 +1,23 @@
 [
  {
+  "titulo": "Chinês Huang Zhehao vai jogar o 1 Point Slam e sonha enfrentar Alcaraz",
+  "resumo": "O chinês Huang Zhehao vai disputar o AO 1 Point Slam em 2027, depois de vencer uma série de eventos realizados na China em outubro e novembro. Ele chega ao torneio do Australian Open sonhando em dividir a quadra com Carlos Alcaraz.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/chines-ganha-chance-de-jogar-o-1-point-slam-e-quer-desafiar-alcaraz.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T18:45:49Z",
+  "criadoEm": "2026-12-11T19:07:47Z",
+  "idsRobo": [
+   "07a6d7288905bd6e"
+  ],
+  "id": "n-07a6d7288905bd6e"
+ },
+ {
   "titulo": "Alcaraz chega a São Paulo depois de férias em Miami e na Costa Rica",
   "resumo": "Carlos Alcaraz, atual número 3 do mundo, desembarcou em São Paulo depois de dias de folga em Miami e na Costa Rica, onde jogou golfe de segunda até esta sexta-feira. O espanhol tem exibição marcada na capital paulista neste sábado contra o brasileiro Guto Miguel.",
   "categoria": "ATP",
@@ -202,6 +220,24 @@
    "5d15f9ad397750e5"
   ],
   "id": "n-5d15f9ad397750e5"
+ },
+ {
+  "titulo": "Auger-Aliassime escolhe uma palavra para definir Djokovic e relembra duelo em Wimbledon",
+  "resumo": "Em entrevista ao Tennis365 durante as finais do UTS, em Gotemburgo, o canadense Félix Auger-Aliassime encontrou uma palavra para descrever Novak Djokovic. Ele também relembrou o duelo épico entre os dois em Wimbledon.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/atp-tour/novak-djokovic-described-felix-auger-aliassime-wimbledon",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T16:00:10Z",
+  "criadoEm": "2026-12-11T19:07:47Z",
+  "idsRobo": [
+   "dff43bb1ffa6a1b0"
+  ],
+  "id": "n-dff43bb1ffa6a1b0"
  },
  {
   "titulo": "O que Wawrinka disse sobre incluir Andy Murray no Big 4",
