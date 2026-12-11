@@ -1,5 +1,95 @@
 [
  {
+  "titulo": "World Tennis reforça combate à violência contra mulheres",
+  "resumo": "A World Tennis, antiga ITF, reforçou seu compromisso no combate à violência contra mulheres, segundo o TenisBrasil.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/?p=229777",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T13:05:56Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "fd5fcd47687391c1"
+  ],
+  "id": "n-fd5fcd47687391c1"
+ },
+ {
+  "titulo": "Djokovic pede raquete com especificações mais leves para 2027",
+  "resumo": "Novak Djokovic está testando novas especificações de raquete para a temporada de 2027, segundo Nate Ferguson, cofundador da empresa de personalização de raquetes Priority One. No podcast \"Nothing Major\", Ferguson contou que recebeu uma ligação da equipe do sérvio, que quer experimentar especificações mais leves, possivelmente em testes na Grécia durante a pré-temporada. Djokovic terminou 2026 em 12º no ranking, com apenas um título, o ATP 500 de Pequim.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/novak-djokovic-considering-change-for-2027-season-i-got-a-call-from-his-team/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/novak-djokovic-sent-clear-message-ambitions-crucial-potential-racket-tweak",
+    "idioma": "en"
+   },
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGN1SlhVN2tQNkVGTDR3SEkzaldVRTFIZUZURmlxclZWdWZ3S3YyOGdvQlFteFpHeWJQQ2pFcGZEbWpNNnZZaGV2TllwbS1pRjdtNnVuS0o0LU04VjFzY2JjZzk1NUVWYk9qYXNQOUtFU21kek9tUHlhQlpncEFGN2h1QWhQLWI2MFV3Z0hlcGcwOFk4STA0?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T13:00:00Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "6f5f6a2748a6b36f",
+   "b1df91d6d312668c",
+   "894ba3811a0da946"
+  ],
+  "id": "n-6f5f6a2748a6b36f"
+ },
+ {
+  "titulo": "Bernard Tomic admite: 'Nunca amei o tênis' e se esforçava em torno de 50%",
+  "resumo": "O australiano Bernard Tomic, ex-top 20 do mundo, falou com sinceridade sobre sua relação com o esporte. Ele disse que nunca amou o tênis, que encara a modalidade como um trabalho e que, durante toda a carreira, se esforçou em torno de 50%.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/tomic-me-esforco-em-torno-de-50/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T12:47:59Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "cf6df537a4b33941"
+  ],
+  "id": "n-cf6df537a4b33941"
+ },
+ {
+  "titulo": "Aliassime, Rublev e Rune são atrações da etapa final do UTS em Gotemburgo",
+  "resumo": "A terceira e última etapa da temporada do Ultimate Tennis Showdown (UTS), com US$ 1 milhão em premiação, será disputada neste fim de semana na arena Scandinavium, em Gotemburgo, na Suécia. Félix Auger-Aliassime, Holger Rune e Andrey Rublev estão entre as atrações. O belga Alexander Blockx substitui Alexander Bublik, que não se recuperou da lesão no joelho, e enfrenta Rune nas quartas de final no sábado.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/aliassime-rublev-e-rune-sao-atracoes-da-etapa-final-do-uts.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis Majors",
+    "link": "https://www.tennismajors.com/uts-news/blockx-replaces-bublik-at-uts-gothenburg-will-face-rune-in-the-quarterfinals-868222.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T12:42:57Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "285349572b9c902c",
+   "d81c3ea2e5fc1bc4"
+  ],
+  "id": "n-285349572b9c902c"
+ },
+ {
   "titulo": "Badosa rebate Tsitsipas: \"Ele não sabe o que fala\"",
   "resumo": "Os ex-namorados Paula Badosa e Stefanos Tsitsipas voltaram a trocar farpas. O grego havia dito que está mais tranquilo depois de deixar de se relacionar com alguém da mesma profissão, e a espanhola respondeu que ele não sabe o que fala.",
   "categoria": "Outros",
@@ -106,6 +196,24 @@
    "850355524d3d421e"
   ],
   "id": "n-850355524d3d421e"
+ },
+ {
+  "titulo": "Coco Gauff conta que teve problemas na China 'por seguir as regras'",
+  "resumo": "Coco Gauff falou sobre a experiência difícil que viveu na China e disse que se meteu em problemas por seguir as regras, segundo o Ubitennis.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Ubitennis",
+    "link": "https://www.ubitennis.net/2026/12/i-got-in-trouble-for-following-the-rules-coco-gauff-makes-honest-confession/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T11:39:09Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "f79642295fdc61fa"
+  ],
+  "id": "n-f79642295fdc61fa"
  },
  {
   "titulo": "Casper Ruud treina com Rafael Nadal em Mallorca",
@@ -312,6 +420,24 @@
   "id": "n-25b8acf2370207a6"
  },
  {
+  "titulo": "Sabalenka corre risco de perder o top 2 do ranking",
+  "resumo": "Segundo a CNN Brasil, Aryna Sabalenka corre risco de perder o posto entre as duas primeiras do ranking da WTA após o WTA Finals.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX015aXdVU2V2T185UUE5YzlxZ2ZOQXd0WFcxbjN5bWY4YWp1bGdIeVA1QTBtVXNVcUlDSm9hWUJ4T3NkYkppTjFuYmtDTWRmSjdiS254WEZLTjlXRzgyMG5jM0JfOVZ4S2dRU2NCa1pRdE1SWFpNNUZERmIzX1FzMmprRmdPaHVTSGZkNlF6V09ubDlabkJIaEpVT2RXbHpUNUJmWlNLX0Z5d1U1b1E?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T10:01:05Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "a4d8c7d70a4ae1d5"
+  ],
+  "id": "n-a4d8c7d70a4ae1d5"
+ },
+ {
   "titulo": "Há 43 anos, Wilander, especialista no saibro, vencia o Australian Open na grama",
   "resumo": "Em 11 de dezembro de 1983, o sueco Mats Wilander, conhecido pelo jogo no saibro, surpreendeu ao conquistar o Australian Open, então disputado na grama, derrotando Ivan Lendl na final.",
   "categoria": "Outros",
@@ -353,6 +479,24 @@
    "55ba719afc30a0ed"
   ],
   "id": "n-5f51e65eda01b938"
+ },
+ {
+  "titulo": "Mouratoglou diz o que mudaria em Sinner se fosse seu técnico",
+  "resumo": "Patrick Mouratoglou respondeu como melhoraria o jogo de Jannik Sinner se fosse técnico do italiano. A temporada de 2026 de Sinner foi muito bem-sucedida, embora interrompida por lesão, segundo o Yahoo Sports.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/patrick-mouratoglou-responds-asked-improve-090000188.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T09:00:00Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "11b23dd38fc24c39"
+  ],
+  "id": "n-11b23dd38fc24c39"
  },
  {
   "titulo": "Reforma de US$ 25 milhões da sede do torneio de Washington enfrenta oposição",
@@ -814,6 +958,24 @@
   "id": "n-6b6dfb751fc97864"
  },
  {
+  "titulo": "Cobolli relembra final de Roland Garros: 'Uma parte de mim ainda está muito triste'",
+  "resumo": "O italiano Flavio Cobolli voltou a falar da final de Roland Garros e disse que uma parte dele ainda está muito triste com o resultado, segundo o Tennis World Italia.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQUxVWFJJcjRQQk5UMnE4MF9IQzJ1a0czbFBoZE9yUnI2UUt6Y0xQNWlQODZod3VrOTRYVjdsWWJ2RkpiMU9JT01XM3ZtVUM0c3JNaWY4dnZlcmZFcnZ3OGpkUnd0WGhRMFkzMXY3WHpwcUZzSnVtOG5mbHMwdEJ6QlNfV1VYTXpxUVREMGJ2OWJGeTF4cDZFcnh0UXN5bmdMdGNGQ19iRjhSVXJrdS1lUEQ3Mk5CaTRUS0UyWGs4ZW8yRWtFclRLU3dJX3d6NENzaXp0dVdWb1ZnTjlOcjFSNXNQV2pRaFRaMy1zdURnSzZxZERRT1E?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T21:00:39Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "6ce222df51d7aca7"
+  ],
+  "id": "n-6ce222df51d7aca7"
+ },
+ {
   "titulo": "Mouratoglou diz que Alcaraz e Sinner são melhores que o Big 3",
   "resumo": "Em entrevista ao jornal italiano Corriere della Sera, o técnico francês Patrick Mouratoglou, ex-treinador de Serena Williams e Simona Halep, afirmou que Jannik Sinner e Carlos Alcaraz são melhores que os tenistas do Big 3.",
   "categoria": "ATP",
@@ -848,6 +1010,42 @@
    "0ecc87fcc8eea192"
   ],
   "id": "n-0ecc87fcc8eea192"
+ },
+ {
+  "titulo": "Cocciaretto fala da cirurgia e cita a paciência de Sinner",
+  "resumo": "A italiana Elisabetta Cocciaretto falou sobre o caminho da dor até a cirurgia e citou Jannik Sinner como exemplo: \"Ele também teve paciência\", segundo o Tennis World Italia.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWGlIRkdMSWdMQUVEaWtLa0owSFpLamJFN0padVQ0eGFBaGVFdjVMYnlyNDJGNnZhUDYtWFFNdDJoQzktdHMwVFZQYlRaVGhaWkpCbE03NEVQZHBCMTJmWDBUYzFnVjkzMXRVY05acFFyTE9fS0x5R2ZYRXo3R280OTdPS2dmNmp3WEIzZUNtU1JxdVpYdnQtLW5SZHBIanNkN1l5VWZ5REM5LUhCaWFvNDcxc2NxV0kwbnE2SjFIMUE5ci03ZGxWVkg0Y1pGRzlRdzF5VXhPREdUUQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T19:00:43Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "3a60ee2e4f5c0665"
+  ],
+  "id": "n-3a60ee2e4f5c0665"
+ },
+ {
+  "titulo": "Pam Shriver defende o fim das partidas em melhor de cinco sets",
+  "resumo": "A ex-tenista Pam Shriver entrou no debate sobre os jogos em melhor de cinco sets nos Grand Slams e explicou por que acha que chegou a hora de o tênis abandonar esse formato.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/pam-shriver-explains-why-she-190000101.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T19:00:00Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "1d2caa992475e2b2"
+  ],
+  "id": "n-1d2caa992475e2b2"
  },
  {
   "titulo": "Bublik e Kafelnikov elegem o pai de Jódar como técnico do ano",
@@ -1035,6 +1233,96 @@
    "f128225264a23f3f"
   ],
   "id": "n-f128225264a23f3f"
+ },
+ {
+  "titulo": "Diana Shnaider desafia Alcaraz e Sinner para uma nova Batalha dos Sexos",
+  "resumo": "A russa Diana Shnaider desafiou Carlos Alcaraz e Jannik Sinner para uma nova Batalha dos Sexos e disse que seria interessante, segundo o site Bola Amarela.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXFzeTVUeGpnQ1pWdXIzR1l1ZFpKNnBKVkJBbWJjQ29XbzgyWlc3d3U2QmhqblhYZ0pyel9NWFJhMmtNRmlCaDdtYmd4LVZ3LUw3R3BhMFRUeGRfdDVVOXBabW5KTXZWTWpNdnJMRTRMdllEa0xGaUxDS002WkFYaHdxZFk0ZjMwUThhZ2lPSzliMHpIWF9ZZ3paa3ZhTlM0NmFjdzlURTBLSGY2dHByaWg2aw?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T14:10:34Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "7ad839ba377f1b51"
+  ],
+  "id": "n-7ad839ba377f1b51"
+ },
+ {
+  "titulo": "Após polêmicas, Svitolina confirma presença no WTA 250 de Auckland",
+  "resumo": "A lista de inscritas do WTA 250 de Auckland, na Nova Zelândia, que abre oficialmente a temporada de 2027 em 7 de janeiro, foi anunciada com três tenistas do top 20. A ucraniana Elina Svitolina, sexta do mundo e atual campeã do torneio, lidera a lista após uma série de polêmicas.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/apos-polemicas-svitolina-confirma-primeiro-torneio-2027/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T13:59:19Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "d90668fb9ed325f9"
+  ],
+  "id": "n-d90668fb9ed325f9"
+ },
+ {
+  "titulo": "Moyà compara Alcaraz e Sinner: 'Personalidades distintas'",
+  "resumo": "Carlos Moyà comparou Carlos Alcaraz e Jannik Sinner e destacou que os dois têm personalidades distintas, segundo o TenisBrasil.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUlE3N0FPdS1kYlBTcTV1dUcwY01ZYTJISjhWTWtOempnZTkzQVI5TDgxYUdsMWEwZW5MQkJ3dlZtSmlxZnI5Ukpxdnhqamc3TzA4V3Y1bUxJaVZoTXo5SE5wLVh3Skh2SEcxX3oxRWdra0hma2ZBN3J0UklNb2FITWRrZi11Rzc5cmRtSG44amdISnB2?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T13:52:00Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "c0be6aee61596d5c"
+  ],
+  "id": "n-c0be6aee61596d5c"
+ },
+ {
+  "titulo": "Sorana Cirstea adia aposentadoria e vai defender título na Transilvânia",
+  "resumo": "A romena Sorana Cirstea, que atingiu o melhor ranking da carreira, 15º, nesta temporada, confirmou que vai defender em 2027 o título do Transylvania Open, depois de adiar a aposentadoria.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/sorana-cirstea-confirms-she-defend-134022165.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T13:40:22Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "4045fd50a9d6b9e7"
+  ],
+  "id": "n-4045fd50a9d6b9e7"
+ },
+ {
+  "titulo": "Boris Becker critica público vazio no Next Gen Finals: 'Local errado?'",
+  "resumo": "O Next Gen ATP Finals de 2026, que saiu de Jeddah para o PalaCalafiore, em Reggio Calabria, na Itália, começou com poucos espectadores; relatos apontaram que só 38% dos ingressos do primeiro dia foram vendidos. Diante de uma foto do ginásio quase vazio, Boris Becker escreveu: \"Isso é o que se chama de estádio vazio... Talvez local errado?\". A escolha da sede passou a ser questionada.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/boris-becker-delivers-blunt-verdict-next-gen-atp-finals-attendance-disaster",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T13:15:52Z",
+  "criadoEm": "2026-12-11T13:08:17Z",
+  "idsRobo": [
+   "be9dcd2cc2b3fbda"
+  ],
+  "id": "n-be9dcd2cc2b3fbda"
  },
  {
   "titulo": "Francisco Cerundolo conta como é Djokovic nos bastidores depois de treinar com ele",
