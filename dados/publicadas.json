@@ -1,5 +1,113 @@
 [
  {
+  "titulo": "Três cidades do Sul disputam o confronto Brasil x Holanda na Copa Davis",
+  "resumo": "Três cidades do sul do país estão na disputa para receber o confronto entre Brasil e Holanda pela Copa Davis, nos dias 5, 6 e 7 de fevereiro de 2027. Uma cidade catarinense entrou na briga, segundo o Tenis News. A Confederação Brasileira de Tênis vai definir o local nas próximas semanas.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/cidade-catarinense-entra-briga-davis/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T14:32:09Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "785b056281787ce7"
+  ],
+  "id": "n-785b056281787ce7"
+ },
+ {
+  "titulo": "Jamie Murray critica corte da ATP na premiação das duplas",
+  "resumo": "O britânico Jamie Murray criticou a ATP pela decisão, confirmada nesta semana, de reduzir a premiação e o tamanho das chaves de duplas nos torneios. \"Isso não me parece certo\", afirmou, segundo o Yahoo Sports.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/jamie-murray-blasts-atp-tour-141904471.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T14:19:04Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "9189666bd74e3893"
+  ],
+  "id": "n-9189666bd74e3893"
+ },
+ {
+  "titulo": "Kumstat arrasa Basile e fecha a fase de grupos do Next Gen Finals invicto",
+  "resumo": "O tcheco Jan Kumstat terminou a primeira fase do Next Gen ATP Finals com 100% de aproveitamento. Ele derrotou o italiano Pierluigi Basile, convidado do torneio, por 4/1, 4/0 e 4/1, em 43 minutos.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/surpresa-nextgen-finals-kumstat-arrasa-novamente/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T14:09:34Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "5d0e7fc5705c8e11"
+  ],
+  "id": "n-5d0e7fc5705c8e11"
+ },
+ {
+  "titulo": "João Fonseca segue a pré-temporada no Rio de Janeiro mesmo com incômodo no joelho",
+  "resumo": "João Fonseca, número 46 do mundo, não parou de treinar apesar do incômodo no joelho que o tirou da exibição deste sábado contra Carlos Alcaraz, em São Paulo. Segundo o Tenis News, o brasileiro segue com sua pré-temporada no Rio de Janeiro.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/joao-fonseca-segue-pre-temporada-rio-de-janeiro/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T14:03:45Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "97f15699acfc7372"
+  ],
+  "id": "n-97f15699acfc7372"
+ },
+ {
+  "titulo": "Berrettini conta como é sua relação com Flavio Cobolli",
+  "resumo": "Matteo Berrettini falou sobre sua relação com Flavio Cobolli. Os dois italianos se conhecem desde crianças e cresceram juntos, embora Berrettini seja seis anos mais velho, segundo o Yahoo Sports.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/matteo-berrettini-reveals-relationship-flavio-140000282.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T14:00:00Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "1e060678051bf0a0"
+  ],
+  "id": "n-1e060678051bf0a0"
+ },
+ {
+  "titulo": "Cameron Norrie se casa no Palácio de Kensington, em Londres",
+  "resumo": "O britânico Cameron Norrie, de 31 anos, casou-se com a designer têxtil Louise Jacobi, de 28, no dia 5 de dezembro, encaixando a cerimônia na agenda cheia por causa da Copa Davis. Embora morem em Mônaco, os dois escolheram Londres para o casamento, realizado no Palácio de Kensington.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/norrie-realiza-casamento-dos-sonhos-no-palacio-de-kensington.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T13:47:34Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "ed419270fdf1e941"
+  ],
+  "id": "n-ed419270fdf1e941"
+ },
+ {
   "titulo": "Berrettini relembra duelos com o Big 3: 'Pressão brutal'",
   "resumo": "Em entrevista ao podcast Supernova, apresentado por Alessandro Cattelan, o italiano Matteo Berrettini contou que se sentia intimidado por Roger Federer, Rafael Nadal e Novak Djokovic. Ex-finalista de Wimbledon, ele relembrou os confrontos com os integrantes do Big 3 e contou histórias dos bastidores.",
   "categoria": "ATP",
@@ -812,6 +920,24 @@
   "id": "n-89a291887177398f"
  },
  {
+  "titulo": "Os casais e os piores términos do tênis nas últimas décadas",
+  "resumo": "O fim conturbado do casamento de Elina Svitolina e Gael Monfils, que anunciaram o divórcio em outubro, foi mais um entre os relacionamentos de tenistas que não deram certo. O Tenis News relembrou os casais e os piores términos do tênis nas últimas décadas.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/os-casais-piores-terminos-ultimas-decadas-tenis/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T02:18:29Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "5e2da6f95900bf76"
+  ],
+  "id": "n-5e2da6f95900bf76"
+ },
+ {
   "titulo": "Os cinco tenistas revelação da temporada 2026 da ATP",
   "resumo": "O EssentiallySports escolheu os cinco tenistas revelação da temporada 2026 da ATP. Segundo o site, enquanto os grandes nomes mantiveram o domínio, cinco desafiantes mudaram a hierarquia do circuito, com trajetórias que vão do tênis universitário da Virgínia à quadra central e a Turim.",
   "categoria": "ATP",
@@ -952,6 +1078,24 @@
   "id": "n-8aa88d92386498d6"
  },
  {
+  "titulo": "O que Federer e Djokovic disseram antes do primeiro Next Gen Finals, em 2017",
+  "resumo": "O Next Gen Finals foi criado em 2017 para promover os melhores jovens talentos da ATP. O Yahoo Sports relembrou o que Roger Federer e Novak Djokovic disseram antes da primeira edição do torneio.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/roger-federer-novak-djokovic-said-010000831.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T01:00:00Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "7f6d2b18f80cad5c"
+  ],
+  "id": "n-7f6d2b18f80cad5c"
+ },
+ {
   "titulo": "Sinner é o atleta mais pesquisado no Google da Itália em 2026",
   "resumo": "Jannik Sinner foi o atleta mais pesquisado do ano no Google na Itália, segundo relatório da empresa. O italiano também lidera as buscas do país em outras categorias, o que mostra o espaço crescente do tênis por lá.",
   "categoria": "ATP",
@@ -974,6 +1118,24 @@
    "aeda872c6cf412ed"
   ],
   "id": "n-b2d7b14e964fd5b7"
+ },
+ {
+  "titulo": "Só um alemão venceu mais jogos num ano do que Zverev em 2026",
+  "resumo": "Alexander Zverev foi o tenista de maior sucesso no circuito da ATP neste ano. Segundo o Yahoo Sports, apenas um jogador alemão venceu mais partidas em uma única temporada do que Zverev em 2026.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/only-german-player-win-more-000000721.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T00:00:00Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "a3cc892c55fff2e8"
+  ],
+  "id": "n-a3cc892c55fff2e8"
  },
  {
   "titulo": "Ex-treinadora de Serena elogia evolução do saque de Coco Gauff",
@@ -1022,6 +1184,42 @@
    "2ec85e531a2dcc42"
   ],
   "id": "n-cfd9d6da706c34cf"
+ },
+ {
+  "titulo": "Alcaraz é fotografado de novo com influenciadora norte-americana",
+  "resumo": "Carlos Alcaraz foi fotografado novamente ao lado de uma influenciadora norte-americana, segundo o site Bola Amarela.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObEJmNTZmSkFPWENwaFh0RkIwc1phdlJXSkNqRzRVY0g3cmtOOWRVWUd2aUV5cXd3M0dGR0dtNzhEN0xVdmZIOVFFUlNZQnBKZkJhaEU2VDVVU1dGelNtd2l1aXhoVHdvcXZzSVhUcGFfUzRudklaX1Vac3gyd0NOempPU0FwUmw2Qk0zdWFDNEJ1UDlmOHRoQkZR?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T23:15:19Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "40f8e86c1f8400ba"
+  ],
+  "id": "n-40f8e86c1f8400ba"
+ },
+ {
+  "titulo": "Eala é aconselhada a se inspirar em John McEnroe para chegar ao top 10",
+  "resumo": "Alexandra Eala tem pontos claros para melhorar se quiser continuar subindo no ranking da WTA. Segundo o Yahoo Sports, a filipina recebeu o conselho de copiar John McEnroe para entrar no top 10.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/alex-eala-told-copy-john-230000328.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T23:00:00Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "4b6f177b9c503632"
+  ],
+  "id": "n-4b6f177b9c503632"
  },
  {
   "titulo": "Novo chefe da Tennis Australia promete ambições ousadas para o Australian Open",
@@ -1180,6 +1378,24 @@
   "id": "n-f29694c3806b30ec"
  },
  {
+  "titulo": "Alcaraz e Zverev entre os tenistas com as temporadas mais difíceis de 2026",
+  "resumo": "Carlos Alcaraz e Alexander Zverev ganharam Grand Slams nesta temporada: o espanhol venceu o Australian Open, e o alemão, Roland Garros. Mesmo assim, o Yahoo Sports listou onde os dois aparecem em um ranking dos jogadores que tiveram as temporadas mais difíceis de 2026.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/where-carlos-alcaraz-alexander-zverev-210000274.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T21:00:00Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "d21933be0bc58898"
+  ],
+  "id": "n-d21933be0bc58898"
+ },
+ {
   "titulo": "Mouratoglou diz que Alcaraz e Sinner são melhores que o Big 3",
   "resumo": "Em entrevista ao jornal italiano Corriere della Sera, o técnico francês Patrick Mouratoglou, ex-treinador de Serena Williams e Simona Halep, afirmou que Jannik Sinner e Carlos Alcaraz são melhores que os tenistas do Big 3.",
   "categoria": "ATP",
@@ -1330,6 +1546,24 @@
   "id": "n-a618c11ec8addbff"
  },
  {
+  "titulo": "Andy Roddick aposta que Alexandra Eala será uma ameaça no Australian Open",
+  "resumo": "Antes do Australian Open de 2027, o ex-número 1 Andy Roddick explicou por que acredita que a filipina Alexandra Eala será uma grande ameaça no circuito da WTA, segundo o Yahoo Sports.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/alexandra-eala-earns-major-vote-173536711.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T17:35:36Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "841d4765f7d4d447"
+  ],
+  "id": "n-841d4765f7d4d447"
+ },
+ {
   "titulo": "Madison Keys desiste do Australian Open de 2027 e desmente boatos de divórcio",
   "resumo": "Ex-campeã do Australian Open, Madison Keys não disputará o torneio em 2027. Depois do anúncio, a americana rebateu boatos sobre o fim do casamento publicando uma selfie com o marido, Bjorn Fratangelo. Com as ausências de Keys e de Jannik Sinner, outros cinco ex-campeões seguem na disputa em Melbourne.",
   "categoria": "Grand Slam",
@@ -1439,6 +1673,24 @@
   "id": "n-478dcb37d8aa26cc"
  },
  {
+  "titulo": "Alcaraz entra na lista dos 65 mais estilosos do New York Times",
+  "resumo": "Carlos Alcaraz ganhou um lugar na lista das 65 pessoas mais estilosas do ano, publicada pelo jornal New York Times, segundo o TenisBrasil.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT3VTckl0cHpmWnZIVW1ORmRkejkyMlRqTUJGVkh4N1pwaDIzQTJXTENscGpmMjhZWHRtVk9TcnZoWXJ4a3BraTZCT2hDTmFUaW1zQzk5SjVNbnUyeGRfUFYxSGM2eTZyZE9GT1ROaWZUSGtIVGYzT1I3TFFIWF9qTHdDc1JMWDd4R1gySmFHMHUwblREV0YyX0FHZ0RIR2hubzc1ek1PTUl4UWYtREJfV3l3?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T16:15:00Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "df9ca46f4b9db915"
+  ],
+  "id": "n-df9ca46f4b9db915"
+ },
+ {
   "titulo": "Iva Jovic pode alcançar nova meta no ranking em 2027, diz quem já treinou Serena",
   "resumo": "Quem já treinou Serena Williams apontou a meta de ranking que a americana Iva Jovic, de 19 anos, pode alcançar até o fim de 2027. Jovic surgiu rapidamente como um dos talentos jovens mais empolgantes do circuito da WTA, segundo o Yahoo Sports.",
   "categoria": "WTA",
@@ -1455,6 +1707,24 @@
    "8d5e8ee3c1efe07c"
   ],
   "id": "n-8d5e8ee3c1efe07c"
+ },
+ {
+  "titulo": "Coco Gauff escolhe Sinner e Alcaraz ao montar seu 'tenista ideal'",
+  "resumo": "Coco Gauff, número 4 do mundo e dona de 12 títulos da WTA, se prepara para mais uma temporada movimentada em 2027. Ao montar seu tenista ideal, ela incluiu características de Jannik Sinner e Carlos Alcaraz, segundo o Yahoo Sports.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/coco-gauff-includes-jannik-sinner-160000317.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-10T16:00:00Z",
+  "criadoEm": "2026-12-11T14:48:55Z",
+  "idsRobo": [
+   "c321dd5a0cf0e2fd"
+  ],
+  "id": "n-c321dd5a0cf0e2fd"
  },
  {
   "titulo": "Coco Gauff fala contra racismo e misoginia no tênis",
