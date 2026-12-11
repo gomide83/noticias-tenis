@@ -1,5 +1,416 @@
 [
  {
+  "titulo": "WTA Finals pode voltar à Europa, com Londres e Manchester em estudo",
+  "resumo": "A WTA já planeja os próximos anos do WTA Finals e a Inglaterra entrou na discussão como possível sede. Segundo o jornal The Times, Londres e Manchester estão sendo consideradas.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-womens-tennis-eyes-major-boost-as-wta-finals-could-find-new-home-in-europe/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T10:39:32Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "1e3c8a54c2311074"
+  ],
+  "id": "n-1e3c8a54c2311074"
+ },
+ {
+  "titulo": "Potapova promete não jogar mais na Rússia e em Belarus até o fim da guerra",
+  "resumo": "Anastasia Potapova, 28ª do mundo e representante da Áustria há um ano, acertou com a federação austríaca que não jogará mais eventos na Rússia, seu país natal, nem em Belarus até o fim da guerra. A decisão vem após críticas por ela ter disputado exibições durante a pré-temporada.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Ubitennis",
+    "link": "https://www.ubitennis.net/2026/12/anastasia-potapova-agrees-to-play-no-more-events-in-russia-belarus-until-war-ends/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T10:30:31Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "91d6284f22b74c40"
+  ],
+  "id": "n-91d6284f22b74c40"
+ },
+ {
+  "titulo": "Holger Rune mira primeiro título de Grand Slam em 2027",
+  "resumo": "Holger Rune, de 23 anos, quer conquistar seu primeiro Grand Slam na próxima temporada. O dinamarquês ficou quase um ano fora por uma lesão grave no tendão de Aquiles e voltou a competir há menos de três meses.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Ubitennis",
+    "link": "https://www.ubitennis.net/2026/12/holger-rune-eyes-grand-slam-breakthrough-in-2027/",
+    "idioma": "en"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-its-time-holger-rune-sends-clear-message-to-rivals-with-bold-grand-slam-claim-after-injury-return/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T10:25:31Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "36d1158612032438",
+   "e62bb97bd61cc4a6"
+  ],
+  "id": "n-36d1158612032438"
+ },
+ {
+  "titulo": "Nadal diz que suas palavras sobre o 25º Grand Slam de Djokovic foram distorcidas",
+  "resumo": "Rafael Nadal negou ter dito que Novak Djokovic não conquistará o 25º título de Grand Slam. Após a repercussão de uma entrevista à revista britânica Country Life, o espanhol usou as redes sociais para afirmar que suas palavras foram mal interpretadas e que o contexto importa.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Ubitennis",
+    "link": "https://www.ubitennis.net/2026/12/rafael-nadal-denies-dismissing-djokovics-chances-of-winning-another-grand-slam/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbE54TnlaZXhqdTFZMFIxbm5kaFZ3QXhDU3J6VWxMOHVPZ2ZGcmgzWVMzSjhfOHVmem96RVZfLUVDYVRpak1qb3J0ZWxlbzlybndkZ085VTByMHZLeHhCZVVyVVQyTFJQWUVmbzZBb2JVTDhGWVNWR1RXV2xLczRjSzdZSUtLRUhsRWdNZHpvQUlIdkUwUVgxb2tja0tXcUJacWNvUzhSaC0yb3N0M1FObjIxM1pwNFN0cWVxLXNxOExoNkUwOUtWRTNSSVdtc004Vk16M25ETkZaNHJ6ejI2ZWxFamJJeWFGQ0ZLX2NITXVPaEhVMjFqcXpXWnVkcDMxaUI0Z0tpdUw?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/rafael-nadal-clarifies-controversial-comments-080000089.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-rafael-nadal-breaks-silence-after-his-novak-djokovic-grand-slam-comments-spark-controversy/",
+    "idioma": "en"
+   },
+   {
+    "nome": "CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZU92dmFFQV9Tck5xUGVRN2UwcWVFTkpFU0R0OXF3NDVyazBicFlUbUFaTnFJYmZMRnBxOG5OMVhucFJuamlPUEZZbk11XzNzOWJiVUpmWjh2NjB4SWVvd0IyQmpJcHdhNWJHWm40b3dmRXBCYXd1UDJucTZGUk1KVVR4d0hrRVVtcXNnZUI4T3cwczVkTkpHdXBQVng2dFRBVkttTU5CN0RaSEtUeU1fM2RjVlJKUQ?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "ge",
+    "link": "https://ge.globo.com/tenis/noticia/2026/12/10/nadal-nega-ter-dito-que-djokovic-nao-chegara-ao-25o-grand-slam-nunca-disse-isso.ghtml",
+    "idioma": "pt"
+   },
+   {
+    "nome": "BrasilTenis",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1FUa052eEpmV1dhbjF6NHRxZkFYY1Z4cURwY2p3b0E1T2VLTS1zaW10WEtFcFJRcEphel9UdnZSaW5jVFBYNktjeGpuT2pRS3I5Z0I2YWlRMGhZUFRZZEFFb3IxMmV5RVJNc3R2U2trX2NUT3NCQWdHTEhQOFMycWg4a2tnd3l5MzVjTA?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/rafael-nadal-hits-back-novak-djokovics-25th-grand-slam-misrepresented",
+    "idioma": "en"
+   },
+   {
+    "nome": "Playmaker Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WbFN0d2Y1bEdVRWNEWFppazY4Yi0tbml4clNaUG1DS1dORFE1Vy1Uc3o4V1RNMEY4UVQzRDhsa3R4Ri0yUWV1ZklUNjdWMjRBR014dEdlQTlEWm8tTEZ2WW1WRGRPZDJWcUxTNnRXa09EdXM5SjJqUmpn?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T10:20:04Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "470480359fa043e1",
+   "41bf6f1e340c87d7",
+   "84b56f7a61ddb147",
+   "664c4355219d1f8f",
+   "b00476c2a0dd8614",
+   "b7128d68b51611ad",
+   "ea9ed08a203045e0",
+   "5985181a9f3f7bc4",
+   "e67a8958bf650f21"
+  ],
+  "id": "n-470480359fa043e1"
+ },
+ {
+  "titulo": "Zverev e Rybakina são eleitos campeões mundiais do ano",
+  "resumo": "Alexander Zverev e Elena Rybakina, ambos números 1 do mundo, foram nomeados nesta sexta-feira os campeões mundiais de tênis do ano, segundo a agência AP.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/zverev-rybakina-named-world-tennis-100703262.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T10:07:03Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "25b8acf2370207a6"
+  ],
+  "id": "n-25b8acf2370207a6"
+ },
+ {
+  "titulo": "João Fonseca confirma lesão no joelho e está fora da exibição contra Alcaraz",
+  "resumo": "João Fonseca confirmou uma lesão no joelho, mas disse que o problema não preocupa e que estará no Australian Open, segundo o Estadão. O patrocinador do evento confirmou a ausência do brasileiro no jogo de exibição contra Carlos Alcaraz em São Paulo.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVnZubGFIdDNncDh1ME1pNHliNnVYLUQ1SDFHRVpIbVNZakJiNVRoM1lLdWtwc0lVcEZGLVoxbm5pWlVsRGYydjN5cWpqd3pid2ozX1g3Zm9yd0t0LWZoQ0twckZtVnRtRHFneUhHOTRoSDFlbmJwN09LR19pMEhUWHhPNy1zUGRvQklDUkFyLTJqU3Q1VzdkOWhEWHVBOXA4eGxaczBIQlR4T2YzTEZiNlc2WGJuelQ5bzZHdkE5WUZ1REJETHBlMjJFOFFnWXFLY1FQTVVtNTc?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Diário do Litoral",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWVWVExKS2tJX3dvdVhLV0hrX2kta3laV0laX0ZneFZKRkN2TTNGeS1aQ1BoeEFPbkJ6LWFSZ01oZENGTWZfS2syaG9IMU5FS2RqR29nSVc3SlM4UjZBcWNrNUNaVkl5bk8xMzlyZWVUNHpnOU9idnp5MWpBXzVVbGJ3OXJkZWhPalF3NDBtSzA1eVVSaWNSZThkZ1JoMEtua3NR?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T09:20:00Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "5f51e65eda01b938",
+   "65059851c8025982",
+   "55ba719afc30a0ed"
+  ],
+  "id": "n-5f51e65eda01b938"
+ },
+ {
+  "titulo": "Sinner deve perder o Australian Open de 2027 após cirurgia no joelho",
+  "resumo": "Jannik Sinner não joga desde o título de Wimbledon e deve ficar fora do Australian Open de 2027, já que a cirurgia no joelho vai afastá-lo por mais três a quatro meses. O caso reforça pedidos por mudanças no calendário do tênis masculino.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-jannik-sinners-surgery-adds-fuel-to-growing-demands-for-major-rule-change-in-mens-tennis/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T07:00:05Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "44bc2e348f37fabb"
+  ],
+  "id": "n-44bc2e348f37fabb"
+ },
+ {
+  "titulo": "Clara Tauson critica entrevista de Svitolina sobre separação de Monfils",
+  "resumo": "A dinamarquesa Clara Tauson, 57ª da WTA, chamou de muito inapropriada a entrevista da ucraniana Elina Svitolina a um apresentador de seu país. Na conversa, Svitolina deu detalhes do divórcio com Gael Monfils, o que gerou várias críticas.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-very-inappropriate-elina-svitolina-faces-fellow-wta-stars-rebuke-over-interview-on-gael-monfils-split/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/tauson-se-une-a-criticos-de-svitolina-muito-inapropriada/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T06:24:44Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "f17b1356b69a1b36",
+   "a5ee86ae94612ac1"
+  ],
+  "id": "n-f17b1356b69a1b36"
+ },
+ {
+  "titulo": "Guto Miguel enfrenta Alcaraz no São Paulo Super Match, no Nubank Parque",
+  "resumo": "Neste sábado (12), o Nubank Parque recebe pela primeira vez um jogo de tênis: o São Paulo Super Match, com o duelo entre o jovem brasileiro Guto Miguel e o espanhol Carlos Alcaraz. Com a saída de João Fonseca, o evento confirmou Guto e também terá um jogo entre Venus Williams e Naná Silva.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/nubank-parque-amplia-historico-duelo-alcaraz-guto-miguel/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Estadão",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLUtIXzFkd3FRUllLUUpUbi1GZGNIWjAwWDhnV3kzb0NmQWdpcU5Ibk1aMmlOV3RWbFRDSTFoRDQ0bmc2bzd5aE5qM3hodTF3aFF5ZXctM0EwNHhCTTNSTDV1czhKMGxUd0p5X0I3dzZCZTIyeVNOQno1bllYM3cxbHdGZW1YWHJnNDV4b0JZLTlidGpFUloxSjhsS1dGTlpQcWdRN0ctSTZJWmpTaXlfX0ZzdHNFd19hUG9XLVJkNkVTejFIcDY4OWxlTDZvZm5sUHlxMTJSbkFqVDV2WURHTEVMZw?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Marcas pelo Mundo",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa0REM19TY2tYQzduSG53Ty1iOWJoaDc2MzVhY0kzdXN0YzE1b1MwOVVrS0dxV243V3U1THhOcnM3SmFVV0xhOHdJblVjX2hHQVE3cldqdHN4YzZWcTBmcGk4dDJoREFEZHJydklPcUlvOTU0cmlWMjRVZXdRYTk1OWY5T3hyeXdoQWtHZFV2b05UalhSZEhzcVJ2ZElFQm1DTlBVbzRZTnFWZERqQk5nTjR1eXZHN0dseU9aX055S1JrMWE5?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T02:46:52Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "93b0fc50f282682a",
+   "6a5a0f623a03e502",
+   "3b674e11ea53d62a"
+  ],
+  "id": "n-93b0fc50f282682a"
+ },
+ {
+  "titulo": "Três brasileiros jogam a semifinal de duplas no Rio; Luiza Fullana vai às quartas",
+  "resumo": "Daniel Dutra Silva, Eduardo Ribeiro e Marcelo Zormann seguem na disputa pelo título de duplas do Corcovado Tennis Open, Challenger do Rio de Janeiro, e jogam a semifinal nesta sexta-feira. Em Punta Cana, Luiza Fullana avançou às quartas de final.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Terra",
+    "link": "https://www.terra.com.br/esportes/tenis/tres-brasileiros-jogam-a-semi-de-duplas-do-corcovado-tennis-open,847e4a617f8b5334f0c7e09baf94d1ddqpctkml6.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Olimpíada Todo Dia",
+    "link": "https://www.olimpiadatododia.com.br/tenis/779132-brasileiros-challenger-rio-luiza-fullana-punta-cana/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T02:36:48Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "89a291887177398f",
+   "263cbde7204c32ad"
+  ],
+  "id": "n-89a291887177398f"
+ },
+ {
+  "titulo": "Landaluce vence Blanch e garante vaga na semifinal do Next Gen Finals",
+  "resumo": "O espanhol Martin Landaluce, 71º do mundo, derrotou o norte-americano Darwin Blanch por 4/1, 4/2 e 4/3 (7-4) e terminou em primeiro no Grupo Vermelho do Next Gen ATP Finals, em Reggio Calabria. No mesmo dia, Joel Schwaerzler venceu dois tie-breaks e eliminou o italiano Federico Cinà. Blanch e Schwaerzler disputam a última vaga nas semifinais nesta sexta-feira.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/landaluce-iguala-alcaraz-celebra-semi-next-gen/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/landaluce-supera-blanch-e-avanca-para-as-semifinais-do-next-gen-finals.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis Majors",
+    "link": "https://www.tennismajors.com/atp/next-gen-atp-finals/landaluce-beats-blanch-to-reach-next-gen-atp-finals-semi-finals-as-schwaerzler-knocks-out-cina-868246.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMFpkRU5xTXBmbmtnU1ZjOW1fUFlXWHhuY0dDS2l4cU5EQ1M4d2tPQmxfcGx0TnNDQm1GTEstcVZUYjNIME1YcU5TbVdxajhrZ2FsZU9pX3RpVVhsS0Z5S1dobTVVdnJOYUZPMzlWM1BUY1FLdFFvVjJPWXQ1Q1VNNTVkLXZRT05MTlVuTjVBNjdVaGo3RVdyZVR5ZVVLbEZOT1pHVWFNTkJ5WG45WXlwaUlQSkNod0NvS2ZDZEx2UnlJVGF6ZUhOZHFXWDFWeWRQOGxSdjc0TDdKUDJDY0ZLeXJVTlVTQQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T01:54:26Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "903ba065d27f9005",
+   "b5acea0f24c31a29",
+   "49c35607f1173621",
+   "55696b5667d36b90"
+  ],
+  "id": "n-903ba065d27f9005"
+ },
+ {
+  "titulo": "Leonardo Storck, de 17 anos, busca semifinal inédita no Corcovado Tennis Open",
+  "resumo": "O mato-grossense Leonardo Storck, de 17 anos e atleta da Rio Tennis Academy, enfrenta nesta sexta-feira, a partir das 16h, o argentino Lorenzo Rodriguez pelas quartas do Challenger do Rio de Janeiro. Rodriguez eliminou o ex-top 50 Federico Coria. Se vencer, Storck iguala Guto Miguel e o francês Moise Kouame como os únicos nascidos em 2009 a chegar a uma semifinal de ATP Challenger.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/storck-busca-igualar-feito-guto-miguel-corcovado-tennis/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Terra",
+    "link": "https://www.terra.com.br/esportes/tenis/leonardo-storck-busca-semi-inedita-de-atp-challenger-nesta-sexta-no-corcovado-tennis-open,024eb505244b55789cbca43f8f63cfa6ipobo2v9.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tribuna do Sertão",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQejIyYVpSb1ZKR3dtWTNrSEgwT0R2N1RoYTZtSkM5bTJndnFnMmpaQWFGQkk3STFVeklneUg5dFc3RVFkby1CY095YW0zVmVzTVJYVjhZMjJKajQ4SHBma29ya3p5TGJ2dldEQzczMHNIb21FTkh3cEZYMGlBM1JlQnpsR0hPU3BGeGp0cThFemNFMlBmOUFVNnQtRzlINVplVk4xWmoxdzcwTUYyV2lDUHBnQ0swRDFlc2VKcGNuZzBsX1dwMkE?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/leonardo-storck-busca-vaga-inedita-na-semi-do-rio-na-sexta-feira.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Estadão MT",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNTM3TlhLQ2lWcTg2NE05ZURyY0o5a2JocVhieTlvSzlFOXlWbk1vRTRuX2RZbVZydDJBYUJYZm9lY1A1UVpjd2g4VW1UeG1NNThxN3VLSlVkaVNkdUFDdUowZGtnenRQbGdSODVGNFY4Q3pnRlZUcEI3M2I4dFZLc2FNVTJhV3M3eW9LZjFrS08yZXZmdHRNYXhuVE9yeDNwWVVjS2V6UVFlZFFiN3RDVTRqRU95aFpPd3lJSjFzc09rSGxLWkROb3dCeTJRakV6U2c?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T01:32:48Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "c207ed494003fd7c",
+   "d3cf212aad0fad17",
+   "983519f9d8033cb4",
+   "dd1a877324e878dd",
+   "0598624db24118eb",
+   "6065ac6cdecfb6f7",
+   "ba4b4486682163fd"
+  ],
+  "id": "n-c207ed494003fd7c"
+ },
+ {
+  "titulo": "Victória Barros cai nas oitavas do Orange Bowl e encerra a temporada",
+  "resumo": "A potiguar Victória Barros, de 16 anos e cabeça de chave 2, perdeu nas oitavas de final do Orange Bowl, J500 de Fort Lauderdale, nos Estados Unidos, para a japonesa Ran Wakana, com parciais de 6/0, 2/6 e 7/5. Com a derrota, ela encerra a maior temporada da carreira no tênis juvenil.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/victoria-barros-perde-para-japonesa-e-cai-nas-oitavas-do-orange-bowl.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/victoria-barros-encerra-maior-temporada-da-carreira/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T01:17:16Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "8aa88d92386498d6",
+   "4377d051d70f1e6b"
+  ],
+  "id": "n-8aa88d92386498d6"
+ },
+ {
+  "titulo": "Mateus Alves vence em La Paz e faz primeiras quartas de Challenger no ano",
+  "resumo": "O paulista Mateus Alves, 412º do ranking e sétimo favorito do Challenger 50 de La Paz, na Bolívia, venceu o argentino Nicolas Hollender por duplo 6/2. É a primeira vez no ano que ele chega às quartas de final em torneios desse nível; o próximo adversário é o cabeça de chave 1.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/mateus-alves-faz-em-la-paz-primeira-4as-em-challenger-do-ano/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/alves-vence-mais-uma-na-bolivia-de-desafia-o-cabeca-de-chave-1-nas-quartas.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T23:20:16Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "cfd9d6da706c34cf",
+   "2ec85e531a2dcc42"
+  ],
+  "id": "n-cfd9d6da706c34cf"
+ },
+ {
+  "titulo": "ATP reduz espaço das duplas e aumenta premiação dos tenistas de simples",
+  "resumo": "Segundo o site Playmaker Brasil, a ATP aprovou uma reforma que reduz o espaço das duplas no circuito e aumenta a premiação dos tenistas de simples.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Playmaker Brasil",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KOWJ1anJncnd0czgwMERVWWtVRmhsOW5FWnFWY2VYbnRwcFdXckRRWHN0ZTRVNTdxSmFqbEtaTi1qbTlZbk82SFZ5YmNua1p2YkF2TkdFb3l6NFN4ckRwdnJFRlRsU3M2eGVUTWRTa1Y?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-10T21:45:07Z",
+  "criadoEm": "2026-12-11T11:37:31Z",
+  "idsRobo": [
+   "20c04c855bbd836c"
+  ],
+  "id": "n-20c04c855bbd836c"
+ },
+ {
   "titulo": "Francisco Cerundolo conta como é Djokovic nos bastidores depois de treinar com ele",
   "resumo": "O argentino Francisco Cerundolo enfrentou Novak Djokovic em 2024 e treinou com o sérvio neste ano. Segundo o Tennishead, ele revelou como Djokovic é de verdade longe das câmeras. No confronto de dois anos atrás, o sérvio venceu por 6/1, 5/7, 3/6, 7/5 e 6/3.",
   "categoria": "ATP",

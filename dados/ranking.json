@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-26T08:00:00Z",
+ "atualizadoEm": "2026-12-03T08:00:00Z",
  "fonte": "ESPN",
  "jogadores": [
   {
@@ -252,7 +252,7 @@
   },
   {
    "posicao": 32,
-   "anterior": 33,
+   "anterior": 32,
    "nome": "Ignacio Buse",
    "pais": "PER",
    "paisNome": "Peru",
@@ -260,7 +260,7 @@
   },
   {
    "posicao": 33,
-   "anterior": 34,
+   "anterior": 33,
    "nome": "Luca Van Assche",
    "pais": "FRA",
    "paisNome": "France",
@@ -268,7 +268,7 @@
   },
   {
    "posicao": 34,
-   "anterior": 32,
+   "anterior": 34,
    "nome": "Arthur Fery",
    "pais": "GBR",
    "paisNome": "Great Britain",
@@ -332,7 +332,7 @@
   },
   {
    "posicao": 42,
-   "anterior": 43,
+   "anterior": 42,
    "nome": "Matteo Berrettini",
    "pais": "ITA",
    "paisNome": "Italy",
@@ -340,7 +340,7 @@
   },
   {
    "posicao": 43,
-   "anterior": 42,
+   "anterior": 43,
    "nome": "Daniel Merida",
    "pais": "ESP",
    "paisNome": "Spain",
@@ -460,7 +460,7 @@
   },
   {
    "posicao": 58,
-   "anterior": 59,
+   "anterior": 58,
    "nome": "Tomas Machac",
    "pais": "CZE",
    "paisNome": "Czechia",
@@ -468,7 +468,7 @@
   },
   {
    "posicao": 59,
-   "anterior": 60,
+   "anterior": 59,
    "nome": "Adrian Mannarino",
    "pais": "FRA",
    "paisNome": "France",
@@ -476,7 +476,7 @@
   },
   {
    "posicao": 60,
-   "anterior": 61,
+   "anterior": 60,
    "nome": "Adolfo Daniel Vallejo",
    "pais": "PAR",
    "paisNome": "Paraguay",
@@ -484,7 +484,7 @@
   },
   {
    "posicao": 61,
-   "anterior": 62,
+   "anterior": 61,
    "nome": "Mattia Bellucci",
    "pais": "ITA",
    "paisNome": "Italy",
@@ -492,7 +492,7 @@
   },
   {
    "posicao": 62,
-   "anterior": 63,
+   "anterior": 62,
    "nome": "Fabian Marozsan",
    "pais": "HUN",
    "paisNome": "Hungary",
@@ -500,7 +500,7 @@
   },
   {
    "posicao": 63,
-   "anterior": 64,
+   "anterior": 63,
    "nome": "Miomir Kecmanovic",
    "pais": "SER",
    "paisNome": "Serbia",
@@ -508,7 +508,7 @@
   },
   {
    "posicao": 64,
-   "anterior": 58,
+   "anterior": 64,
    "nome": "Rinky Hijikata",
    "pais": "AUS",
    "paisNome": "Australia",
@@ -524,7 +524,7 @@
   },
   {
    "posicao": 66,
-   "anterior": 67,
+   "anterior": 66,
    "nome": "Yannick Hanfmann",
    "pais": "GER",
    "paisNome": "Germany",
@@ -532,7 +532,7 @@
   },
   {
    "posicao": 67,
-   "anterior": 68,
+   "anterior": 67,
    "nome": "Ethan Quinn",
    "pais": "USA",
    "paisNome": "USA",
@@ -540,7 +540,7 @@
   },
   {
    "posicao": 68,
-   "anterior": 69,
+   "anterior": 68,
    "nome": "Vit Kopriva",
    "pais": "CZE",
    "paisNome": "Czechia",
@@ -548,7 +548,7 @@
   },
   {
    "posicao": 69,
-   "anterior": 66,
+   "anterior": 69,
    "nome": "Facundo Diaz Acosta",
    "pais": "ARG",
    "paisNome": "Argentina",
@@ -652,7 +652,7 @@
   },
   {
    "posicao": 82,
-   "anterior": 84,
+   "anterior": 82,
    "nome": "Nikoloz Basilashvili",
    "pais": "GEO",
    "paisNome": "Georgia",
@@ -668,7 +668,7 @@
   },
   {
    "posicao": 84,
-   "anterior": 85,
+   "anterior": 84,
    "nome": "Aleksandar Kovacevic",
    "pais": "USA",
    "paisNome": "USA",
@@ -676,7 +676,7 @@
   },
   {
    "posicao": 85,
-   "anterior": 86,
+   "anterior": 85,
    "nome": "Chak Lam Coleman Wong",
    "pais": "HKG",
    "paisNome": "Hong Kong",
@@ -684,7 +684,7 @@
   },
   {
    "posicao": 86,
-   "anterior": 87,
+   "anterior": 86,
    "nome": "Kyrian Jacquet",
    "pais": "FRA",
    "paisNome": "France",
@@ -692,7 +692,7 @@
   },
   {
    "posicao": 87,
-   "anterior": 88,
+   "anterior": 87,
    "nome": "Thiago Seyboth Wild",
    "pais": "BRA",
    "paisNome": "Brazil",
@@ -700,7 +700,7 @@
   },
   {
    "posicao": 88,
-   "anterior": 89,
+   "anterior": 88,
    "nome": "Dino Prizmic",
    "pais": "CRO",
    "paisNome": "Croatia",
@@ -708,7 +708,7 @@
   },
   {
    "posicao": 89,
-   "anterior": 82,
+   "anterior": 89,
    "nome": "Toby Samuel",
    "pais": "GBR",
    "paisNome": "Great Britain",
@@ -803,5 +803,5 @@
    "pontos": 616
   }
  ],
- "buscadoEm": "2026-12-04T18:38:55Z"
+ "buscadoEm": "2026-12-11T11:39:03Z"
 }
