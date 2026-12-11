@@ -1,5 +1,77 @@
 [
  {
+  "titulo": "Eala supera Sabalenka e Rybakina e é a tenista mais assistida da WTA em 2026",
+  "resumo": "A filipina Alexandra Eala, de 21 anos e atual 15ª do ranking mundial, teve números recordes de popularidade no circuito feminino em 2026. Segundo o Tenis News, ela foi a tenista mais assistida do ano nos vídeos oficiais de jogos no YouTube, à frente de Aryna Sabalenka e Elena Rybakina.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/eala-tenista-mais-assistida-26/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T19:46:36Z",
+  "criadoEm": "2026-12-11T19:50:49Z",
+  "idsRobo": [
+   "2518b55c12fdebe3"
+  ],
+  "id": "n-2518b55c12fdebe3"
+ },
+ {
+  "titulo": "Wawrinka faz exibição na Romênia antes da despedida oficial",
+  "resumo": "Stan Wawrinka, de 41 anos, joga neste sábado duas partidas de exibição em Bucareste, na Romênia, onde estreou na Copa Davis há 22 anos. O suíço, ex-número 3 do mundo, encerrou a carreira profissional em outubro, na Basileia, e ainda fará sua festa oficial de despedida.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/wawrinka-joga-na-romenia-antes-de-despedida-oficial.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T19:25:16Z",
+  "criadoEm": "2026-12-11T19:50:49Z",
+  "idsRobo": [
+   "df6bd0251656450a"
+  ],
+  "id": "n-df6bd0251656450a"
+ },
+ {
+  "titulo": "De Minaur celebra recuperação no fim do ano e mira 2027 melhor nos Grand Slams",
+  "resumo": "O australiano Alex de Minaur chegou a parecer prestes a se afastar do tênis por um tempo nesta temporada. Depois de perder para o italiano Flavio Cobolli na quarta rodada de Wimbledon, ele contou que estava destruído por dentro e que duvidava de si mesmo. Agora, celebra a recuperação no fim do ano e mira resultados melhores nos Grand Slams em 2027.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/de-minaur-celebra-recuperacao-no-fim-do-ano-e-mira-2027-melhor-nos-slam.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-11T19:13:49Z",
+  "criadoEm": "2026-12-11T19:50:49Z",
+  "idsRobo": [
+   "b8f8770f4cc8787c"
+  ],
+  "id": "n-b8f8770f4cc8787c"
+ },
+ {
+  "titulo": "Holger Rune aponta área em que acha que pode incomodar Alcaraz",
+  "resumo": "Em entrevista exclusiva ao Tennis365 durante as finais do UTS, em Gotemburgo, o dinamarquês Holger Rune destacou um aspecto do jogo em que acredita poder causar problemas a Carlos Alcaraz.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/atp-tour/carlos-alcaraz-weak-spot-holger-rune-jannik-sinner",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-11T19:00:57Z",
+  "criadoEm": "2026-12-11T19:50:49Z",
+  "idsRobo": [
+   "61c9d1f819db2f43"
+  ],
+  "id": "n-61c9d1f819db2f43"
+ },
+ {
   "titulo": "Chinês Huang Zhehao vai jogar o 1 Point Slam e sonha enfrentar Alcaraz",
   "resumo": "O chinês Huang Zhehao vai disputar o AO 1 Point Slam em 2027, depois de vencer uma série de eventos realizados na China em outubro e novembro. Ele chega ao torneio do Australian Open sonhando em dividir a quadra com Carlos Alcaraz.",
   "categoria": "Grand Slam",
