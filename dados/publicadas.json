@@ -1,5 +1,78 @@
 [
  {
+  "titulo": "Kiko D'Amorim vence em Blumenau e soma os primeiros pontos na ATP",
+  "resumo": "Francisco D'Amorim, o Kiko, de 18 anos, venceu na estreia do Challenger de Blumenau, em Santa Catarina, depois de passar pelo qualifying. Ele vencia o também brasileiro Henrique Ortenblad Nogueira por 7/6, 6/7 e 4/0 quando o adversário abandonou, com problemas físicos sob forte calor. Com a campanha, garantiu seus primeiros pontos no ranking da ATP. Nas oitavas de final, enfrenta o argentino Thiago Cigarran, 565º do mundo.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/damorim-vai-oitavas-blumenau/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T19:32:17Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "ca706000b871e7dc"
+  ],
+  "id": "n-ca706000b871e7dc"
+ },
+ {
+  "titulo": "João Fonseca aparece em lista de decepções de 2026 do Eurosport da Espanha",
+  "resumo": "O site espanhol do Eurosport incluiu João Fonseca entre as decepções de 2026, depois de o Tennis365 fazer o mesmo. O brasileiro, de 20 anos, teve vários problemas físicos, venceu 20 de 33 jogos e terminou o ano em 46º lugar, sem chegar a semifinais de ATP. A lista também tem Aryna Sabalenka, Iga Swiatek, Felix Auger-Aliassime, Learner Tien e Amanda Anisimova.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/fonseca-entra-lista-decepcoes-importante-site-espanhol/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T19:27:37Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "fdb88a57d3f3cee9"
+  ],
+  "id": "n-fdb88a57d3f3cee9"
+ },
+ {
+  "titulo": "Itajaí terá dois torneios em janeiro: um Challenger 75 e um inédito W50",
+  "resumo": "O Itajaí Tennis Festival será disputado entre 17 e 31 de janeiro no Itamirim Clube de Campo, em Santa Catarina. Serão duas semanas de tênis internacional, com a segunda edição do Itajaí Open, um Challenger 75 masculino, e, pela primeira vez, um torneio feminino W50.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/itajai-open-tera-dois-torneios-em-janeiro-um-challenger-75-e-o-inedito-wta-50.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T19:06:40Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "1228f265aa62c480",
+   "11d87aaefdb8d6c9"
+  ],
+  "id": "n-1228f265aa62c480"
+ },
+ {
+  "titulo": "Isner e Steve Johnson sugerem que a ATP teste quadras sem corredores de duplas",
+  "resumo": "Os ex-tenistas americanos John Isner e Steve Johnson defenderam que a ATP experimente quadras sem os corredores usados nos jogos de duplas, como já acontece no Next Gen ATP Finals. Isner sugeriu fazer o teste na quadra central de um ATP 250. Johnson gostou da ideia, mas admitiu que ela irritaria os duplistas.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/atp-tour-encouraged-change-tennis-190000350.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T19:00:00Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "c001375b26ab0de5"
+  ],
+  "id": "n-c001375b26ab0de5"
+ },
+ {
   "titulo": "Chuva adia toda a rodada de quarta-feira no W15 de Mogi das Cruzes",
   "resumo": "Os jogos desta quarta-feira do W15 de Mogi das Cruzes, em São Paulo, foram adiados por causa das fortes pancadas de chuva na região. A organização tentou iniciar a programação algumas vezes, mas preferiu deixar tudo para o dia seguinte. A quinta-feira terá 16 partidas.",
   "categoria": "WTA",
@@ -270,6 +343,24 @@
   "id": "n-2f2a1b667669de76"
  },
  {
+  "titulo": "Wawrinka escolhe Nadal no saibro como o tenista que jogaria por sua vida",
+  "resumo": "Stan Wawrinka teve de escolher entre Nadal no saibro, Federer na grama e Djokovic na quadra dura para disputar um jogo que valesse sua vida. O suíço ficou com Nadal e disse que o domínio do espanhol no saibro supera o de qualquer outro jogador. A entrevista foi dada ao site gsp.ro.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/stan-wawrinka-picks-novak-djokovic-rafael-nadal-roger-federer-play-for-his-lfe",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T16:00:47Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "9ec1eb47cb9dc422"
+  ],
+  "id": "n-9ec1eb47cb9dc422"
+ },
+ {
   "titulo": "Pai de Zverev é eleito o melhor técnico do ano pela ATP",
   "resumo": "Alexander Zverev Sr., pai e treinador do número 1 do mundo, foi eleito nesta quarta-feira o melhor técnico da temporada pela ATP. Sob seu comando, Alexander Zverev conquistou os dois primeiros títulos de Grand Slam da carreira, em Roland Garros e no US Open. O alemão também chegou pela primeira vez à liderança do ranking.",
   "categoria": "ATP",
@@ -310,6 +401,24 @@
    "224f03d4e064744c"
   ],
   "id": "n-224f03d4e064744c"
+ },
+ {
+  "titulo": "Sinner escolhe Draper para sua equipe italiana imaginária de Fórmula 1",
+  "resumo": "Afastado das quadras, Jannik Sinner montou uma equipe italiana imaginária de Fórmula 1. O britânico Jack Draper foi um dos escolhidos pelo italiano.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Lente Desportiva",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjI1cEplZWY5Uk1fYkdULU5WUjlZUXVIeTg3NW9FX0hobEx6ZTdBd1ZEV3pRYzE2dEhpcVNUYkNDZFRQUDc1YWZSbHpDOWxZRG1HdFltR0VxaC1JbEs4dU1VREhzSG1qRldVVTFkTnZUa21YRWNzZWY2SDVPdW9JUE80cVNkOWg1MHU1UnBSNGJwSXdCVFkxM0tWZW15N3lCVGlfVW1sNDZkalFTYThPWlFndkpLeG10Ny10R1hKMA?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T15:15:00Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "96d21429228e80af"
+  ],
+  "id": "n-96d21429228e80af"
  },
  {
   "titulo": "Steve Johnson critica circuito de duplas e aumenta a polêmica",
@@ -610,6 +719,42 @@
   "id": "n-c478436452f19549"
  },
  {
+  "titulo": "Rick Macci diz que Alcaraz mudou o tênis como nenhum outro na história",
+  "resumo": "Para o treinador Rick Macci, Carlos Alcaraz mudou o tênis como nenhum outro jogador em toda a história do esporte.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX0NKQlN2ZWJpWUJReXhadW1OdWtVRzZiMU9CMkV2eldZSVRPT2V4N3N2S0V1SWkzb0MyTnFnOWp4U21lS0FEakpHb3o5VktnXzNwM3hWczVwbkZ2cFJTNDc4eUpwYlRrb0RJeVBxZ0Z3VkU5dU1RdHVBREdBV3N6Q3RhNG5qaUhHT1pROU90WVhyMU1wUGwxR1NFUm1uQQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T14:10:46Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "43f40086091077b4"
+  ],
+  "id": "n-43f40086091077b4"
+ },
+ {
+  "titulo": "Fase de Alexandra Eala em Washington e no Canadá é apontada como marcante em 2026",
+  "resumo": "O impacto da filipina Alexandra Eala durante os torneios de Washington e do Canadá foi apontado como um dos momentos mais marcantes do tênis em 2026. \"Nunca vi nada igual\", diz uma declaração publicada pelo Tennis365.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/alex-ealas-impact-tennis-2026-never-seen-anything-like-it",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T14:00:46Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "9e53831df5e47599"
+  ],
+  "id": "n-9e53831df5e47599"
+ },
+ {
   "titulo": "Alexandra Eala é eleita a favorita dos fãs em premiação da WTA",
   "resumo": "A filipina Alexandra Eala foi eleita pelos fãs a jogadora de simples favorita de 2026. A campanha do título em Washington também lhe rendeu o prêmio de melhor momento em um WTA 500. Taylor Townsend e Katerina Siniakova venceram entre as duplas, e Zheng Qinwen foi premiada pelo título de Pequim. A vitória de Hailey Baptiste sobre Aryna Sabalenka em Madri foi escolhida a partida do ano.",
   "categoria": "WTA",
@@ -852,6 +997,30 @@
   "id": "n-fa5fee7504a4898e"
  },
  {
+  "titulo": "Alcaraz, Federer e Borg se encontram no Brasil",
+  "resumo": "Carlos Alcaraz, Roger Federer e Björn Borg estiveram juntos no Brasil. O encontro de campeões de gerações diferentes foi notícia na imprensa portuguesa.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "diadejogo.pt",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmRGaFBQc0FpelM5OENlbTNQVm1mQVVOSFV5M1hSS0hqdG9WMjVydlRMM1RJUDhZSEZSVXNaUE9HSHh2UE5JU1BtVVFUZFhmcTg0aUNiaElDb1d4RjFOVThFN2l4SU1RMXhUODJJclZ4ZGdUS0lRVTMxLV83MFJfLWE0NEdKRkU?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "A Bola",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVVYVVhhYjE5SGlPMjdJMUhZRlVCZ3dQTG1PQjRSNnNwaXNLY1ppbjZXVDJUckVWZnQ1RERzV3JEOGxBRE9lVE9VRWhqUzhOTi16bndpYzB1VS1MOGZEcnBzbHYwaTBheEg3dXJFYm1WaVJONExoNFRWOTVXX2EzaHplRC1iVXNzTDBUc3MyWnlHdkRDZE1TeFhVaVk2V2dwOEpkbEYwaG9QUFNZOXRUemczT2pHaVk?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T12:47:09Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "5a3719b8d4aa72f0",
+   "64c96bb21a99fc29"
+  ],
+  "id": "n-5a3719b8d4aa72f0"
+ },
+ {
   "titulo": "ATP 250 de Estocolmo recusa oferta de 13 milhões de euros da ATP",
   "resumo": "O torneio de Estocolmo, na Suécia, recusou uma oferta de 13 milhões de euros, cerca de R$ 80 milhões, para ser vendido de volta à ATP, a associação que organiza o circuito masculino.",
   "categoria": "ATP",
@@ -1014,6 +1183,24 @@
   "id": "n-439d34099c35d86d"
  },
  {
+  "titulo": "World Team Tennis tem arquibancadas vazias mesmo com Gauff e Pegula",
+  "resumo": "O World Team Tennis, torneio por equipes dos Estados Unidos, teve muitos lugares vazios nas arquibancadas. Segundo o EssentiallySports, nem a presença de estrelas como Coco Gauff e Jessica Pegula bastou para atrair o público.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-coco-gauff-jessica-pegulas-star-power-fails-to-rescue-wtt-from-embarrassing-attendance-crisis/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T11:27:55Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "306bdf97c51c8c2d"
+  ],
+  "id": "n-306bdf97c51c8c2d"
+ },
+ {
   "titulo": "Sinner exalta Federer e Nadal como ídolos de infância",
   "resumo": "O italiano Jannik Sinner, número 2 do mundo, falou com admiração de Roger Federer e Rafael Nadal, seus ídolos de infância.",
   "categoria": "ATP",
@@ -1069,6 +1256,24 @@
   "id": "n-dd0aca6224eb69af"
  },
  {
+  "titulo": "Nuno Borges revela quanto custa jogar o circuito da ATP",
+  "resumo": "O português Nuno Borges, número 41 do mundo, falou sobre quanto custa para um tenista disputar o circuito da ATP.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "SAPO",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGp1MHdLa1pFQ0QzaTNqVGM2LVZnUG1iUktDSGtkUWcwWnd5cktYdVBSaVZGNE81WG5pUllQdDcxVTZ4OWRvRkQ1c0E0UEo1d2ZhV3NaUEQ0N2JaOGhSUEZ6TEswbHJwZk5rbXFkM3lSamVqSk9PWk1kTjBDNklRa0VEMGMxWGVaaWlTLWlQb3UyRU9KeG1EY2NJeFVVM013UzFr?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T10:30:00Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "c022aa27c42525d5"
+  ],
+  "id": "n-c022aa27c42525d5"
+ },
+ {
   "titulo": "Patrick McEnroe critica a falta de americanos no tênis universitário dos EUA",
   "resumo": "Patrick McEnroe, irmão de John McEnroe, voltou a questionar a pouca presença de jogadores americanos no tênis universitário dos Estados Unidos. Ele perguntou o que dizer a um jovem de 15 anos de Orlando que sonha em jogar por uma universidade. O debate envolve a ideia de limitar o número de estrangeiros nas equipes.",
   "categoria": "Outros",
@@ -1091,6 +1296,24 @@
    "49f46171d3d1de8a"
   ],
   "id": "n-2ca6ce8557917385"
+ },
+ {
+  "titulo": "Emma Navarro brinca com Jessica Pegula em música de provocação",
+  "resumo": "Emma Navarro apresentou uma música bem-humorada para provocar a compatriota Jessica Pegula. A brincadeira foi em um episódio do podcast The Player's Box, comandado por Pegula, Madison Keys, Jennifer Brady e Desirae Krawczyk. Pegula não estava presente.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/lame-boring-stupid-bills-fan-100814198.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T10:08:14Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "18c9e064d217d726"
+  ],
+  "id": "n-18c9e064d217d726"
  },
  {
   "titulo": "Draper está confirmado no qualifying do Australian Open e pode voltar antes",
@@ -1241,6 +1464,24 @@
    "9cf9c1b8280c0eaa"
   ],
   "id": "n-9cf9c1b8280c0eaa"
+ },
+ {
+  "titulo": "Há 42 anos, a Suécia surpreendia os EUA de McEnroe e Connors na Copa Davis",
+  "resumo": "Em 16 de dezembro de 1984, a Suécia surpreendeu os Estados Unidos de John McEnroe e Jimmy Connors a caminho do título da Copa Davis. O site Tennis Majors relembrou a data em sua série sobre grandes momentos da história do tênis.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tennis Majors",
+    "link": "https://www.tennismajors.com/others-news/davis-cup-news/december-16-1984-the-day-sweden-upset-the-mighty-usa-to-win-the-davis-cup-312562.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T05:53:32Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "4fa7046b9e0b018b"
+  ],
+  "id": "n-4fa7046b9e0b018b"
  },
  {
   "titulo": "João Fonseca planeja volta em Brisbane após lesão no joelho",
@@ -1418,6 +1659,24 @@
   "id": "n-e3199476765ef3ea"
  },
  {
+  "titulo": "Tommy Paul conta como é jogar duplas mistas com Coco Gauff",
+  "resumo": "Tommy Paul falou sobre a experiência de jogar duplas mistas ao lado de Coco Gauff. Os dois americanos formaram uma parceria de sucesso pelo Florida Flamingos no World Team Tennis.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/tommy-paul-shares-play-mixed-220000100.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-15T22:00:00Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "8ac02de49af4ec8f"
+  ],
+  "id": "n-8ac02de49af4ec8f"
+ },
+ {
   "titulo": "Letícia Vidal vence de virada na estreia do W15 de Mogi das Cruzes",
   "resumo": "Cabeça de chave 5, a paulista Letícia Vidal venceu a também brasileira Giovanna Schincariol de virada, por 5/7, 6/3 e 6/4. A chave principal do W15 de Mogi das Cruzes começou na terça-feira com sete brasileiras em ação.",
   "categoria": "Brasileiros",
@@ -1542,6 +1801,24 @@
    "3694674189410f36"
   ],
   "id": "n-3694674189410f36"
+ },
+ {
+  "titulo": "Khachanov participa de evento de despedida de Wawrinka em Bucareste",
+  "resumo": "Stan Wawrinka teve mais um evento de despedida, desta vez uma exibição em Bucareste, na Romênia. O russo Karen Khachanov esteve presente, mas não pôde jogar, e falou sobre o suíço.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/karen-khachanov-gives-opinion-stan-200000845.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-15T20:00:00Z",
+  "criadoEm": "2026-12-16T19:37:48Z",
+  "idsRobo": [
+   "a1cdc8f9aa97641b"
+  ],
+  "id": "n-a1cdc8f9aa97641b"
  },
  {
   "titulo": "Tsitsipas passa férias em Ruanda e diz que precisa de outras férias",
