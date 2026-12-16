@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "Depois de São Paulo, Venus Williams participa de evento de decoração",
+  "resumo": "Venus Williams teve uma primeira quinzena de dezembro agitada. No último sábado, ela esteve em São Paulo para uma participação especial no Nubank Parque, onde perdeu para a jovem Nauhany Silva. Depois, a dona de 49 títulos de WTA, sete deles de Grand Slam, foi a um evento de decoração.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/fim-de-ano-agitado-para-venus-depois-de-sao-paulo-foi-a-evento-de-decoracao.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T21:18:34Z",
+  "criadoEm": "2026-12-16T21:37:44Z",
+  "idsRobo": [
+   "3bd6a105adebab13"
+  ],
+  "id": "n-3bd6a105adebab13"
+ },
+ {
+  "titulo": "João Fonseca é o segundo atleta mais escolhido em jogo da ATP na temporada",
+  "resumo": "João Fonseca foi o segundo atleta mais selecionado em um jogo da ATP na temporada, segundo o Tenis News.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15SDJUTDJELXp4SjBVMnBXUVVFLXc4Nk05SGxXeVRRRFAzRTNILWptUnYzNHBXb1NfN05PakZHdjhWTUtJSEVuYnVpQkNja3dJVTJKSW1WTzdVdk41OVBmVFN6eDhHTVV4N1ZPZVZaWnNUeTc3T2JxQ1d3?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T21:15:00Z",
+  "criadoEm": "2026-12-16T21:37:44Z",
+  "idsRobo": [
+   "3f5a74bcaa6a1d65"
+  ],
+  "id": "n-3f5a74bcaa6a1d65"
+ },
+ {
   "titulo": "Swiatek já treina forte para o Australian Open, único Grand Slam que lhe falta",
   "resumo": "Iga Swiatek contou ao Eurosport que voltou das férias há três semanas e já treina de forma intensa. Ela será a cabeça de chave 9 do Australian Open de 2027, único Grand Slam que ainda não venceu. Antes, a polonesa vai jogar em Brisbane, a partir de 3 de janeiro, e por isso ficará fora da United Cup, torneio que disputou em todas as edições anteriores.",
   "categoria": "Grand Slam",
@@ -1752,6 +1788,24 @@
    "394f5ee8f7737f82"
   ],
   "id": "n-394f5ee8f7737f82"
+ },
+ {
+  "titulo": "Bia Haddad planeja voltar às quadras em 2027 após pausa",
+  "resumo": "Bia Haddad planeja retornar ao tênis em 2027, depois de uma pausa na carreira, segundo o portal GP1.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "GP1",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeXBCTlJkOFRvV1ZQVDE3dEdGREtJbDdQZTJySG1BS1hTVktTZ3ZwZERtbDlHS1UyaW5ibzVRM01XYUltM0lNMGR4LUkwVkQzU2hYQ2ZUcHE1TU4wN1g0STlBWFNUdU8tMEJwTTU4R0VyWG5OMDkzVDd4OFkxZjhBc2NtY3pWczdCVmYzUE1zVEZfd2h4M2hQMHNjT3N0OENvWEtCTVYzRVdSdTVjMFhiblppWkFZbzFoRTNMajY4QXE5dlhwWGdnTkJVY3pYd184aW040gHTAUFVX3lxTE15cEJOUmQ4VG9XVlBUMTd0R0ZES0lsN1BlMnJIbUFLWFNWS1NndnBkRG1sOUdLVTJpbmJvNVEzTVdhSW0zSU0wZHgtSTBWRDNTaFhDZlRwcTVNTjA3WDRJOUFYU1R1Ty0wQnBNNThHRXJYbk4wOTNUN3g4WTFmOEFzY21jelZzN0JWZjNQTXNURl93aHgzaFAwc2NPc3Q4Q29YS0JNVjNFV1J1NWMwWGJuWmlaQVlvMWhFM0xqNjhBcTl2WHBYZ2dOQlVjelh3XzhpbTg?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T04:59:41Z",
+  "criadoEm": "2026-12-16T21:37:44Z",
+  "idsRobo": [
+   "2dac9763d9e88f3e"
+  ],
+  "id": "n-2dac9763d9e88f3e"
  },
  {
   "titulo": "Site lista cinco nomes que podem dominar o tênis masculino em 2027",
