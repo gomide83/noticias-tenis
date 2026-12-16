@@ -1,5 +1,29 @@
 [
  {
+  "titulo": "Pai de Zverev é eleito o melhor técnico do ano pela ATP",
+  "resumo": "Alexander Zverev Sr., pai e treinador do número 1 do mundo, foi eleito nesta quarta-feira o melhor técnico da temporada pela ATP. Sob seu comando, Alexander Zverev conquistou os dois primeiros títulos de Grand Slam da carreira, em Roland Garros e no US Open. O alemão também chegou pela primeira vez à liderança do ranking.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/pai-de-zverev-e-eleito-o-melhor-tecnico-do-ano-pela-atp.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMX0ljUHkzSnFkVnprZThZRHNhWUR5SFd2TEc4anF3TG1lTkFuOTJIQl8xTTU5dU0wOGlrVFBSbHR4blh3UWpMVXNHZ3ltVERWQmZ4YU1ETVVKbHhtMnpIVl9kS2lVZm01Z2NmMzVrdmE0RTR1WDVj?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T16:00:16Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "5693787d651d8e8a",
+   "a16f17b53fb721ca"
+  ],
+  "id": "n-5693787d651d8e8a"
+ },
+ {
   "titulo": "Campeã de Wimbledon, Noskova é eleita a melhor tenista tcheca de 2026",
   "resumo": "Linda Noskova, de 21 anos, recebeu o Canário de Ouro, prêmio dado à melhor tenista tcheca do ano. Em 2026, ela conquistou em Wimbledon seu primeiro título de Grand Slam. A entrega foi no fim de semana e teve Lucie Safarova entre as apresentadoras.",
   "categoria": "WTA",
@@ -16,6 +40,48 @@
    "224f03d4e064744c"
   ],
   "id": "n-224f03d4e064744c"
+ },
+ {
+  "titulo": "Steve Johnson critica circuito de duplas e aumenta a polêmica",
+  "resumo": "O ex-tenista americano Steve Johnson, que foi top 21, alfinetou o circuito de duplas em um episódio do podcast Nothing Major Show. A modalidade passará por mudanças a partir de 2027, com redução da premiação e do número de equipes nos torneios.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/ex-top-21-aumenta-polemica-com-duplistas/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T15:09:41Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "0ec9adadd9f3ca9f"
+  ],
+  "id": "n-0ec9adadd9f3ca9f"
+ },
+ {
+  "titulo": "Chwalinska prepara novo nome para a equipe após saída de preparador físico",
+  "resumo": "Maja Chwalinska deve ter um novo integrante na equipe para a temporada de 2027. No início do mês, ela encerrou o trabalho com o preparador físico Maciej Ryszczuk, que também atua com Iga Swiatek. A parceria havia começado em meados de 2025.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/maja-chwalinska-set-add-member-150619504.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-she-feels-she-needs-him-iga-swiateks-trainer-splits-with-another-player-after-leaving-maja-chwalinska/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T15:06:19Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "dbdabeca69a67e18",
+   "71a8a8bbc5dab87b"
+  ],
+  "id": "n-dbdabeca69a67e18"
  },
  {
   "titulo": "ATP 250 de Auckland terá três top 20; Thiago Wild é suplente",
@@ -147,6 +213,36 @@
   "id": "n-1a3f7e16617bb1e3"
  },
  {
+  "titulo": "Zverev lidera o bônus da ATP; Alcaraz e Sinner deixam de ganhar milhões",
+  "resumo": "Alexander Zverev lidera o ranking de bônus da ATP em 2026 e vai receber cerca de US$ 1,82 milhão a mais no fim do ano. Já Carlos Alcaraz e Jannik Sinner perderam a premiação extra. Segundo os portais, os dois deixaram de ganhar cerca de US$ 7,5 milhões, mais de R$ 43 milhões, por causa de lesões e de ausências em torneios Masters.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/zverev-lidera-o-bonus-da-atp-alcaraz-e-sinner-perdem-bolada-extra.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "SAPO",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDR2S21YQjZzRkNGSndTbHMwSzNYbC1QM2thcV96MWEzbEJFUjdtUk1qSFU3U0lSS3pCdG5kZVZzT0RrSTJiY3ZkT1JxWmszYTFJUWd1QkpYa3hvZHRGbHZBVE0teXhPbVhxYm8xcDduNFRvWmhRRVZIUmwzNWg0ZWtoUHhSUmk0S3dCNFVuZXFHOWl0QU5mdnNEanhXdER6dm1fMFZpS2w?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "BrasilTenis",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFB3dUotUmlsbXhTVlRtTGFVYUgycFI2WVpIaks2TTZMa09JbmF3MV9MeDFra19ZcWhkZXdkX2pqcnJjdF9FWU9RWWttSHZjRER0ZExtWllKRFFkaUhXNjJDUl96a2JYbXpDVGozdExhM1NzYmtBVGNldm1zZjNHc2hqcmJhdmZMZVFPZ3RRZXBud3NycUJvNHFtdktNOFRPMzlwZXMzTUhtNFU1Y0lCREZpc3pWc2tSVldReg?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T14:33:00Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "4e7395a217e974ce",
+   "16b6affe10e946aa",
+   "09147f1c7f61dce9"
+  ],
+  "id": "n-4e7395a217e974ce"
+ },
+ {
   "titulo": "Murray conta bastidores do período em que treinou Djokovic",
   "resumo": "Andy Murray falou sobre os cerca de seis meses em que treinou Novak Djokovic, no primeiro semestre de 2025. Segundo o britânico, Carlos Alcaraz e Jannik Sinner eram os principais alvos da dupla. Ele também contou como era difícil encontrar caminhos para derrotar Alcaraz.",
   "categoria": "ATP",
@@ -202,6 +298,30 @@
   "id": "n-c478436452f19549"
  },
  {
+  "titulo": "Alexandra Eala é eleita a favorita dos fãs em premiação da WTA",
+  "resumo": "A filipina Alexandra Eala foi eleita pelos fãs a jogadora de simples favorita de 2026. A campanha do título em Washington também lhe rendeu o prêmio de melhor momento em um WTA 500. Taylor Townsend e Katerina Siniakova venceram entre as duplas, e Zheng Qinwen foi premiada pelo título de Pequim. A vitória de Hailey Baptiste sobre Aryna Sabalenka em Madri foi escolhida a partida do ano.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/alex-eala-dominates-wta-awards-aryna-sabalenka-qinwen-zheng-honoured",
+    "idioma": "en"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/womens-college-basketball/articles/annoying-fans-slam-wta-alex-134207660.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T13:42:07Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "5014f8944809693d",
+   "2305a7dc0ab7bbd0"
+  ],
+  "id": "n-5014f8944809693d"
+ },
+ {
   "titulo": "Rublev admite desinteresse: \"O tênis não me interessa muito agora\"",
   "resumo": "Andrey Rublev admitiu que tem acompanhado pouco o que acontece no circuito e que o tênis não lhe interessa muito neste momento. A declaração foi dada em Gotemburgo, na Suécia, durante a etapa final do UTS. O russo teve em 2026 uma das temporadas mais difíceis da carreira.",
   "categoria": "ATP",
@@ -224,6 +344,36 @@
    "f69b852e0bf9521e"
   ],
   "id": "n-5a4dd7d0a8c31754"
+ },
+ {
+  "titulo": "Wilander vê Alcaraz capaz de se tornar o maior tenista da história",
+  "resumo": "O sueco Mats Wilander, ex-número 1 do mundo, acredita que Carlos Alcaraz pode superar os feitos de Federer, Nadal e Djokovic. Para ele, os três mostraram ao espanhol que é possível seguir no mais alto nível por muito tempo. Wilander também avalia que Alcaraz evoluiu sem o técnico Juan Carlos Ferrero, de quem se separou em dezembro de 2025.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/wilander-analisa-futuro-de-alcaraz-tem-muito-a-agradecer-ao-big-3.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-why-doesnt-carlos-alcaraz-need-juan-carlos-ferrero-anymore-mats-wilander-explains/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWjA3My03OGVDYXZJQld2bFVOYjNVdWtUM18yUzhwNHhPeFdoVWxuRHdTZXhsV3oyZGNnZDNCVlg3bHB2ckFqM2VSVVdzMWhRUE9JRlJUMTdkRWg2SGhyaU1NTjVrNUE1X0NxSjNlSXBBWjVKczRabFk0Qk96TnEwcWV1d3pFaVlyNzZ0VWZlb01aamk5dHE4anJBUEM3YmZvLXNLSUdSa0V5YW5xLU9pOQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T13:38:01Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "2b95076291594c31",
+   "551982ec9ce89930",
+   "2202190158820915"
+  ],
+  "id": "n-2b95076291594c31"
  },
  {
   "titulo": "Wawrinka se despede neste sábado com Federer, Murray e Monfils",
@@ -450,6 +600,55 @@
   "id": "n-10f4a961325d5afd"
  },
  {
+  "titulo": "Pouille compara a era do Big 4 com a geração de Alcaraz e Sinner",
+  "resumo": "O francês Lucas Pouille, ex-top 10, entrou no debate sobre qual geração é mais forte. Ele lembrou que Alcaraz e Sinner ainda têm dificuldades contra Novak Djokovic, que aos 39 anos já não está no auge da carreira.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/alcaraz-sinner-still-struggle-atp-113236931.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/carlos-alcaraz-jannik-sinner-still-struggle-against-novak-djokovic-39",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYzM4cV9nNy1MRURwZ1FjVnFCaXY0Z1lzYkZpSkR1Zmdlb3J6X0dUVGdMb1R3LXlCbWlZTHZhYUFGS2dqVUM2WWVWUVpsR0NYUUk0UVZOeW14S0RQbFZjcE00NXAzU0FTTW13WTNnVWw2Mk8yVXpaR3FmRmdKaFEyRThzNDQ2MjY4M2V3ZUpsMUt0RTNmLUxvMUhLYWZoRGgyS1RsaHhua1pIUHZnZElxMU5JM3NYTFlnMmd3LXp5NTZ0MkM5ZzBDTGNzMG9yS2RZbE5yMHhXZG13YnY3VnZOY0FTRmx2YnpsOWc?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-16T11:32:36Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "439d34099c35d86d",
+   "a14623f743254d8e",
+   "1fb1b45ffe9265d1"
+  ],
+  "id": "n-439d34099c35d86d"
+ },
+ {
+  "titulo": "Venus Williams quer jogar a Olimpíada de 2028 ao lado de Serena",
+  "resumo": "Venus Williams disse que gostaria de disputar os Jogos Olímpicos de Los Angeles, em 2028, em dupla com a irmã Serena. Ela falou sobre o assunto em São Paulo, onde participou de uma exibição com a brasileira Nauhany Silva. A ideia dividiu opiniões: parte dos fãs criticou a americana nas redes.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/olympics/articles/venus-williams-receive-wildcard-2028-110500824.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T11:05:00Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "ce2e5e20bcf12dd8",
+   "71131ebc778eaa90"
+  ],
+  "id": "n-ce2e5e20bcf12dd8"
+ },
+ {
   "titulo": "Alcaraz aconselha Guto Miguel a ser autêntico em encontro em São Paulo",
   "resumo": "Carlos Alcaraz, número 3 do mundo, esteve em São Paulo para enfrentar o brasileiro Guto Miguel. Em entrevista ao ge ao lado do brasileiro, o espanhol deu conselhos e destacou a importância de ser você mesmo.",
   "categoria": "Brasileiros",
@@ -520,6 +719,48 @@
    "16c41c820d2a59d7"
   ],
   "id": "n-16c41c820d2a59d7"
+ },
+ {
+  "titulo": "Wilander acha possível, mas improvável, o 25º Grand Slam de Djokovic",
+  "resumo": "Mats Wilander considera que Novak Djokovic ainda é uma ameaça aos rivais e que o 25º título de Grand Slam é uma meta realista. Mesmo assim, o sueco acredita que o sérvio provavelmente não vai alcançá-la.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/novak-djokovic-probably-not-verdict-25th-grand-slam-tennis-mats-wilander",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T09:04:54Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "1f09bb91f95152a7"
+  ],
+  "id": "n-1f09bb91f95152a7"
+ },
+ {
+  "titulo": "Wilander defende que Jódar siga treinando com o pai",
+  "resumo": "Mats Wilander acha que ainda é cedo para o espanhol Rafael Jódar contratar outro treinador. Em declarações ao Eurosport, o ex-número 1 do mundo sugeriu que o jovem continue trabalhando com o pai por mais um ou dois anos.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/wilander-defende-o-pai-de-jodar-e-muito-cedo-para-contratar-outro-treinador.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Ubitennis",
+    "link": "https://www.ubitennis.net/2026/12/mats-wilander-makes-coaching-recommendations-for-rafael-jodar/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T08:58:10Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "a4b8b243f76215f0",
+   "506aa68c4a79b823"
+  ],
+  "id": "n-a4b8b243f76215f0"
  },
  {
   "titulo": "União Europeia não veta atletas russos, que seguem competindo como neutros",
@@ -625,6 +866,24 @@
   "id": "n-9a0d8a8a581cf60a"
  },
  {
+  "titulo": "Maja Chwalinska é eleita a revelação do ano da WTA",
+  "resumo": "A polonesa Maja Chwalinska recebeu da WTA o prêmio de revelação da temporada de 2026. A conquista fecha um ano de grande destaque para a tenista.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/womens-college-basketball/articles/why-maja-chwalinska-deserved-wta-000000144.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-16T00:00:00Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "f46f0020c61595fa"
+  ],
+  "id": "n-f46f0020c61595fa"
+ },
+ {
   "titulo": "Brasileiros avançam no torneio de tênis em cadeira de rodas de Punta del Este",
   "resumo": "Pedro Santos e Lucas Rodrigues chegaram às semifinais da categoria juvenil do torneio de tênis em cadeira de rodas de Punta del Este, no Uruguai. Na disputa feminina, em que todas se enfrentam, Vitória Miranda lidera com três vitórias.",
   "categoria": "Brasileiros",
@@ -677,6 +936,78 @@
    "fcde6a4e7000eea6"
   ],
   "id": "n-fcde6a4e7000eea6"
+ },
+ {
+  "titulo": "Landaluce é campeão do Next Gen ATP Finals",
+  "resumo": "O espanhol Martin Landaluce conquistou o título do Next Gen ATP Finals, torneio que reúne jovens destaques do circuito masculino.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Playmaker Brasil",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwa0k0b2ExcHRRQmJXd281Q0RRWDJEMnRlMnlEY0Jza1I5b1hQcFppWkRUS010UVRkMG5NVWszSTNKN3lKV1BibXhyYWk1eENfd2w2emRacnpZemFnNEpuaG0zbUpab3ktRUFpLUhEZmUxQQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-15T21:42:51Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "2bf5e15023f41fcf"
+  ],
+  "id": "n-2bf5e15023f41fcf"
+ },
+ {
+  "titulo": "Lucas Andrade vence na estreia do segundo Challenger seguido em La Paz",
+  "resumo": "Lucas Andrade, 455º do mundo, venceu o boliviano Federico Zeballos por 6/3 e 6/4 na estreia do Challenger de La Paz, na Bolívia. Ele vem de um vice-campeonato na mesma cidade, na semana anterior. Nas oitavas de final, enfrenta o argentino Luciano Emanuel Ambrogi, segundo favorito. O brasileiro já garantiu uma subida no ranking e pode chegar perto do top 345 se for campeão.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://tenisnews.com.br/andrade-mantem-embalo-la-paz-salto-ranking/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-15T20:39:47Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "4603fbca6d3ef0a0"
+  ],
+  "id": "n-4603fbca6d3ef0a0"
+ },
+ {
+  "titulo": "Meligeni comenta a volta da parceria entre Bia Haddad e Larri Passos",
+  "resumo": "Fernando Meligeni, ex-top 25 do mundo, comentou o acerto de Bia Haddad com Larri Passos para 2027. Ele estava no primeiro dia de férias e brincou que a notícia era uma \"bomba\" que atrapalhou seu descanso.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://tenisnews.com.br/meligeni-comenta-parceria-bia-haddad-e-larri-passos/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-15T20:19:40Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "33283a93ef074116"
+  ],
+  "id": "n-33283a93ef074116"
+ },
+ {
+  "titulo": "Sinner fala da saudade das quadras; italiano não joga desde Wimbledon",
+  "resumo": "Jannik Sinner disse sentir muita falta do tênis, da competição e da energia dos fãs. O italiano não joga desde que conquistou o bicampeonato de Wimbledon, em julho, por causa de uma lesão no joelho, e passou por cirurgia recentemente. Ele já está fora do Australian Open, mas se mostra otimista e garante que voltará a competir.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/jannik-sinner-misses-most-tennis-injury",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-15T20:00:57Z",
+  "criadoEm": "2026-12-16T16:08:04Z",
+  "idsRobo": [
+   "3694674189410f36"
+  ],
+  "id": "n-3694674189410f36"
  },
  {
   "titulo": "Mateus Alves vence o favorito em La Paz e vai à primeira semi de Challenger no ano",
