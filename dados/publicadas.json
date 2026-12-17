@@ -1,5 +1,23 @@
 [
  {
+  "titulo": "Thaisa Pedretti e Luiza Fullana vão às quartas do W50 de Punta Cana",
+  "resumo": "O Brasil terá duas representantes nas quartas de final do W50 de Punta Cana, na República Dominicana, torneio no saibro com premiação de US$ 40 mil. Thaisa Pedretti, que derrotou uma ex-top 70, e Luiza Fullana venceram seus jogos nesta quinta-feira.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/pedretti-bate-ex-top-70-e-se-junta-a-fullana-nas-quartas-em-punta-cana.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T22:23:12Z",
+  "criadoEm": "2026-12-17T22:37:44Z",
+  "idsRobo": [
+   "8b354adc84645a8a"
+  ],
+  "id": "n-8b354adc84645a8a"
+ },
+ {
   "titulo": "Ferrero, novo técnico de Ben Shelton, recebe dica sobre o que melhorar no jogo do americano",
   "resumo": "Juan Carlos Ferrero, anunciado como novo treinador de Ben Shelton, tem pontos importantes para trabalhar com o americano antes da temporada de 2027. Segundo o Yahoo Sports, uma fraqueza no jogo de Shelton foi apontada como prioridade para o espanhol.",
   "categoria": "ATP",
@@ -16,6 +34,24 @@
    "561e9e222fc80717"
   ],
   "id": "n-561e9e222fc80717"
+ },
+ {
+  "titulo": "Thiago Wild manda mensagem a Thiago Monteiro, que anunciou 2027 como último ano da carreira",
+  "resumo": "Thiago Monteiro anunciou que 2027 será seu último ano como tenista profissional. Thiago Seyboth Wild, número 2 do Brasil e 87º do mundo, compartilhou a publicação do cearense e deixou uma mensagem ao companheiro de Copa Davis: \"Thiago, você é gigante, merece todo o apoio e carinho\".",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/thiago-wild-envia-mensagem-para-thiago-monteiro-apos-anuncio-de-cearense/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T21:05:59Z",
+  "criadoEm": "2026-12-17T22:37:44Z",
+  "idsRobo": [
+   "b7529b9a9aa37816"
+  ],
+  "id": "n-b7529b9a9aa37816"
  },
  {
   "titulo": "Andrea Petkovic defende Zverev de críticas à temporada de 2026",
@@ -484,6 +520,24 @@
    "ef951264c7f9a6b0"
   ],
   "id": "n-ef951264c7f9a6b0"
+ },
+ {
+  "titulo": "Universidade de Clemson divulga calendário do tênis para a temporada 2026-27",
+  "resumo": "A universidade americana de Clemson tem definidos os calendários das equipes masculina e feminina de tênis para a temporada universitária de 2026-27, segundo o Yahoo Sports.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/college-sports/articles/breaking-down-clemson-tennis-spring-180004233.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-17T18:00:04Z",
+  "criadoEm": "2026-12-17T22:37:44Z",
+  "idsRobo": [
+   "98a50b62fd4557a6"
+  ],
+  "id": "n-98a50b62fd4557a6"
  },
  {
   "titulo": "Rublev diz que o tênis ficou muito mais rápido nos últimos cinco anos",
