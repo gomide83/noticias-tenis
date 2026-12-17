@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "ATP troca de CEO: David Lampitt assume em abril de 2027",
+  "resumo": "A ATP anunciou nesta quinta-feira a troca de seu CEO. O italiano Eno Polo deixará o cargo em 31 de março de 2027 e será substituído no dia seguinte pelo britânico David Lampitt. A entidade mantém o foco no programa \"One Vision\".",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/atp-anuncia-novo-ceo-e-mantem-foco-no-programa-one-vision/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T18:32:45Z",
+  "criadoEm": "2026-12-17T18:37:24Z",
+  "idsRobo": [
+   "db9962012fe51f95"
+  ],
+  "id": "n-db9962012fe51f95"
+ },
+ {
+  "titulo": "Mateus Alves salva set-point e vai às quartas em La Paz",
+  "resumo": "Mateus Alves, cabeça de chave 7, venceu nesta quinta-feira o venezuelano Brandon Perez, que veio do qualifying, por 6/1 e 7/6 (9-7), em 1h26. Com a vitória, ele se junta a Bruno Fernandez nas quartas de final do Challenger 50 de La Paz, na Bolívia. O torneio é disputado no saibro e distribui US$ 63 mil em prêmios.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/alves-salva-set-point-e-se-junta-a-fernandez-nas-quartas-de-la-paz.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T18:27:18Z",
+  "criadoEm": "2026-12-17T18:37:24Z",
+  "idsRobo": [
+   "a71b85e9bf0604c8"
+  ],
+  "id": "n-a71b85e9bf0604c8"
+ },
+ {
   "titulo": "Rublev diz que o tênis ficou muito mais rápido nos últimos cinco anos",
   "resumo": "Andrey Rublev afirmou ao QualityShot Tennis que o tênis mudou muito em cinco anos, com menos trocas de bola e pontos decididos em dois ou três golpes. Para o russo, hoje é possível bater muito forte mesmo sem uma boa técnica. Ele terminou 2026 em 23º lugar e admitiu que, pelos números, foi uma de suas piores temporadas, mas disse ter orgulho de estar mais calmo.",
   "categoria": "ATP",
