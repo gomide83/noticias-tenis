@@ -1,5 +1,47 @@
 [
  {
+  "titulo": "Ex-técnico de Raducanu elogia potencial de Moise Kouame e aponta o que ele precisa melhorar",
+  "resumo": "Um ex-treinador de Emma Raducanu comentou o potencial do francês Moise Kouame, de 17 anos, e indicou onde ele precisa evoluir, segundo o Tennishead. Kouame subiu 741 posições no ranking em 2026, do 876º para o 135º lugar, e chamou atenção especialmente em Roland Garros.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/emma-raducanus-ex-coach-makes-comment-about-moise-kouames-potential-and-identifies-where-he-must-improve/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-17T23:00:00Z",
+  "criadoEm": "2026-12-17T23:08:07Z",
+  "idsRobo": [
+   "c8bc84939948d53c"
+  ],
+  "id": "n-c8bc84939948d53c"
+ },
+ {
+  "titulo": "Oito brasileiras avançam no W15 de Mogi das Cruzes, com Candiotto e Konishi",
+  "resumo": "Oito brasileiras estão na segunda rodada do W15 de Mogi das Cruzes (SP), disputado no saibro do Kosmos Clube. Ana Candiotto venceu Antonella Werner por 6/3 e 6/0 e Julia Konishi, cabeça de chave 3, bateu Gabriela Bettoni por 6/2 e 6/2. Entre as jovens, Kauany Rodrigues, de 15 anos, venceu Gabriela Cho, e Gabriela Soares, de 18, virou contra a chilena Camila Yanez por 3/6, 6/3 e 7/6. Candiotto enfrenta Gabriela Soares na próxima rodada.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/candiotto-e-konishi-lideram-oito-brasileiras-na-2a-rodada-em-mogi.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/jovens-brasileiras-brilham-mogi-das-cruzes/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T22:52:46Z",
+  "criadoEm": "2026-12-17T23:08:07Z",
+  "idsRobo": [
+   "017823c5ec577a4b",
+   "f1eb6f99b6c6d54c"
+  ],
+  "id": "n-017823c5ec577a4b"
+ },
+ {
   "titulo": "Thaisa Pedretti e Luiza Fullana vão às quartas do W50 de Punta Cana",
   "resumo": "O Brasil terá duas representantes nas quartas de final do W50 de Punta Cana, na República Dominicana, torneio no saibro com premiação de US$ 40 mil. Thaisa Pedretti, que derrotou uma ex-top 70, e Luiza Fullana venceram seus jogos nesta quinta-feira.",
   "categoria": "Brasileiros",
