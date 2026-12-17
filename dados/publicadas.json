@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "D'Amorim, Boscardin e Ribeiro garantem três brasileiros nas quartas em Blumenau",
+  "resumo": "Três brasileiros estão nas quartas de final do Challenger 50 de Blumenau, em Santa Catarina, torneio no saibro com premiação de US$ 63 mil: Francisco D'Amorim, Pedro Boscardin e Eduardo Ribeiro. O destaque é D'Amorim, de apenas 18 anos, que disputa pela primeira vez um torneio dessa categoria.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/damorim-alcanca-quartas-ineditas-ao-lado-de-boscardin-e-ribeiro.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T23:11:11Z",
+  "criadoEm": "2026-12-17T23:38:15Z",
+  "idsRobo": [
+   "705f5c5945327384"
+  ],
+  "id": "n-705f5c5945327384"
+ },
+ {
+  "titulo": "João Fonseca termina a temporada no top 20 em índice de desempenho",
+  "resumo": "João Fonseca fechou 2026 como 46º do mundo, depois de ficar fora de boa parte do segundo semestre por uma lesão no abdômen e por questões de ordem mental. Segundo o Tenis News, quando esteve em quadra o carioca teve ótima performance e terminou o ano entre os 20 melhores em nota média de desempenho.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/joao-fonseca-termina-temporada-top-20-performance/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T23:05:51Z",
+  "criadoEm": "2026-12-17T23:38:15Z",
+  "idsRobo": [
+   "d0e0a44f03a5a556"
+  ],
+  "id": "n-d0e0a44f03a5a556"
+ },
+ {
   "titulo": "Ex-técnico de Raducanu elogia potencial de Moise Kouame e aponta o que ele precisa melhorar",
   "resumo": "Um ex-treinador de Emma Raducanu comentou o potencial do francês Moise Kouame, de 17 anos, e indicou onde ele precisa evoluir, segundo o Tennishead. Kouame subiu 741 posições no ranking em 2026, do 876º para o 135º lugar, e chamou atenção especialmente em Roland Garros.",
   "categoria": "ATP",
@@ -634,6 +670,24 @@
    "0449d3e1471db447"
   ],
   "id": "n-0449d3e1471db447"
+ },
+ {
+  "titulo": "Pouille não vê Alcaraz e Sinner no nível do Big 3",
+  "resumo": "Pouille afirmou que não coloca Carlos Alcaraz e Jannik Sinner no mesmo nível do Big 3. Segundo o site Bola Amarela, ele argumentou que os dois têm dificuldades contra um Novak Djokovic de 39 anos.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN2IyRVFHMW9tWjJSSzFKYzN5SUhjTzZoMkExeG0zVDQ2a05WOG04d0lUSVc5V3VBTEFjdFdwV21xbEpuTFRRaUlSUjRuc0M4X1ZTTnhQQmFxYlhITnk1Tmo5NjhfQm9hQmtIejdtRTBUUzMwanROT1RRWmxELUcyMTBLTTIwS2NGVEs4SXlleDhqaThPZjhVM3JKeHNlbjRXQm1ZN3pQRFVWd0NSMWFMTlMtV3JzUVJSek0zSFpiYw?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T17:02:32Z",
+  "criadoEm": "2026-12-17T23:38:15Z",
+  "idsRobo": [
+   "475c922d8c17fd9d"
+  ],
+  "id": "n-475c922d8c17fd9d"
  },
  {
   "titulo": "Panatta explica o que torna especial a equipe da Itália, que vence até sem Sinner",
