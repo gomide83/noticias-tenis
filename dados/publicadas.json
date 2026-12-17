@@ -1,5 +1,59 @@
 [
  {
+  "titulo": "ATP reduz de cinco para quatro o mínimo de torneios ATP 500 em 2027",
+  "resumo": "A ATP terá novas regras para o calendário dos principais jogadores em 2027. O número mínimo de participações exigidas em torneios ATP 500 caiu de cinco para quatro, e o Masters 1000 de Monte Carlo poderá entrar nessa conta. Segundo o TenisBrasil, também há mudanças no bônus.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/atp-muda-exigencias-de-calendario-e-bonus-para-a-temporada-2027.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T20:30:57Z",
+  "criadoEm": "2026-12-17T20:37:19Z",
+  "idsRobo": [
+   "8854c9a9ff200d4a"
+  ],
+  "id": "n-8854c9a9ff200d4a"
+ },
+ {
+  "titulo": "Kyrgios volta a jogar após suspensão e diz: \"Não sou mais o jogador que já fui\"",
+  "resumo": "Nick Kyrgios disse ao jornal Hindustan Times que é injusto compará-lo ao que era antes das cirurgias, mas que ainda tem muito a oferecer. Ele disputa a exibição World Tennis League, em Bangalore, na Índia, sua primeira competição após suspensão de um mês por uso de cocaína. Fora do top 900, o australiano depende de convites e aguarda um para o Australian Open.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/kyrgios-nao-sou-mais-o-jogador-que-fui/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T20:08:39Z",
+  "criadoEm": "2026-12-17T20:37:19Z",
+  "idsRobo": [
+   "b1013f892fee0d4a"
+  ],
+  "id": "n-b1013f892fee0d4a"
+ },
+ {
+  "titulo": "Serena Williams é a atleta mais bem paga de 2026, segundo a Forbes",
+  "resumo": "Aos 45 anos, Serena Williams voltou ao topo da lista da Forbes de atletas mais bem pagas do mundo, com mais de R$ 225 milhões em 2026. É a quinta vez que a americana lidera o levantamento. Juntas, as 25 mulheres da lista somam US$ 391 milhões, mais de R$ 2,2 bilhões.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "ge",
+    "link": "https://ge.globo.com/tenis/noticia/2026/12/17/serena-williams-e-atleta-mais-bem-paga-de-2026-ao-faturar-mais-de-r-225-milhoes-confira-top-25.ghtml",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T20:03:48Z",
+  "criadoEm": "2026-12-17T20:37:19Z",
+  "idsRobo": [
+   "27e4e86098117540"
+  ],
+  "id": "n-27e4e86098117540"
+ },
+ {
   "titulo": "Ons Jabeur planeja voltar ao tênis em 2027, depois de ser mãe",
   "resumo": "A tunisiana Ons Jabeur pretende retornar ao circuito em 2027, depois de dar à luz. Sua última partida foi em Wimbledon de 2025, há mais de 500 dias.",
   "categoria": "WTA",
