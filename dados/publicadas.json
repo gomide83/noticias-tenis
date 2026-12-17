@@ -1,5 +1,59 @@
 [
  {
+  "titulo": "Times de Kyrgios e Badosa e de Bublik e Bencic vencem na abertura da WTL",
+  "resumo": "A quinta edição da World Tennis League, exibição por equipes mistas, começou nesta quinta-feira em Bengaluru, na Índia. Os Eagles, de Nick Kyrgios e Paula Badosa, venceram os Falcons por 22 a 18. Os Kites, de Alexander Bublik e Belinda Bencic, superaram os Hawks por 19 a 16. Os jogos continuam nesta sexta-feira, a partir das 6h30 de Brasília.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/times-de-kyrgios-badosa-e-bublik-bencic-estreiam-bem-na-wtl.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T19:04:19Z",
+  "criadoEm": "2026-12-17T19:07:05Z",
+  "idsRobo": [
+   "20c790ad87b6c52a"
+  ],
+  "id": "n-20c790ad87b6c52a"
+ },
+ {
+  "titulo": "Arthur Fery é eleito o melhor britânico do ano em simples",
+  "resumo": "Arthur Fery, número 34 do mundo, ganhou o prêmio de jogador do ano de simples da LTA, a federação britânica de tênis. O site Tennishead aproveitou para relembrar todos os vencedores do prêmio masculino desde 2016.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/every-british-mens-player-of-the-year-since-2016-and-where-they-are-now-as-arthur-fery-wins-latest-award/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-17T19:00:00Z",
+  "criadoEm": "2026-12-17T19:07:05Z",
+  "idsRobo": [
+   "c7e3c44a40e9ac2a"
+  ],
+  "id": "n-c7e3c44a40e9ac2a"
+ },
+ {
+  "titulo": "Gustavo Carneiro vence final brasileira e é campeão em Punta del Este",
+  "resumo": "Gustavo Carneiro derrotou Diego Kohlrausch, principal favorito, por 6/2, 6/7 (6) e 6/2 nesta quinta-feira e conquistou o WC50 de Punta del Este, no Uruguai, torneio de tênis em cadeira de rodas. No juvenil, Lucas Rodrigues foi campeão ao vencer o também brasileiro Pedro Santos por 4/1 e 4/2. João Lucas Takaki ficou com o vice na classe quad.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Olimpíada Todo Dia",
+    "link": "https://www.olimpiadatododia.com.br/tenis/781931-gustavo-carneiro-leva-a-melhor-em-final-brasileira-e-conquista-o-itf-wc50/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T18:57:00Z",
+  "criadoEm": "2026-12-17T19:07:05Z",
+  "idsRobo": [
+   "c4f1714fa6a332bd"
+  ],
+  "id": "n-c4f1714fa6a332bd"
+ },
+ {
   "titulo": "ATP troca de CEO: David Lampitt assume em abril de 2027",
   "resumo": "A ATP anunciou nesta quinta-feira a troca de seu CEO. O italiano Eno Polo deixará o cargo em 31 de março de 2027 e será substituído no dia seguinte pelo britânico David Lampitt. A entidade mantém o foco no programa \"One Vision\".",
   "categoria": "ATP",
