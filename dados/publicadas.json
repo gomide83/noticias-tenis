@@ -1,5 +1,33 @@
 [
  {
+  "titulo": "Resumo do dia dos brasileiros – 17/12",
+  "resumo": "O Challenger de Blumenau terá três brasileiros nas quartas de final: Francisco D'Amorim, de 18 anos, que venceu a maior partida da carreira, Eduardo Ribeiro e Pedro Boscardin; em La Paz, Mateus Alves se juntou a Bruno Fernandez nas quartas. No feminino, Gabriela Cé perdeu só um game e está nas quartas do W35 de Lima, Thaisa Pedretti e Luiza Fullana avançaram às quartas do W50 de Punta Cana, e oito brasileiras seguem vivas no W15 de Mogi das Cruzes. No tênis em cadeira de rodas, Vitória Miranda conquistou o segundo título seguido em Punta del Este, onde Gustavo Carneiro venceu a final brasileira contra Diego Kohlrausch. Fora das quadras, Bia Haddad anunciou Larri Passos, ex-técnico de Guga, como novo treinador para 2027, e Thiago Wild definiu que começa o ano no qualificatório de Auckland antes do Australian Open. A virada de João Fonseca sobre Djokovic em Roland Garros ficou entre os três melhores jogos de Grand Slam do ano na eleição da ATP, e dois árbitros brasileiros foram promovidos ao Gold Badge, o nível máximo da arbitragem.",
+  "categoria": "Brasileiros",
+  "fontes": [],
+  "publicadoEm": "2026-12-18T00:07:12Z",
+  "criadoEm": "2026-12-18T00:07:12Z",
+  "idsRobo": [],
+  "id": "resumo-2026-12-17"
+ },
+ {
+  "titulo": "Laura Siegemund critica as regras de calendário da WTA e pede mudanças",
+  "resumo": "A alemã Laura Siegemund acredita que a WTA deveria rever as regras atuais de calendário do circuito feminino. O calendário do tênis tem sido um dos grandes temas de discussão da temporada.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/the-wta-tour-comes-under-criticism-for-its-current-rules-as-significant-change-called-for/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T00:00:00Z",
+  "criadoEm": "2026-12-18T00:07:12Z",
+  "idsRobo": [
+   "1c190f26f5a1512d"
+  ],
+  "id": "n-1c190f26f5a1512d"
+ },
+ {
   "titulo": "D'Amorim, Boscardin e Ribeiro garantem três brasileiros nas quartas em Blumenau",
   "resumo": "Três brasileiros estão nas quartas de final do Challenger 50 de Blumenau, em Santa Catarina, torneio no saibro com premiação de US$ 63 mil: Francisco D'Amorim, Pedro Boscardin e Eduardo Ribeiro. O destaque é D'Amorim, de apenas 18 anos, que disputa pela primeira vez um torneio dessa categoria.",
   "categoria": "Brasileiros",
