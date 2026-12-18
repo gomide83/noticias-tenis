@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "Quem foi o último britânico campeão do Australian Open antes de Murray",
+  "resumo": "Andy Murray nunca conquistou o Australian Open, apesar de cinco finais disputadas, e se aposentou com três títulos de Grand Slam. O site Tennishead relembra quem foi o último britânico a vencer a chave masculina de simples em Melbourne.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/the-last-british-man-to-win-the-australian-open-singles-title-after-andy-murrays-five-final-defeats/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T18:00:00Z",
+  "criadoEm": "2026-12-18T18:08:12Z",
+  "idsRobo": [
+   "b0d9e94fc06fd97e"
+  ],
+  "id": "n-b0d9e94fc06fd97e"
+ },
+ {
+  "titulo": "Tenista sérvia é suspensa por 18 anos por manipulação de resultados",
+  "resumo": "Uma tenista sérvia recebeu suspensão de 18 anos por manipulação de resultados, segundo a revista VEJA. A reportagem apresenta quem é a jogadora punida.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "VEJA",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcjJISm9HY3dYaEFpUFVZY0p6cFRpRTRVYXNqc1VkU3dteTEwZlBTckhjUHZBWDZPaF83bkhBTmhDZjF3U05kMHFvNmVOUTRUMWx3NzBhRzlCQm8wM25fX1pjZVBpLXhXVXduZVljV19TbzhjZGpyRXlvTDdNQlRFcWJRalAxNkk1U0JMcXRpNDl5MWU4OXdQZ3paVUJyQ1ZsX0E1NEZqS1lrSDFXUGlseWc0NA?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T17:50:38Z",
+  "criadoEm": "2026-12-18T18:08:12Z",
+  "idsRobo": [
+   "41b33cfccba5c4c0"
+  ],
+  "id": "n-41b33cfccba5c4c0"
+ },
+ {
   "titulo": "Conchita Martínez, técnica de Andreeva, é eleita treinadora do ano da WTA",
   "resumo": "A espanhola Conchita Martínez, ex-número 2 do mundo e atual treinadora da russa Mirra Andreeva, venceu o prêmio de Treinadora do Ano no WTA Awards. Ela se tornou a primeira a conquistar a premiação duas vezes.",
   "categoria": "WTA",
@@ -96,6 +132,24 @@
   "id": "n-5828ab710396a26a"
  },
  {
+  "titulo": "Kyrgios brinca que venceria Nagal na Austrália, mas não na Índia",
+  "resumo": "Na Índia para a World Tennis League, Nick Kyrgios foi perguntado se venceria hoje o companheiro de equipe Sumit Nagal, número 264 do mundo. Kyrgios disse que ganharia na Austrália, mas que na Índia não queria saber desse duelo; Nagal afirmou que seria um jogo equilibrado e que em Bangalore teria a torcida a favor. Kyrgios terminou 2026 na 920ª posição e sua próxima competição é o Kooyong Classic, a partir de 12 de janeiro.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/nick-kyrgios-says-thinks-could-160000663.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T16:00:00Z",
+  "criadoEm": "2026-12-18T18:08:12Z",
+  "idsRobo": [
+   "ef345eb5b69eb015"
+  ],
+  "id": "n-ef345eb5b69eb015"
+ },
+ {
   "titulo": "Thaisa Pedretti volta ao circuito e já está na semifinal em Punta Cana",
   "resumo": "Quase seis meses depois de deixar as competições por dificuldades financeiras e começar a trabalhar como treinadora, Thaisa Pedretti está de volta ao circuito profissional. A paulista de 27 anos é semifinalista do W50 de Punta Cana, na República Dominicana. \"Sempre fui batalhadora\", disse ela.",
   "categoria": "Brasileiros",
@@ -168,6 +222,24 @@
   "id": "n-209fd0a561d80258"
  },
  {
+  "titulo": "Os cinco maiores campeões da história do Australian Open masculino",
+  "resumo": "Com o Australian Open marcado para começar em 11 de janeiro, o Yahoo Sports relembra os cinco homens com mais títulos na história do torneio, o primeiro Grand Slam da temporada de 2027.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/five-men-most-australian-open-150000747.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T15:00:00Z",
+  "criadoEm": "2026-12-18T18:08:12Z",
+  "idsRobo": [
+   "1509817f0b237766"
+  ],
+  "id": "n-1509817f0b237766"
+ },
+ {
   "titulo": "Campeão do NextGen Finals, Landaluce faz pré-temporada na academia de Nadal",
   "resumo": "O espanhol Martín Landaluce, número 71 do mundo, faz a pré-temporada na Rafa Nadal Academy. Lá ele recebeu os cumprimentos de Nadal pelo título do NextGen Finals, conquistado na última semana.",
   "categoria": "ATP",
@@ -202,6 +274,24 @@
    "85140a6508b358a4"
   ],
   "id": "n-85140a6508b358a4"
+ },
+ {
+  "titulo": "Site defende Kenin, e não Serena, no último convite feminino do Australian Open",
+  "resumo": "O Australian Open já anunciou sete dos oito convites da chave feminina de simples, e Serena Williams estaria interessada em jogar em Melbourne em 2027. Um artigo do Tennishead defende que a última vaga vá para Sofia Kenin, campeã do torneio em 2020 e hoje 191ª do ranking. Para Serena, o texto sugere um convite nas duplas ao lado de Venus.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/american-player-receive-last-australian-140000834.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T14:00:00Z",
+  "criadoEm": "2026-12-18T18:08:12Z",
+  "idsRobo": [
+   "ffc0ebbd87d97f0e"
+  ],
+  "id": "n-ffc0ebbd87d97f0e"
  },
  {
   "titulo": "Vondrousova volta a criticar a ITIA após novo veto para ver o Australian Open",
@@ -298,6 +388,24 @@
    "af52617a87898731"
   ],
   "id": "n-af52617a87898731"
+ },
+ {
+  "titulo": "Estudo mostra que nem todo break point tem o mesmo peso no tênis",
+  "resumo": "Uma análise estatística sugere que a importância de um ponto muda conforme o placar, mesmo que os jogadores digam encarar todos da mesma forma. Segundo o texto, o mesmo golpe pode ter peso psicológico bem diferente dependendo do momento da partida.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/not-break-points-equal-score-130011676.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T13:00:11Z",
+  "criadoEm": "2026-12-18T18:08:12Z",
+  "idsRobo": [
+   "1e711d8ef9a03d4a"
+  ],
+  "id": "n-1e711d8ef9a03d4a"
  },
  {
   "titulo": "Zverev terá o número 1 garantido até março, mas há dúvidas se vai aproveitar",
@@ -586,6 +694,24 @@
    "838caa6452dea4c2"
   ],
   "id": "n-838caa6452dea4c2"
+ },
+ {
+  "titulo": "Artigo avalia que o tênis britânico vive momento pouco animador",
+  "resumo": "Um texto publicado no Yahoo Sports avalia que o tênis britânico não vive bom momento, depois de algumas das melhores décadas em quase um século. O artigo lembra o longo jejum de Grand Slams no masculino, encerrado por Andy Murray com o título do US Open.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/british-tennis-isn-t-bright-113052597.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T11:30:52Z",
+  "criadoEm": "2026-12-18T18:08:12Z",
+  "idsRobo": [
+   "ed45b5545c45240d"
+  ],
+  "id": "n-ed45b5545c45240d"
  },
  {
   "titulo": "Badosa critica comentários \"desnecessários\" de Svitolina e pede respeito",
