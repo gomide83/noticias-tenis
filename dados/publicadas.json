@@ -1,5 +1,113 @@
 [
  {
+  "titulo": "Há 44 anos, Chris Evert aplicava um duplo 6/0 em Tracy Austin",
+  "resumo": "Em 18 de dezembro de 1982, Chris Evert venceu Tracy Austin por 6/0 e 6/0 na semifinal do torneio de East Rutherford, em Nova Jersey. Foi a primeira vez na carreira que Austin sofreu um duplo 'pneu'.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tennis Majors",
+    "link": "https://www.tennismajors.com/wta-tour-news/december-18-1982-the-day-chris-evert-double-bagelled-tracy-austin-521900.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T02:06:23Z",
+  "criadoEm": "2026-12-18T02:07:11Z",
+  "idsRobo": [
+   "361a4ead0e7de34f"
+  ],
+  "id": "n-361a4ead0e7de34f"
+ },
+ {
+  "titulo": "Petkovic conta bastidores de entrevista com Serena Williams e Alcaraz no US Open",
+  "resumo": "A ex-tenista Andrea Petkovic contou como foi entrevistar Serena Williams e Carlos Alcaraz, que formaram dupla nas mistas do US Open de 2026.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/andrea-petkovic-shares-what-really-happened-when-she-interviewed-serena-williams-and-carlos-alcaraz-at-the-us-open/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T02:00:00Z",
+  "criadoEm": "2026-12-18T02:07:11Z",
+  "idsRobo": [
+   "6c7046d10bd11996"
+  ],
+  "id": "n-6c7046d10bd11996"
+ },
+ {
+  "titulo": "Dellavedova, que jogou 147 partidas em 2026, ganha convite para o Australian Open",
+  "resumo": "O australiano Matthew Dellavedova, número 190 do mundo, recebeu um convite para a chave principal do Australian Open. Ele disputou 147 partidas em 2026 e venceu 111 delas. O primeiro Grand Slam do ano começa em 17 de janeiro.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/tenista-147-partidas-ano-convite-australian-open/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T01:13:59Z",
+  "criadoEm": "2026-12-18T02:07:11Z",
+  "idsRobo": [
+   "c368f0b9f35f67f8"
+  ],
+  "id": "n-c368f0b9f35f67f8"
+ },
+ {
+  "titulo": "Alex Eala confirma participação no ASB Classic de 2027",
+  "resumo": "A filipina Alex Eala vai voltar ao ASB Classic, em Auckland, na Nova Zelândia, em 2027. Ela chegou às semifinais do torneio em 2026. Até hoje, só duas jogadoras asiáticas venceram a chave feminina do evento.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/only-two-asian-players-won-010000054.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T01:00:00Z",
+  "criadoEm": "2026-12-18T02:07:11Z",
+  "idsRobo": [
+   "0fe3d5717edd5386"
+  ],
+  "id": "n-0fe3d5717edd5386"
+ },
+ {
+  "titulo": "Zverev pode quebrar recorde histórico se vencer o Australian Open de 2027",
+  "resumo": "Alexander Zverev, que fez em 2026 a sua melhor temporada, espera repetir a campanha no Australian Open e ir ainda mais longe. Um título em Melbourne em 2027 faria o alemão quebrar um recorde histórico do torneio.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/time-record-alexander-zverev-break-010000409.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T01:00:00Z",
+  "criadoEm": "2026-12-18T02:07:11Z",
+  "idsRobo": [
+   "d240d5a4a828626e"
+  ],
+  "id": "n-d240d5a4a828626e"
+ },
+ {
+  "titulo": "Svitolina desiste da World Tennis League por motivos de saúde",
+  "resumo": "Elina Svitolina anunciou que não vai disputar a World Tennis League, torneio de exibição por equipes em Bengaluru, na Índia, citando problemas de saúde. A ucraniana não joga desde o vice-campeonato nas WTA Finals de 2026. A tenista disse estar muito decepcionada com a desistência.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/m-disappointed-elina-svitolina-shares-005133246.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T00:51:33Z",
+  "criadoEm": "2026-12-18T02:07:11Z",
+  "idsRobo": [
+   "866818faa50adc62"
+  ],
+  "id": "n-866818faa50adc62"
+ },
+ {
   "titulo": "Corretja não vê como impossível um 25º Grand Slam de Djokovic",
   "resumo": "O ex-número dois do mundo Alex Corretja, hoje comentarista da TV espanhola, disse que não considera impossível Novak Djokovic conquistar o 25º título de Grand Slam. O sérvio começará 2027 no ATP 250 de Adelaide, na Austrália, como preparação para o Australian Open.",
   "categoria": "ATP",
@@ -44,6 +152,24 @@
    "1c190f26f5a1512d"
   ],
   "id": "n-1c190f26f5a1512d"
+ },
+ {
+  "titulo": "Torneio de Estocolmo recusa proposta da ATP para sair do calendário",
+  "resumo": "Segundo o portal português Bola Amarela, o torneio de Estocolmo recusou uma proposta financeira alta da ATP, que pretendia retirá-lo do calendário do circuito.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjJrcVVEQU10ZWdWZXUxUW9FLXU5NDY3VURUSUEwcDhGaVVTVmxIeHd5LUVGNnU3bnJXandkNEpSMG9wbGhkUVFrYkhqR2tzMXdpN1BrdWpzZ2FJcnRYQ0YzN0ZLc2FWX0pMSkM3SkE0WU1zVG1sal9nZ3VmMGp0c3NBQ0ZPMndzQk9rU2NpdzRfeDJoZmRzLU9OQ3Y3a3RLUEU4ellmd21fRFlDQnh2LUlHakE?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T23:52:32Z",
+  "criadoEm": "2026-12-18T02:07:11Z",
+  "idsRobo": [
+   "1d88ab2c3e16ee8c"
+  ],
+  "id": "n-1d88ab2c3e16ee8c"
  },
  {
   "titulo": "D'Amorim, Boscardin e Ribeiro garantem três brasileiros nas quartas em Blumenau",
