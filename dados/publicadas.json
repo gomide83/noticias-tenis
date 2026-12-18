@@ -1,5 +1,330 @@
 [
  {
+  "titulo": "Berrettini segue com lesão no cotovelo e está fora do Australian Open",
+  "resumo": "Pelo segundo ano seguido, o italiano Matteo Berrettini não vai disputar o Australian Open. Ele anunciou nesta sexta-feira, nas redes sociais, que ainda não se recuperou de uma lesão no cotovelo direito. O ex-top 10, atual 42º do mundo, fez sua última partida de 2026 na Copa Davis.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/berrettini-segue-com-lesao-no-cotovelo-e-nao-joga-melbourne.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/matteo-berrettini-releases-statement-withdraws-120025871.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/australian-open-sofre-nova-baixa-ultima-hora/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T12:12:08Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "9c1e0c1fc3fbaac1",
+   "1b3a478e90cd8da0",
+   "564319cb74824f3d"
+  ],
+  "id": "n-9c1e0c1fc3fbaac1"
+ },
+ {
+  "titulo": "Djokovic tenta voltar ao top 10 em 2027",
+  "resumo": "Aos 39 anos e com 24 títulos de Grand Slam, Novak Djokovic terminou todas as temporadas entre os dez melhores de 2018 a 2025. Em 2026, porém, encerrou o ano fora do top 10, em 12º, e busca recuperar a marca na nova temporada.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/recorde-djokovic-buscara-bater-nova-temporada/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T11:58:41Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "bc84a0316716c73f"
+  ],
+  "id": "n-bc84a0316716c73f"
+ },
+ {
+  "titulo": "Stefani, Luz, Matos e Melo estão confirmados nas duplas do Australian Open",
+  "resumo": "O Brasil terá quatro representantes nas chaves de duplas do Australian Open, que será disputado de 17 a 31 de janeiro. Luisa Stefani, Orlando Luz, Rafael Matos e Marcelo Melo aparecem nas listas divulgadas pela organização. Na chave feminina, Stefani é a única brasileira.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/stefani-luz-matos-e-melo-confirmados-no-australian-open.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/stefani-luz-matos-melo-australian-open/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T11:49:21Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "30a3a1e26874241e",
+   "7017d0a1feb34335"
+  ],
+  "id": "n-30a3a1e26874241e"
+ },
+ {
+  "titulo": "Alcaraz dá conselhos a Guto Miguel sobre o início da carreira profissional",
+  "resumo": "Carlos Alcaraz deu conselhos ao brasileiro Guto Miguel sobre o começo da carreira profissional no tênis, segundo o portal Poder Goiás. Os dois se enfrentaram em uma exibição em São Paulo no último sábado.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Poder Goiás",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWXBUTlRHYWs2VUlxMVd2SXZFMFFaVVdCX1RQVWRBX2hYYl9vbV9PTkZXaVVmSzBteThOZ1cwRnZYNzludFFnWDd5MkI5Tm9qN3RwcVpjeTFRX3Y0UjJKREhpTDlvMGZXNVlqTGtWd0FZQVR4alZoRXAtdzRvbThyNDZzQjdxWEhPbkp0NlRSdnJpbXJ6UmdSYzNQa1VmWURELW1ZbW9JdjRnT1hfWUhMT1FmSXo1ZDF1dnY5SmhQNjc2YlBMQlB2enZyRXk4eml3TG9nQg?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T11:47:00Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "5f523530fac34cb6"
+  ],
+  "id": "n-5f523530fac34cb6"
+ },
+ {
+  "titulo": "Medvedev diz que ainda viaja de classe econômica e em companhias low cost",
+  "resumo": "Daniil Medvedev, quinto do mundo, disse ao site russo Sports.ru que não paga por primeira classe nem executiva. Segundo ele, ainda usa companhias aéreas de baixo custo em voos pela Europa.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/medvedev-ainda-viaja-classe-economica-lowcost/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T11:40:43Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "838caa6452dea4c2"
+  ],
+  "id": "n-838caa6452dea4c2"
+ },
+ {
+  "titulo": "Badosa critica comentários \"desnecessários\" de Svitolina e pede respeito",
+  "resumo": "Paula Badosa criticou comentários de Elina Svitolina, que chamou de desnecessários, e pediu respeito. \"Como mulher, com as críticas, acho que todas deveríamos nos apoiar\", disse a espanhola ao Tennis365.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/elina-svitolinas-unnecessary-comments-criticised-paula-badosa-respect",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T11:30:51Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "79e3fe9f78550b74"
+  ],
+  "id": "n-79e3fe9f78550b74"
+ },
+ {
+  "titulo": "Nadal recebe defesa após comentários polêmicos sobre Djokovic",
+  "resumo": "Rafael Nadal foi criticado na semana passada por declarações breves sobre Novak Djokovic e as chances do sérvio em Grand Slams. Agora, o espanhol recebeu manifestações de apoio, segundo o Yahoo Sports e o Tennis365.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/rafael-nadal-defended-recent-controversial-113000722.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "SAPO",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVc5R1pPc3dVTmhGb1BZeGJnNmFXcDFPVFJJVlZDcVhhTDdyU3JVVHFKQTNzbXB1SU15YnJXa001bnlFRmxiUE1XNWRSVlBMT1dOa1VTSkp3NzNSMno3eUM0TG85ajlZS3FPTXJqT19hbTFtZHlCQlkyUHpnNUV6cGRRaHdGMzViUjNva01IRFQ0d29yRGctVTB5NThLWVdsZ29tTQ?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/shutting-up-rafael-nadal-defended-novak-djokovic-grand-slam-furore",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T11:30:00Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "0c40ce2c9550a09c",
+   "c2075dd86d6ccac8",
+   "08e515658ce6906a"
+  ],
+  "id": "n-0c40ce2c9550a09c"
+ },
+ {
+  "titulo": "Alcaraz explica sua força mental: \"Odeio perder em qualquer coisa\"",
+  "resumo": "De volta à Espanha após a exibição contra Guto Miguel em São Paulo, Carlos Alcaraz atribuiu sua força mental à dificuldade de aceitar derrotas. A declaração foi dada durante um evento promocional nesta quinta-feira, em Múrcia.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/alcaraz-destaca-forca-mental-odeio-perder-em-qualquer-coisa.html",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/carlos-alcaraz-i-hate-losing/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T11:23:58Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "924a24fddbf79121",
+   "6a4afa6865a22310"
+  ],
+  "id": "n-924a24fddbf79121"
+ },
+ {
+  "titulo": "Rennae Stubbs rebate crítica aos ganhos de Serena Williams em 2026",
+  "resumo": "Rennae Stubbs, técnica de Serena Williams, defendeu a americana depois que um crítico questionou seus ganhos de US$ 40,2 milhões em 2026. Stubbs comparou o caso ao de Michael Jordan.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/same-michael-jordan-serena-williams-101810997.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T10:18:10Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "534c731e8c261114"
+  ],
+  "id": "n-534c731e8c261114"
+ },
+ {
+  "titulo": "Corretja diz que Djokovic venceria um Slam que começasse na quarta rodada",
+  "resumo": "Àlex Corretja afirmou que, se um Grand Slam começasse a partir da quarta rodada, Novak Djokovic seria o campeão, segundo o Tennis World Italia.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLURXR0MwMlA1anpmdkdtZnh3VC1pXzJCdWpuZlYtNGpDeGhocmQyM1NwbGh1LTFGZHRkTWRJc29CX0ZkZDNwVUxaN2xCNXlUS3ZKWHczMDNGbXZpNmh6ejRYZ1YxQzc5eHlCdHhGckV1aGU0LWowWXh2UlA0dGNJQS1FNTFfS1h6eVdfTmxzQ0NnOUJ3VEZpRnJyVnFpOUFpeXVhZUxYVFRBSV94dG1xOXJnNEhETnFVeGw4azBfUW1UeVQ4a0JNQ2lZczdlZ0g2a095UXE0RU5lQlNPOFdlYllQUUIyOHoz?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T10:00:43Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "46797d98fb42a219"
+  ],
+  "id": "n-46797d98fb42a219"
+ },
+ {
+  "titulo": "Larri Passos vai treinar Bia Haddad em 2027",
+  "resumo": "Segundo o R7 Esportes, o técnico Larri Passos vai trabalhar com Bia Haddad Maia na temporada de 2027.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "R7 Esportes",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU50XzkteWlJdlZtdERaem80dlItY2xNa2FVbHo0NE0zSTJ5aERfLTB3NHc3TElXVF8yZ0ZRel8yQVFMUTFob24tQmJpa2Q0SG8yYnczM2s4NWdhLTBTaXpac2ZWMV85aHFZVHVNQVRrZDhrZlh5WmZEZ0o1czAtdGZNWVpxbW9tUVhHLWhrX0RWYmtwaEFrYklMR3ZKWG5EOWc?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T10:00:00Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "d3f3817001c6e6d5"
+  ],
+  "id": "n-d3f3817001c6e6d5"
+ },
+ {
+  "titulo": "Mouratoglou diz que Sinner e Alcaraz batem mais forte que o Big 3",
+  "resumo": "O técnico Patrick Mouratoglou afirmou que Jannik Sinner e Carlos Alcaraz batem na bola com mais força do que Federer, Nadal e Djokovic, e disse que os números comprovam isso, segundo o Tennis World Italia.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis World Italia",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaTZwRTNBT1RlY05pR3dsTHlkQ1FNS1BDcmh6RjVCYWFtR2htLU9ZeEwwMWNCYkI3R0J3WmtFZ21MQWZZYTNsNDdYNVoyUC1USHp0NkR3blp2S3hhdjJxa1lEZ0o0UW8xeGhpUk9PUlFXSWhMSGJLcnZWNG9sNkVxWm9IY2pQY3c2NGFTQmcxeU5RaF9LVUVZbmtSMVZDQk0wcC1OTWh6TlpILVZXdmxibV9xTDY4cG1oWDJycmV6b2FGUmR6SVN3TElUWi1TaFQxVklkdVRza1hiaXg0ZG1obTlGeXM2VVdBU0xjLXMzcw?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T09:02:00Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "3e1203ae49762c54"
+  ],
+  "id": "n-3e1203ae49762c54"
+ },
+ {
+  "titulo": "Kyrgios fica fora da lista de convites da chave principal do Australian Open",
+  "resumo": "Nick Kyrgios, ex-top 15, teve o pedido de convite rejeitado para a chave principal do Australian Open, que começa em 17 de janeiro. O australiano não está entre os oito homens que receberam wildcard. Ele não joga a chave de simples em Melbourne há quase dois anos.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/australian-open-wildcards-confirmed-nick-kyrgios-absent-surprising-reason",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/kyrgios-rejeitado-australian-open/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-nick-kyrgios-australian-open-singles-comeback-in-doubt-after-unusual-wildcard-decision/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/nick-kyrgios-playing-australian-open-022458604.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T09:00:57Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "be2083176bf4108b",
+   "d4db0371277c1785",
+   "39dba73c979415c3",
+   "7ae31fd228fc8fee",
+   "1fff769558bc34a5"
+  ],
+  "id": "n-be2083176bf4108b"
+ },
+ {
+  "titulo": "WTA começa a demitir funcionários apesar de público e prêmios recordes",
+  "resumo": "A WTA iniciou demissões de funcionários, segundo o EssentiallySports, mesmo com recordes de público e de premiação. Sete das dez atletas mais bem pagas de 2026, na lista da Sportico, são tenistas, com Coco Gauff no topo, mas isso não reforça o caixa da entidade.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-wta-begins-employee-layoffs-despite-record-attendance-and-prize-money-for-one-reason/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T06:09:11Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "173b2d3f6f34e17d"
+  ],
+  "id": "n-173b2d3f6f34e17d"
+ },
+ {
+  "titulo": "Serena diz que não foi justo contar um segredo a Venus na final do AO de 2017",
+  "resumo": "Serena Williams disse se arrepender de ter compartilhado um grande segredo com a irmã Venus durante o Australian Open de 2017, quando as duas fizeram a final. \"Não foi justo\", afirmou, segundo o EssentiallySports.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-it-wasnt-fair-serena-williams-regrets-sharing-biggest-secret-with-sister-venus-during-twenty-seventeen-australian-open/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-18T04:38:04Z",
+  "criadoEm": "2026-12-18T12:23:31Z",
+  "idsRobo": [
+   "d58309eaa6692723"
+  ],
+  "id": "n-d58309eaa6692723"
+ },
+ {
   "titulo": "Há 44 anos, Chris Evert aplicava um duplo 6/0 em Tracy Austin",
   "resumo": "Em 18 de dezembro de 1982, Chris Evert venceu Tracy Austin por 6/0 e 6/0 na semifinal do torneio de East Rutherford, em Nova Jersey. Foi a primeira vez na carreira que Austin sofreu um duplo 'pneu'.",
   "categoria": "Outros",
