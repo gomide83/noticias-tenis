@@ -1,5 +1,23 @@
 [
  {
+  "titulo": "Corretja não vê como impossível um 25º Grand Slam de Djokovic",
+  "resumo": "O ex-número dois do mundo Alex Corretja, hoje comentarista da TV espanhola, disse que não considera impossível Novak Djokovic conquistar o 25º título de Grand Slam. O sérvio começará 2027 no ATP 250 de Adelaide, na Austrália, como preparação para o Australian Open.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/corretja-sobre-25-grand-slam-djokovic-nao-e-impossivel/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-18T00:22:19Z",
+  "criadoEm": "2026-12-18T00:37:06Z",
+  "idsRobo": [
+   "32f9a7c1a40f1acb"
+  ],
+  "id": "n-32f9a7c1a40f1acb"
+ },
+ {
   "titulo": "Resumo do dia dos brasileiros – 17/12",
   "resumo": "O Challenger de Blumenau terá três brasileiros nas quartas de final: Francisco D'Amorim, de 18 anos, que venceu a maior partida da carreira, Eduardo Ribeiro e Pedro Boscardin; em La Paz, Mateus Alves se juntou a Bruno Fernandez nas quartas. No feminino, Gabriela Cé perdeu só um game e está nas quartas do W35 de Lima, Thaisa Pedretti e Luiza Fullana avançaram às quartas do W50 de Punta Cana, e oito brasileiras seguem vivas no W15 de Mogi das Cruzes. No tênis em cadeira de rodas, Vitória Miranda conquistou o segundo título seguido em Punta del Este, onde Gustavo Carneiro venceu a final brasileira contra Diego Kohlrausch. Fora das quadras, Bia Haddad anunciou Larri Passos, ex-técnico de Guga, como novo treinador para 2027, e Thiago Wild definiu que começa o ano no qualificatório de Auckland antes do Australian Open. A virada de João Fonseca sobre Djokovic em Roland Garros ficou entre os três melhores jogos de Grand Slam do ano na eleição da ATP, e dois árbitros brasileiros foram promovidos ao Gold Badge, o nível máximo da arbitragem.",
   "categoria": "Brasileiros",
@@ -104,6 +122,24 @@
    "f1eb6f99b6c6d54c"
   ],
   "id": "n-017823c5ec577a4b"
+ },
+ {
+  "titulo": "Kauany Rodrigues e Gabriela Soares vão às quartas em Mogi das Cruzes",
+  "resumo": "O Brasil Tennis Classic voltou às quadras de saibro do Kosmos Clube, em Mogi das Cruzes, após um dia de pausa. As jovens brasileiras Kauany Rodrigues, de 15 anos, e Gabriela Soares, de 18, venceram de virada e avançaram às quartas de final da chave principal.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/jovens-brasileiras-brilham-mogi-das-cruzes/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-17T22:49:17Z",
+  "criadoEm": "2026-12-18T00:37:06Z",
+  "idsRobo": [
+   "f1eb6f99b6c6d54c"
+  ],
+  "id": "n-f1eb6f99b6c6d54c"
  },
  {
   "titulo": "Thaisa Pedretti e Luiza Fullana vão às quartas do W50 de Punta Cana",
