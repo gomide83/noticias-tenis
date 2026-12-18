@@ -1,20 +1,207 @@
 {
- "atualizadoEm": "2026-12-18T00:58:52Z",
+ "atualizadoEm": "2026-12-18T06:30:13Z",
  "totalFontes": 22,
  "fontesComFalha": [
-  "Tenis News",
   "L'Équipe"
  ],
  "vistos": {
-  "5373d72c87a24ee3": "2026-12-08T03:46:53Z",
   "1136136ee670c9ae": "2026-12-09T13:36:00Z",
   "80f727c3bb9ec686": "2026-12-10T04:37:41Z",
   "af53c583a8a2215f": "2026-12-12T04:08:36Z",
   "d76863300539b3f3": "2026-12-15T11:58:40Z",
   "4fa7046b9e0b018b": "2026-12-16T05:53:32Z",
-  "942d25ee49db1467": "2026-12-17T03:30:35Z"
+  "942d25ee49db1467": "2026-12-17T03:30:35Z",
+  "361a4ead0e7de34f": "2026-12-18T06:30:13Z"
  },
  "noticias": [
+  {
+   "titulo": "December 18, 1982: The day Chris Evert double-bagelled Tracy Austin",
+   "link": "https://www.tennismajors.com/wta-tour-news/december-18-1982-the-day-chris-evert-double-bagelled-tracy-austin-521900.html",
+   "fonte": "Tennis Majors",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-18T06:30:13Z",
+   "trecho": "Every day Tennis Majors looks back at the biggest moments in tennis history. Today, we go back to 1982 to witness how Chris Evert gave Tracy Austin the first double bagel of her career in the semi-finals of the East Rutherford tournament, in New Jersey",
+   "id": "361a4ead0e7de34f",
+   "coletadoEm": "2026-12-18T06:30:13Z",
+   "dataEstimada": true
+  },
+  {
+   "titulo": "WTA Begins Employee Layoffs Despite Record Attendance and Prize Money for One Reason",
+   "link": "https://www.essentiallysports.com/tennis-news-wta-begins-employee-layoffs-despite-record-attendance-and-prize-money-for-one-reason/",
+   "fonte": "EssentiallySports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-18T06:09:11Z",
+   "trecho": "When Sportico published its list of the highest-paid female athletes for 2026, seven of the Top-10 were tennis players, with Coco Gauff taking the top spot. However, individual earnings are not replenishing the WTA cash reserves, as the organization faces a significant financial challenge. Alarm bells were already ringing when the Telegraph reported a $23 […] The post WTA Begins Employee Layoffs Despite Record Attendance and Prize Money for One Reason appeared first on EssentiallySports .",
+   "id": "173b2d3f6f34e17d",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "“Poderia convencer todos de que é Robert De Niro”: Medvedev fala sobre Djokovic",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVWd3M0NtRno3X3RaTVBxaGoyNUZCZm9rV1lqR1VpaEF2OFdtZHlhM1I2bm15SGRjNkw4d0xjNndDdl8xdFJDV3NVQmtwYUpCTWo2My04NnRQd1l4NDVVOTlBSXNGUHEwbk50bnpfSVpuSVZObV9iZnBWTjFuUnRDVWpFbzRHRVp5SGdYdnFjdEE1OU9tMEhSRFBnLWtKX3dDX1l5OXpFTXFWaF9GRzRkamIyVXlqcDg2YUUzVkM3QmY5TE1FMHVBX3JyRmZiZmN5dXR5QTVkcFRQZll2bTh6S01rUlZTZw?oc=5",
+   "fonte": "Tennis World Italia",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-18T06:00:34Z",
+   "trecho": "",
+   "id": "85d69288f258057a",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "Australian Open wildcards: Which players have secured 2027 main draw entry?",
+   "link": "https://sports.yahoo.com/tennis/articles/australian-open-wildcards-players-secured-033825771.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-18T05:11:37Z",
+   "trecho": "Every Australian Open, eight men and eight women are given the opportunity to compete in the main draw when they wouldn't else be able to.",
+   "id": "1fff769558bc34a5",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "“It Wasn’t Fair”- Serena Williams Regrets Sharing Biggest Secret With Sister Venus During 2017 Australian Open",
+   "link": "https://www.essentiallysports.com/tennis-news-it-wasnt-fair-serena-williams-regrets-sharing-biggest-secret-with-sister-venus-during-twenty-seventeen-australian-open/",
+   "fonte": "EssentiallySports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-18T04:38:04Z",
+   "trecho": "The occasion of the 2017 Australian Open final was grand for both Serena and Venus Williams, even though the sisters had contested eight Major finals before that. Not to mention, a Grand Slam final between the two was no longer considered a possibility, given the elder Williams was going through a lean patch in her […] The post “It Wasn’t Fair”- Serena Williams Regrets Sharing Biggest Secret With Sister Venus During 2017 Australian Open appeared first on EssentiallySports .",
+   "id": "d58309eaa6692723",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "Luiza Fullana vence favorita em batalha de quatro horas em Punta Cana",
+   "link": "https://www.tenisnews.com.br/fullana-vence-favorita-batalha-quatro-horas-punta-cana/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-18T03:24:11Z",
+   "trecho": "Atleta da ADK Tennis/Playtennis/Brasília, a brasiliense Luiza Fullana se garantiu nas quartas de final do W50 de Punta Cana, na República Dominicana, evento sobre o piso de saibro com premiação de US$ 40 mil. A brasileira derrotou a francesa Margaux Rouvroy, 340ª colocada e sexta favorita, por 2 sets a 1 com parciais de 2/6 […]",
+   "id": "f6ebcebcd61f1f9b",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "Why Rafael Jodar should now be compared to Novak Djokovic as he wins ATP Breakthrough of the Year Award",
+   "link": "https://sports.yahoo.com/tennis/articles/why-rafael-jodar-now-compared-030000891.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-18T03:00:00Z",
+   "trecho": "Rafael Jodar’s name has already been written into tennis’ history books. Jodar was named the ATP Breakthrough of the Year Award winner for 2026, joining...",
+   "id": "80107ace87776a46",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "Kyrgios é rejeitado no Australian Open",
+   "link": "https://www.tenisnews.com.br/kyrgios-rejeitado-australian-open/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-18T02:44:23Z",
+   "trecho": "O tenista australiano Nick Kyrgios, ex-top 15 do mundo, teve seu pedido de convite rejeitado para a chave principal do Australian Open, o primeiro Grand Slam da temporada, disputado em Melbourne, a partir de 17 de janeiro. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! A organização deu wild-cards para Matthew Dellavedova, que […]",
+   "id": "d4db0371277c1785",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "Luisa Stefani, Orlando Luz, Rafa Matos e Melo disputam o Australian Open",
+   "link": "https://www.tenisnews.com.br/stefani-luz-matos-melo-australian-open/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-18T02:24:30Z",
+   "trecho": "Quatro brasileiros estão garantidos na chave de duplas do Australian Open após as listas serem divulgadas nesta quinta-feira pela organização do Grand Slam que começa em 17 de janeiro. Na chave feminina a única representante é Luisa Stefani que será a cabeça de chave 2 ao lado da canadense Gabriela Dabrowski. As duas foram semifinalistas […]",
+   "id": "7017d0a1feb34335",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "Andrea Petkovic shares what really happened when she interviewed Serena Williams and Carlos Alcaraz at the US Open",
+   "link": "https://sports.yahoo.com/tennis/articles/andrea-petkovic-shares-really-happened-020000276.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-18T02:00:00Z",
+   "trecho": "Serena Williams and Carlos Alcaraz played mixed doubles together at the 2026 US Open. Arguably the greatest women’s tennis player of all time teamed up...",
+   "id": "8c6d6f872d204159",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "Sinner precisará aprimorar seu jogo para desafiar Alcaraz, diz ex-Nº 1",
+   "link": "https://www.tenisnews.com.br/sinner-precisara-aprimorar-jogo-desafiar-alcaraz/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-18T01:47:35Z",
+   "trecho": "Mats Wilander, ex-número 1 do mundo entre 1988 e 1989, opinou ao Eurosport que Jannik Sinner vai precisar aprimorar seu jogo para desafiar Carlos Alcaraz durante a temporada de 2027. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! O italiano está afastado desde julho quando venceu Wimbledon e passou por cirurgia no mês […]",
+   "id": "5b132314d75f6185",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "“How Does Carlos Alcaraz Not Win This?” – Fans React With Disbelief as Jannik Sinner Takes ATP Fans’ Favorite Award",
+   "link": "https://sports.yahoo.com/tennis/articles/does-carlos-alcaraz-not-win-012131603.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-18T01:21:31Z",
+   "trecho": "Fans on Thursday expressed disbelief after Jannik Sinner won the ATP Fans’ Favorite Singles Award, questioning how Carlos Alcaraz missed out on the honor. The result sparked debate among tennis followers, with many arguing that the Spaniard deserved the recognition.",
+   "id": "cb05ceb838ba747e",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "Tenista que jogou impressionantes 147 partidas no ano ganha convite para o Australian Open",
+   "link": "https://www.tenisnews.com.br/tenista-147-partidas-ano-convite-australian-open/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-18T01:13:59Z",
+   "trecho": "O tenista australiano Matthew Dellavedova, número 190 do mundo, e que jogou 147 partidas em 2026, vencendo 111 delas, foi premiado, na noite desta quinta-feira, com um convite para a chave principal do Australian Open, o primeiro Grand Slam do ano, que começa no dia 17 de janeiro. O jogador venceu, na semana passada, seu […]",
+   "id": "c368f0b9f35f67f8",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "The only two Asian players who have won the ASB Classic women’s event ahead of Alex Eala’s 2027 participation",
+   "link": "https://sports.yahoo.com/tennis/articles/only-two-asian-players-won-010000054.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-18T01:00:00Z",
+   "trecho": "Alex Eala’s return to the ASB Classic has been confirmed. Eala, who reached the semi-finals at the 2026 event, will compete at the 2027 tournament...",
+   "id": "0fe3d5717edd5386",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "The all-time record Alexander Zverev would break if he won the 2027 Australian Open",
+   "link": "https://sports.yahoo.com/tennis/articles/time-record-alexander-zverev-break-010000409.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-18T01:00:00Z",
+   "trecho": "Alexander Zverev will hope to replicate his 2026 campaign next year and potentially go even further. The German had, by far, his best season on...",
+   "id": "d240d5a4a828626e",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "“I’m So Disappointed” – Elina Svitolina Shares Health Update Weeks After Gael Monfils Separation Interview Sparks Backlash",
+   "link": "https://sports.yahoo.com/tennis/articles/m-disappointed-elina-svitolina-shares-005133246.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-18T00:51:33Z",
+   "trecho": "Elina Svitolina has announced her withdrawal from this year’s World Tennis League, the team tennis exhibition tournament in Bengaluru, India, citing health concerns. Svitolina has not played since her runner-up finish at the 2026 WTA Finals, and a viral video interview she did with fellow Ukrainian and journalist Dmitry Gordon sparked backlash against her from the tennis community, particularly because of remarks she made about her estranged husband, French ATP icon Gael Monfils.",
+   "id": "866818faa50adc62",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "Pedro Boscardin vai às quartas em Blumenau (SC) e busca retorno ao top 300",
+   "link": "https://www.tenisnews.com.br/boscardin-vai-as-quartas-blumenau-busca-top-300/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-18T00:44:53Z",
+   "trecho": "Pedro Boscardin, número 315 do mundo, se classificou, na noite desta quinta-feira, para as quartas de final do Challenger 50 de Blumenau (SC), evento sobre o piso de saibro com premiação de US$ 63 mil. O catarinense, que joga perto de sua casa, Joinville, derrotou o brasileiro Gabriel Schenekenberg, 852º colocado, por 7/5 6/0 e […]",
+   "id": "391a6ad8b165b388",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
   {
    "titulo": "Corretja sobre 25º Grand Slam de Djokovic: ‘Não é impossível’",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeTZ4cm5QOUUwc01HR09YLWppZHBuYWhjNnhCbDVreTItaTZtaERNUjVYWmVHNjRBSmFTbGVuNGNXSmlJY1dJbzFPVF9PVUxaVVZsYTI1VW5hcXBVTDVJSzRaOEJTYUdZallmY1ZHblRGSnAyemNtUW9hSmI1b0xuXzhOVFVydFBBN1RGLQ?oc=5",
@@ -25,6 +212,17 @@
    "trecho": "",
    "id": "26a3d46d5a365d11",
    "coletadoEm": "2026-12-18T00:58:52Z"
+  },
+  {
+   "titulo": "Sinner é eleito o favorito dos adeptos pelo quarto ano consecutivo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUJvQkRDLVlMM2FLV2cxdzJ3bngzUEtsbDZrLXFrMThvbDVnX09GZlhVZUxuN3lnZHhUYTVDVHdPYU5YZWlvQTRCQ3lQSHk3SWFGamF3VkFLOWMycEpmWkFUd21JLUJaYU9KZHF0QUFyNFhYbDYwaERiSWJlSE56LWRKN09HWTgwOHhSNi05S1J1SkE?oc=5",
+   "fonte": "Bola Amarela",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-18T00:07:32Z",
+   "trecho": "",
+   "id": "9109715f0ec2c281",
+   "coletadoEm": "2026-12-18T06:30:13Z"
   },
   {
    "titulo": "The WTA Tour comes under criticism for its current rules as significant change called for",
@@ -47,6 +245,17 @@
    "trecho": "",
    "id": "7f0044ad9c06146d",
    "coletadoEm": "2026-12-18T00:58:52Z"
+  },
+  {
+   "titulo": "Torneio de Estocolmo recusou avultada proposta do ATP que pretendia retirá-lo do calendário",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjJrcVVEQU10ZWdWZXUxUW9FLXU5NDY3VURUSUEwcDhGaVVTVmxIeHd5LUVGNnU3bnJXandkNEpSMG9wbGhkUVFrYkhqR2tzMXdpN1BrdWpzZ2FJcnRYQ0YzN0ZLc2FWX0pMSkM3SkE0WU1zVG1sal9nZ3VmMGp0c3NBQ0ZPMndzQk9rU2NpdzRfeDJoZmRzLU9OQ3Y3a3RLUEU4ellmd21fRFlDQnh2LUlHakE?oc=5",
+   "fonte": "Bola Amarela",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-17T23:52:32Z",
+   "trecho": "",
+   "id": "1d88ab2c3e16ee8c",
+   "coletadoEm": "2026-12-18T06:30:13Z"
   },
   {
    "titulo": "Cinco brasileiros estão nas quartas dos Challengers de Blumenau e La Paz",
@@ -126,6 +335,17 @@
    "coletadoEm": "2026-12-18T00:58:52Z"
   },
   {
+   "titulo": "Jovens brasileiras brilham e vão às quartas em Mogi das Cruzes",
+   "link": "https://www.tenisnews.com.br/jovens-brasileiras-brilham-mogi-das-cruzes/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-17T22:49:17Z",
+   "trecho": "Após um dia de pausa, o Brasil Tennis Classic voltou a movimentar as quadras de saibro do Kosmos Clube, em Mogi das Cruzes, com histórias de superação e importantes conquistas para jovens tenistas. Kauany Rodrigues, de 15 anos, e Gabriela Soares, de 18, venceram de virada e avançaram na chave principal, alcançando resultados importantes em […]",
+   "id": "f1eb6f99b6c6d54c",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
    "titulo": "Medvedev compartilha regra da Fórmula 1 que poderia melhorar o tênis",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkY3OVktUWk2NTNhZm1wam5OOXJGdzJTdEY2MF9MUGFJVlQwRUFhbGlFQjh1YVZEVjJPZ01yUS1YdXRnNGZuTThtbXNMWkZ3c2E5ZlF3eHBucENVZ3Z4bGF6aXc3bVhSelpCUGkyZkFfb056Q1U4UE8yWXdIZjgyaDZsVUNVaG5Da09xMWNmNjlTRWc3U0E?oc=5",
    "fonte": "Tenis News",
@@ -157,6 +377,17 @@
    "trecho": "Serena Williams não ganhou nenhum título na temporada nas disputas de simples e nem nas duplas, ...",
    "id": "b34388da3e897ed9",
    "coletadoEm": "2026-12-18T00:58:52Z"
+  },
+  {
+   "titulo": "Tudo sobre WTA Finals",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hUmN3bUI3d3hLVmkzOWVrSi1ZSHJ3OVZrM3g5eGVwRDdUeHJTeUFaNlRxc2hwYWFMV0hKank1NmRfLWdUWXljVmF6UV91WWxZTHFqWEtlbXJ2eUNpbWJlNG5jc2ZKTXd6cXlfMg?oc=5",
+   "fonte": "CNN Brasil",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-17T22:07:58Z",
+   "trecho": "",
+   "id": "19ac1a75c070ec99",
+   "coletadoEm": "2026-12-18T06:30:13Z"
   },
   {
    "titulo": "Juan Carlos Ferrero told where he really needs to work on Ben Shelton’s game as weakness identified",
@@ -212,6 +443,28 @@
    "trecho": "",
    "id": "f74810ecd2bb8614",
    "coletadoEm": "2026-12-18T00:58:52Z"
+  },
+  {
+   "titulo": "Thiago Wild envia mensagem para Thiago Monteiro após anúncio de cearense",
+   "link": "https://www.tenisnews.com.br/thiago-wild-envia-mensagem-para-thiago-monteiro-apos-anuncio-de-cearense/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-17T21:05:59Z",
+   "trecho": "O paranaense Thiago Seyboth Wild, número 2 do Brasil e 87º do mundo, compartilhou a publicação do cearense Thiago Monteiro, na qual anuncia que 2027 será seu último ano como tenista profissional, e deixou uma mensagem ao companheiro de Copa Davis. “Thiago, você é gigante, merece todo o apoio e carinho que você tem”, escreveu […]",
+   "id": "b7529b9a9aa37816",
+   "coletadoEm": "2026-12-18T06:30:13Z"
+  },
+  {
+   "titulo": "Mateus Alves vai às 4ªs em La Paz e sobe no ranking",
+   "link": "https://www.tenisnews.com.br/mateus-alves-vai-as-4as-em-la-paz-e-sobe-no-ranking/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-17T21:02:09Z",
+   "trecho": "O paulista Mateus Alves, 381º do ranking da ATP, está de volta às quartas de final do Challenger 50 de La Paz, na Bolívia, uma semana após fazer semifinal em outro Challenger na capital boliviana e garantiu novo salto no ranking. Mateus Alves precisou de 1h27 para superar o venezuelano Brandon Perez, 1325º, com placar […]",
+   "id": "ad15f556ceee46ad",
+   "coletadoEm": "2026-12-18T06:30:13Z"
   },
   {
    "titulo": "How Qinwen Zheng can show Jack Draper the way at the Australian Open in 2027",
@@ -5956,325 +6209,6 @@
    "publicadoEm": "2026-12-15T06:30:35Z",
    "trecho": "Novak Djokovic has now confirmed when he will make his 2027 debut. The post Novak Djokovic’s Australian Open gamble as he makes crucial schedule decision appeared first on Tennis365 .",
    "id": "7ad136249c854274",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Jannik Sinner alinha com Carlos Alcaraz enquanto John McEnroe propõe mudança radical nas regras do Grand Slam",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTVZyckVSREo5Q1FVU0RZWU85N2JKTmZadFlMN2hEYldVekdBRXRpaTR6cW9tdmtScVRnRkFmSmFUbmFvSmJlM2s1SXlHRjhsSXVWMFcxRnp4bktWeDRyaHdlTlVNMndZa2MzVUttemhQeFFjaWFaS2tNdzlHZEhmSU9FT2tzUk5ialBxRHhMUDBldjZUQjBuU0drY1hMRHFGWGNHbmRTT0RBbzVQNGVkYmJkYXRTOVE3T0FUcnVRRlVTc1hYb3Z2Y21WQlhiUHRLLWFUZVdseVM?oc=5",
-   "fonte": "Lente Desportiva",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T06:30:00Z",
-   "trecho": "",
-   "id": "b51ea8b16555dbcc",
-   "coletadoEm": "2026-12-16T05:53:32Z"
-  },
-  {
-   "titulo": "Venus & Serena Williams and Nick Kyrgios Await Australian Open Verdict After First Wildcard Announcement",
-   "link": "https://www.essentiallysports.com/tennis-news-venus-serena-williams-and-nick-kyrgios-await-australian-open-verdict-after-first-wildcard-announcement/",
-   "fonte": "EssentiallySports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T06:12:07Z",
-   "trecho": "The Australian Open has handed out most of its wildcards for 2027. Tennis Australia confirmed on Monday that Cruz Hewitt, Alexei Popyrin and Storm Hunter will play in the main draw. That would bring the total to six men and five women, leaving two men’s seats and three women’s seats vacant. The big names have […] The post Venus & Serena Williams and Nick Kyrgios Await Australian Open Verdict After First Wildcard Announcement appeared first on EssentiallySports .",
-   "id": "052870a48c7d232b",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Djokovic vira contra Khachanov e vai à semi de Roland Garros; veja lances!",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObjBXTlRCdndMejBLUFBZaWZYdTZZdFJOSGYzcVVPUmViZTZydnktRFFlUUJQbHdYUEhSd3dwMTU4Zm80aWtOSW5Gd2FQeHZDSk5zYUQ5cGtBUFBjZVI4bmV0ZlBpZW9VYVFVRVFNLTdCQmtmRjZINXhfOGlMU0NEOXpENEpjclNiN3otYWp3cDhzVExzS054ZWNFX19ERjhidWExVVFadnVoRUg0RFdZX3BwU3RkeTDSAbcBQVVfeXFMTm4wV05UQnZ3THowS1BQWWlmWHU2WXRSTkhmM3FVT1JlYmU2cnZ5LURRZVFCUGx3WFBIUnd3cDE1OGZvNGlrTkluRndhUHh2Q0pOc2FEOXBrQVBQY2VSOG5ldGZQaWVvVWFRVUVRTS03QkJrZkY2SDV4XzhpTFNDRDl6RDRKY3JTYjd6LWFqd3A4c1RMc0tOeGVjRV9fREY4YnVhMVVRWnZ1aEVINERXWV9wcFN0ZHkw?oc=5",
-   "fonte": "Gazeta Esportiva",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T06:11:18Z",
-   "trecho": "",
-   "id": "db435438ec90e1fe",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Novak Djokovic revela o primeiro torneio que disputará em 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWE0eXZnOHY3OGpZSk42OHVqRC11WXFnamJVVXc1cE9QLXJBdVJ2b19iMnJTRG1YeVYwNDdicEtmM0phcDhxN3Zab1pzVHZOMmJCRkxBUF8wQ241aTNSMHE0clFaWGFTQlI1VTFsMjV2SzRTbUF2Rk5fbXN3d0VmajFBYno2Umg0?oc=5",
-   "fonte": "Vietnam.vn",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T06:05:19Z",
-   "trecho": "",
-   "id": "6a11477db49eca18",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Jannik Sinner mostra-se cético quanto às mudanças na duração dos jogos nos Grand Slams: a sua opinião",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYlVWS0EwNDcxa1JpdlhsSEI2aWVzcExyY3Z5cVRqM2I2OXRoekVxVGFpTkh3eDRZT2lrS1VydDlVM0tHSUpEYjRQOS0ybTNUU253aUVnR3QydnpCcWk0a0ttUS15Z1UzUkFQU1JVWE05NUMwSmUzZ3A2VkVwRzg1OXdMSzZZRnFiMmZ0OHJMTUVWM1gwX2JaNVoybWtxbUVqQ085bzlTU1ZiY1FiMGg0dXlVQkxLZFFvc2IyTTdTdFVUUnJKOEhsY1RxbkRLMnk2clNVM2VwdTJHOUZmdlNDSExZS2lIcU81VFd2VFUtVzdiaDd1NlBYZnBPNGJkekk?oc=5",
-   "fonte": "Tennis World Italia",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T06:00:34Z",
-   "trecho": "",
-   "id": "38f79c5ba720d24e",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Novak Djokovic Defies Tennis Norms With Surprise Australian Open Warm-Up Choice",
-   "link": "https://www.essentiallysports.com/tennis-news-novak-djokovic-defies-tennis-norms-with-surprise-australian-open-warm-up-choice/",
-   "fonte": "EssentiallySports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T05:41:48Z",
-   "trecho": "Novak Djokovic has never been particularly interested in following the usual script, and his latest Australian Open preparation decision is another example. At 39, the Serbian is approaching another demanding campaign in Melbourne, but he has chosen a route that many leading players increasingly prefer to avoid. Former Australian doubles great Todd Woodbridge recently questioned […] The post Novak Djokovic Defies Tennis Norms With Surprise Australian Open Warm-Up Choice appeared first on Essenti",
-   "id": "645f796356bbbc4d",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Alexandra Eala and Zheng Qinwen Caught in WTA Awards Controversy After Millions of Votes Vanish",
-   "link": "https://www.essentiallysports.com/tennis-news-alexandra-eala-and-zheng-qinwen-caught-in-wta-awards-controversy-after-millions-of-votes-vanish/",
-   "fonte": "EssentiallySports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T05:28:20Z",
-   "trecho": "The WTA’s 2026 singles fan favorite poll has sparked a major controversy. The governing body has been accused of manipulating the fan-voted poll by deleting millions of votes all of a sudden. Serious questions have been raised over the award’s credibility and the voting process. Alexandra Eala and Zheng Qinwen unexpectedly find themselves at the […] The post Alexandra Eala and Zheng Qinwen Caught in WTA Awards Controversy After Millions of Votes Vanish appeared first on EssentiallySports .",
-   "id": "689fe5b0b022abf3",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Elina Svitolina’s ‘unplanned pregnancy’ comments surface as backlash continues",
-   "link": "https://www.tennis365.com/tennis-news/elina-svitolinas-unplanned-pregnancy-comments-surface-interview",
-   "fonte": "Tennis365",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T05:00:57Z",
-   "trecho": "Svitolina's explosive interview is continuing to cause a stir. The post Elina Svitolina’s ‘unplanned pregnancy’ comments surface as backlash continues appeared first on Tennis365 .",
-   "id": "a8dc09e62ee0686d",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "As Rafael Nadal Clarifies Novak Djokovic Remark, Can Serbian Star Still Win Another Grand Slam?",
-   "link": "https://www.essentiallysports.com/tennis-news-as-rafael-nadal-clarifies-novak-djokovic-remark-can-serbian-star-still-win-another-grand-slam/",
-   "fonte": "EssentiallySports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T04:59:12Z",
-   "trecho": "A six-word sentence single-handedly sparked a new war between tennis’s two biggest rivals. A misquoted interview in December 2026 included Rafael Nadal’s opinion on Novak Djokovic’s much-awaited 25th Grand Slam title. The tennis world was in an uproar. The headline was all about a retired champion dismissing his most formidable opponent’s quest for tennis immortality. […] The post As Rafael Nadal Clarifies Novak Djokovic Remark, Can Serbian Star Still Win Another Grand Slam? appeared first on Es",
-   "id": "dfd77f600bbdb064",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Bia Haddad perde para Samsonova, leva pneu e está fora do WTA de Estrasburgo; veja lances",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU0VYVVBnSXJMMUlLX3NHRGxkT1BiRllLQzB1bTI5TW1MNDBwWGlvQ2JSZUl6OVJZdEQzLXBocm5LMmdSVHF2M18wSl9MMFRPN1BFaGtrUUpPdjVKNWR4WGZmU0dWN2V3UWRPZV90a1M0dTZ0bHRwa3hCOXlZR3ZPVVVjekY1VmVhaXVEYkcwSmJEMXBXNU8yYk5ZWUIwZDZfbWZmWVNiTFZfNDVjYnlSOUFrOEJnTEIyQjZHUGFEU1JjX1RSRzJxV1pKb9IBywFBVV95cUxNU0VYVVBnSXJMMUlLX3NHRGxkT1BiRllLQzB1bTI5TW1MNDBwWGlvQ2JSZUl6OVJZdEQzLXBocm5LMmdSVHF2M18wSl9MMFRPN1BFaGtrUUpPdjVKNWR4WGZmU0dWN2V3UWRPZV90a1M0dTZ0bHRwa3hCOXlZR3ZPVVVjekY1VmVhaXVEYkcwSmJEMXBXNU8yYk5ZWUIwZDZfbWZmWVNiTFZfNDVjYnlSOUFrOEJnTEIyQjZHUGFEU1JjX1RSRzJxV1pKbw?oc=5",
-   "fonte": "Gazeta Esportiva",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T04:38:56Z",
-   "trecho": "",
-   "id": "22251d2aceb5e87e",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Murray escolhe Nadal como maior rival e aponta Djokovic como o GOAT",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1JGb0pDVG9peTlPY1JSdklON3N4TUI0ZklNaHhhbm5RRW9ldUlLWExxTVY4bkpqaHl6RnBGMEx4UWxyeDRPNTdHUHRKMEt0XzNQSDRreDZoMDA3Q0Q2SVhETENHUnFKM1hwbTY0dUlBWVhKSWo4ZWFUTU5tRjZncE84MXlCeXh6VlVUZXRvWUVyU1N5SjFRNXBHaE1YMVl3VXY1b2tzcUdjdw?oc=5",
-   "fonte": "BrasilTenis",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T04:18:02Z",
-   "trecho": "",
-   "id": "8ba2842c448fffeb",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "“Ben Shelton Has Beaten Him in 2 Finals” – Former College Athlete Blasts Taylor Fritz Over Controversial D1 Take",
-   "link": "https://sports.yahoo.com/college-sports/articles/ben-shelton-beaten-him-2-040127746.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T04:01:27Z",
-   "trecho": "A former college athlete has cited Ben Shelton’s example to criticize Taylor Fritz over his controversial take on Division I athletes. Earlier in November, Fritz questioned the level of competition among Division I athletes, opining that they can “make a team somewhere” if they commit to a particular sport.",
-   "id": "68de258cc986359c",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "João Fonseca disputa Ponto do Ano da ATP após temporada de lesões",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ3AyREpZNVg4ZkhUZVVFUE5vX2R1MDVtcTZwWWNnUExQLXVYaGRER0dXVzZKYnFjSVBFMFRQWEpDWEtVS0F5cUhtUmlwekQ4NlJFX2tla09JblFXVHc5WUlJay02NXk4QW0weVNxM05PZ2x1cVh5MWNNV2NrUFdvNWVpcm5GOGxFYUI5cXJWdDZZVHpfbVloTkpYako4Vl9rZnZ4SlctUEVNYXVIaWRtM0d0azdsU1BJSS1sbHkwdV9ENzdEU3c?oc=5",
-   "fonte": "TV Sim Brasil",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T03:52:37Z",
-   "trecho": "",
-   "id": "8a081bba013a5245",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "João Fonseca concorre a prêmio de ponto do ano organizado pela ATP",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUQ5YjV1UlVZbTB1SjQxZXJrTGFPeEVWTXVoUjVtcnA1SEtZWDRlLUJPQ1FCX2lpQndNTFctRjl1U0Q0S0FoaldSUVdHN1NpaEkwdDI5THo1M2RvcFVKMGNFZWgxZGpVbEo4TUdVYXFLMHBvdTZVazliU0tVQVE0N28yY1EzSGpFZmpQdV8zOTFrYmN6YTZ3?oc=5",
-   "fonte": "BossaNews Brasil",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T03:25:04Z",
-   "trecho": "",
-   "id": "62b549b132ec28f8",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "“Juan Carlos Ferrero Is Demanding & Direct” – Serena Williams’ Ex-Coach Explains Why Ben Shelton’s Surprise Partnership Could Succeed",
-   "link": "https://sports.yahoo.com/tennis/articles/juan-carlos-ferrero-demanding-direct-032405469.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T03:24:05Z",
-   "trecho": "Serena Williams’ former coach Patrick Mouratoglou believes Ben Shelton’s new partnership with Juan Carlos Ferrero could help the American take his game to the next level. Mouratoglou on Sunday pointed to Ferrero’s demanding coaching style as a quality that could bring more structure to Shelton’s game.",
-   "id": "342501e21ee7f58a",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Os principais marcos de Sinner e Alcaraz no ranking da ATP.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGthb0o1dVNscXlqWUY3dFhWMjFmSURpeVA0cktGSFZCZzNnVFpyM2N0Y0dBSkY0TXhIajNPN2R3V0wxTXpyLUlmTGZEOVVRSWJ3MS1KYkgzNE9PTjk3UXhoYThsbS05R3duTlBMWEhNQjFpM2RXc1NNVjZjblFNSl9ZaS0zSFBPemdsOXA0VQ?oc=5",
-   "fonte": "Vietnam.vn",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T03:21:44Z",
-   "trecho": "",
-   "id": "d60348bf67b0346f",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "João Fonseca disputa prêmio de ponto do ano organizado pela ATP",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQmhwS3lPS3BNek9rNXlOWnRHZ29sTzR1NzdaVTU0cnpNY1BUdkdYcnl3TzBER3ZwWVVvS0kyNTFnX2xSNm1ZM01fY1VKSklQa3ZCdGVCWVljUWxwNElNODYzMmpWQnhTM2o3RG55ajY2bDN5bjItTV9GM1B2clNjeFBOa2RfR1puQWEyS2tpdnpwRVB0VU9FR1lSaHJTUQ?oc=5",
-   "fonte": "PAIPEE -",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T03:19:16Z",
-   "trecho": "",
-   "id": "5d9566db27589bb0",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Roger Federer now reflects on beating Rafael Nadal in the 2017 Australian Open final",
-   "link": "https://sports.yahoo.com/tennis/articles/roger-federer-now-reflects-beating-030000584.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T03:00:00Z",
-   "trecho": "In 2017, Roger Federer and Rafael Nadal put on one of the most memorable displays in tennis history. The two legends battled for three hours...",
-   "id": "f1084019624e1637",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Is Nick Kyrgios playing at the Australian Open? Wildcard status, potential events at Melbourne Park",
-   "link": "https://sports.yahoo.com/tennis/articles/nick-kyrgios-playing-australian-open-022458604.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T02:24:58Z",
-   "trecho": "It has nearly been two years since Nick Kyrgios has played singles at the Australian Open.",
-   "id": "7ae31fd228fc8fee",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Sinner tem acordado tarde e feito churrasco no período de recuperação da cirurgia",
-   "link": "https://www.tenisnews.com.br/sinner-acordado-tarde-churrasco-recuperacao/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T02:16:15Z",
-   "trecho": "O italiano Jannik Sinner, atual 2 do mundo e ex-líder, compartilhou detalhes sobre sua nova rotina durante recuperação de cirurgia no joelho. A previsão de retorno para o tenista é a partir de abril de 2027. Ele não atua em torneios oficiais desde julho. “Gosto de acordar tarde, de aproveitar cada minuto do dia com […]",
-   "id": "88d3c52998b87547",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Alex Eala misses out on prestigious WTA award despite incredible 2026 campaign",
-   "link": "https://www.tennis365.com/tennis-news/alex-eala-prestigious-wta-award-2026-campaign",
-   "fonte": "Tennis365",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T02:00:08Z",
-   "trecho": "Eala missed out on becoming the WTA Tour's 'Most Improved Player of 2026' The post Alex Eala misses out on prestigious WTA award despite incredible 2026 campaign appeared first on Tennis365 .",
-   "id": "ab58a767b81ab24e",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Why Alex Eala should have won the WTA Most Improved Player Award ahead of Marta Kostyuk",
-   "link": "https://sports.yahoo.com/womens-college-basketball/articles/why-alex-eala-won-wta-020000144.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T02:00:00Z",
-   "trecho": "The 2026 WTA Players’ Award winners were announced on Monday. Elena Rybakina was named Player of the Year, and Qinwen Zheng won the Comeback Player...",
-   "id": "f8400b5a324f7cc5",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Djokovic confirma retorno às quadras no torneio de Adelaide para abrir temporada 2027",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTzNueVVlajh5ZVhOX2NYSHhCWUNPOE1DWkxKMWRRRW56T21IUVZkMmNHMHhBTDBYVER4QlZJWC1LbHhydmVoQzdIcXVoenRRYnhNNldaUGo3Zlk1SldRbm1TZTg5UXMtVld4NnhDMk9LdHlvYWE5RGFTMWFnLV9YV2dMeUtQYmhnR1lQa21SN2VUM0ZmajdDbUU5akZBQmVVTGxKVXQ4RTNUMkhYVEtvdlJOX0FaZ2FWNzVvYUYxbDVIaW5XeUxNVHRmVUtISi1hd05tNtIB2gFBVV95cUxNaDRsei1sYWFtNW5Wand2ajNSOHoxV2JKcWhfYVhQckdSY3BTdTczdEY3UE1ZRkpNY2lVdFdBeWNkT2xmQ05nV1puQ1RrSExnYVNmOFVZUHNjZlA5QnFRWXQxekdCT09jTHVId1Y4V0Z5SC1wdXVFNWpuNk84aUYwZGViN0dna1RlSkdTTnp2c0M4cmtiTW11VHpIS3ppQmZrMkdRSjBLVHEtSk9QTkh4RzhxNXV3cUlGUV9RazJWY1pxSEZUOS1kVWdTU1RUSkVmaEJBWmVkNWUzdw?oc=5",
-   "fonte": "Gazeta Esportiva",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T01:59:00Z",
-   "trecho": "",
-   "id": "826860740ebcdf09",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Torneio de Brisbane faz chamada especial para João Fonseca",
-   "link": "https://www.tenisnews.com.br/brisbane-chamada-especial-fonseca/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T01:57:51Z",
-   "trecho": "O brasileiro João Fonseca tem o ATP de Brisbane como primeiro compromisso para 2027, a partir de 4 de janeiro. As mídias oficiais do evento soltaram um vídeo para João (veja abaixo), atual 46 do mundo e que se ausentou da reta final da temporada de 2026, marcando seu retorno aos torneios oficiais justamente na […]",
-   "id": "1e0355504cd0b735",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "World Team Tennis offers BOGO tickets, Florida stadium remains empty",
-   "link": "https://sports.yahoo.com/tennis/articles/world-team-tennis-offers-bogo-013237258.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-15T01:32:37Z",
-   "trecho": "Despite aggressive price discounts, WTT continues to be played in empty stadiums",
-   "id": "4a7254f5e639a570",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Djokovic toma decisão importante e manda recado para rivais",
-   "link": "https://www.tenisnews.com.br/djokovic-toma-decisao-importante-manda-recado-rivais/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T01:30:44Z",
-   "trecho": "Surpreendente a notícia da noite desta segunda-feira, tarde de terça-feira na Austrália, com Novak Djokovic confirmando presença no ATP 250 de Adelaide. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! Aos 39 anos é um recado claro para os concorrentes que o sérvio está com fome e virá com tudo pelo desejo do […]",
-   "id": "d87d30be426b6355",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Retrospectiva 2026: temporada masculina foi “mediana”",
-   "link": "https://tenisbrasil.uol.com.br/retrospectiva-2026-temporada-masculina-foi-mediana.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T01:23:27Z",
-   "trecho": "O penúltimo Podcast de TenisBrasil da temporada convidou os jornalistas Alexandre Cossenza e Otávio Maia para discutir o que aconteceu no circuito masculino em 2026. E a conclusão final dos especialistas deu nota mediana: 6. Pesaram as contusões sofridas por Jannik Sinner e Carlos Alcaraz, a falta de partidas realmente memoráveis e competitividade maior, ainda […] O post Retrospectiva 2026: temporada masculina foi “mediana” apareceu primeiro em TenisBrasil .",
-   "id": "aaae0eed1aa1c323",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "Sequência incrível de João Fonseca no Rio Open concorre a Ponto do Ano em premiação da ATP; veja",
-   "link": "https://ge.globo.com/tenis/noticia/2026/12/14/sequencia-incrivel-de-joao-fonseca-no-rio-open-concorre-a-ponto-do-ano-em-premiacao-da-atp.ghtml",
-   "fonte": "ge",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T01:23:11Z",
-   "trecho": "Assista ao ponto espetacular de João Fonseca diante de Thiago Monteiro, pelo Rio Open 2026 Uma sequência empolgante de João Fonseca no Rio Open, ATP 500 disputado no Rio de Janeiro, em fevereiro, concorre ao prêmio Ponto do Ano no ATP Awards 2026. O ganhador da premiação da Associação dos Tenistas Profissionais será anunciado até o fim deste semana. O lindo lance ocorreu na vitória do carioca sobre o compatriota Thiago Monteiro, no dia 17 de fevereiro, na estreia do número 1 do Brasil no torneio",
-   "id": "cbc17217979b8a14",
-   "coletadoEm": "2026-12-15T11:58:40Z"
-  },
-  {
-   "titulo": "João Fonseca concorre a ponto do ano em premiação organizada pela ATP",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa2NGbGlxNURvRVBmSTJoM0lNMkNJT3VqU29iRVB1OG94TXVtaHNCVmJDLVhzTk9SVXNCbHhZUnhYdzBjdkgtbXJ6b21RN3lYLWtsMjFsZDkyQ1RBLTJmUDQwVDc5VlA2alJvUVBrZ2FYSVp3ZG0wNmRUVFpGXzVaRjFjai1IVHNLamFvam5fd2pxd2RObDBBYTBDQnBBVDRaM1BvUnI0TVc?oc=5",
-   "fonte": "Metrópoles",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-15T00:59:00Z",
-   "trecho": "",
-   "id": "5b60e2c568810c45",
    "coletadoEm": "2026-12-15T11:58:40Z"
   }
  ]
