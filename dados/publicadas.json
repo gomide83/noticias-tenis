@@ -1,5 +1,23 @@
 [
  {
+  "titulo": "Rafael Jodar é premiado como “Promessa do Esporte” em Madri",
+  "resumo": "O espanhol Rafael Jodar, de 20 anos, foi premiado como “Promessa do Esporte” pela Comunidade de Madri. Segundo o jornal Marca, a presidente da região, Isabel Díaz Ayuso, entregou ao tenista o troféu Sete Estrelas do Desporto.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/jodar-recebe-premiacao-espanha/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T14:29:05Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "0c6661f3b97a2b41"
+  ],
+  "id": "n-0c6661f3b97a2b41"
+ },
+ {
   "titulo": "Balanço de 2026 aponta evolução do tênis masculino brasileiro",
   "resumo": "Um balanço publicado pelo TenisBrasil conclui que o tênis masculino do país deu um salto de qualidade em 2026 na comparação com a temporada anterior. Segundo o autor, os números de desempenho mostram evolução em diversos aspectos e permitem otimismo para o próximo ano.",
   "categoria": "Brasileiros",
@@ -475,6 +493,24 @@
   "id": "n-5a554dd981f5e1f8"
  },
  {
+  "titulo": "Popularidade de Eala leva Auckland a marcar horário da estreia com antecedência",
+  "resumo": "O WTA de Auckland já anunciou que Alexandra Eala fará sua estreia em 5 de janeiro, às 17h30 no horário local. O diretor do torneio, Nicolas Lamperin, contou que a organização perguntou à equipe da filipina quando ela gostaria de jogar. Eala, 15ª do mundo, é a terceira cabeça de chave.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-alexandra-ealas-pulling-power-forces-auckland-into-unprecedented-move-that-even-sloane-stephens-and-bianca-andreescu-didnt-get/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T09:03:16Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "46dfdbba108abe81"
+  ],
+  "id": "n-46dfdbba108abe81"
+ },
+ {
   "titulo": "Los Angeles pode perder o tênis das Olimpíadas de 2028, diz jornalista",
   "resumo": "Craig Shapiro, que cobre o circuito, afirmou em uma rede social que os organizadores dos Jogos de 2028 não estão totalmente satisfeitos com a estrutura de Carson, na região de Los Angeles, e avaliam outros locais. Ele citou o complexo Billie Jean King, em Nova York, Cincinnati e a nova instalação de Charlotte. Por enquanto, Carson segue como sede prevista, e a reportagem não traz confirmação oficial de mudança.",
   "categoria": "Outros",
@@ -509,6 +545,24 @@
    "95fd97626d8a7992"
   ],
   "id": "n-95fd97626d8a7992"
+ },
+ {
+  "titulo": "Há 51 anos, Borg liderava a Suécia ao primeiro título da Copa Davis",
+  "resumo": "Em 21 de dezembro de 1975, Bjorn Borg comandou a Suécia na conquista de sua primeira Copa Davis. Segundo o Tennis Majors, o sueco ainda cita o título como um dos maiores momentos da carreira.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tennis Majors",
+    "link": "https://www.tennismajors.com/others-news/davis-cup-news/december-21-1975-bjorn-borg-leads-sweden-to-davis-cup-glory-313099.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T07:12:02Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "d49071d836781fd8"
+  ],
+  "id": "n-d49071d836781fd8"
  },
  {
   "titulo": "Swiatek pede exclusividade ao preparador físico e muda planos para 2027",
@@ -555,6 +609,24 @@
   "id": "n-31aa88a47735fa29"
  },
  {
+  "titulo": "Musetti fala da relação com Berrettini após rumores de tensão",
+  "resumo": "Lorenzo Musetti comentou os rumores de tensão com o amigo Matteo Berrettini e usou a expressão “me ajudou a amadurecer”. Berrettini foi o primeiro a abraçá-lo quando Musetti fechou a vitória sobre a Tchéquia, que levou a Itália à quarta final seguida da Copa Davis.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-helped-me-mature-lorenzo-musetti-breaks-silence-on-rumored-tension-with-friend-matteo-berrettini/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T04:29:09Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "8a97b0d511696015"
+  ],
+  "id": "n-8a97b0d511696015"
+ },
+ {
   "titulo": "Costa do Sauípe Open é eleito o melhor Challenger 125 do mundo",
   "resumo": "O Costa do Sauípe Open, torneio disputado no Brasil, foi eleito o melhor Challenger 125 do mundo.",
   "categoria": "Outros",
@@ -589,6 +661,24 @@
    "fadea22acf9c2f65"
   ],
   "id": "n-fadea22acf9c2f65"
+ },
+ {
+  "titulo": "Kyrgios diz que lesões foram “um mal que veio para o bem”",
+  "resumo": "Nick Kyrgios afirmou que o tempo longe das quadras abriu outras oportunidades e o fez sentir mais falta do tênis. O australiano de 31 anos passou por quatro cirurgias desde a final de Wimbledon de 2022. Atual 920º do ranking, ele deve jogar o Kooyong Classic em janeiro.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/blessing-disguise-nick-kyrgios-grateful-020107197.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T02:01:07Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "427630554b9cd19b"
+  ],
+  "id": "n-427630554b9cd19b"
  },
  {
   "titulo": "Australian Open já tem cinco baixas importantes, com Sinner e Keys na lista",
@@ -669,6 +759,66 @@
   "id": "n-dd23130b4f1ee2f3"
  },
  {
+  "titulo": "Vondrousova tem segundo pedido negado para ver o namorado no Australian Open",
+  "resumo": "Marketa Vondrousova teve negado o segundo pedido para assistir ao namorado no Australian Open, segundo o Jornal Diário do Povo.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Jornal Diário do Povo",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzZyQjRPd2dIc2thNEdBX1F6d0lVWWg2LUMzOVV2aHdKZUNfZzQwbkx0d1FfWl80LTFERkxFUi1UQnVma240aHRhUFo4Ny1rQlZIbFRmZWMwWEptbnI4ZXhIQ2VpaFRpV1hsY21hSVNRSVpPaEVkV054aEJXMVZvVlNld0dlcDBWbDdnZmlRbVl3QnVzb2JncHkzS1doclF0YnN1b1BxcHBDcXlHMVJzeUNoalNWUQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-20T23:07:00Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "de133bf8fa2b1c85"
+  ],
+  "id": "n-de133bf8fa2b1c85"
+ },
+ {
+  "titulo": "Medvedev vê autoconfiança de Djokovic como marca de grande campeão",
+  "resumo": "Daniil Medvedev apontou a autoconfiança de Novak Djokovic como uma marca de grande campeão, segundo o Jornal Diário do Povo.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Jornal Diário do Povo",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbG5OVzBlNklnZmNKdzB1VmlaQXRZYzhMbTRKeFlubTBFVU4yQWtxZG8wb1VKTHZkSG12UDdCc0pRajB1LTZDNjZoRVRZcGMzYVBjbXI0cHhpYzVlTkhibURONVBsUWRRVF9SSDFCb3FRSUVLSGlxSGZMVXJGM05oTWJENVI5Q09jMFh3Q3QwTHRTZWttSVRHT2V6R1JvaVNLWEhGQVZBNVVUdFdHY05TLQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-20T23:06:00Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "cf57e9a8d84adb98"
+  ],
+  "id": "n-cf57e9a8d84adb98"
+ },
+ {
+  "titulo": "Stubbs prevê reabilitação difícil para Sinner após cirurgia no joelho",
+  "resumo": "Rennae Stubbs avalia que Jannik Sinner terá uma reabilitação difícil depois da cirurgia no joelho. Ela também apontou diferenças entre a lesão do italiano e a de Carlos Alcaraz.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Jornal Diário do Povo",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUNmLW1MSjF6T205WGxrWmhwdEdfWlBGbFNrRUc1SGYyWTVyV2dKckg1SDRNOVR4Y2J6YmE0V1ZPUHluSGVjeXF4c09QQ3lCOWdIcU96SFlUd1FvY3E5N0RzakJVZkRiRFAwZ1pJY0hwYUh0Z3I0aWZ1Mmt4WXEzajVhV0JxTHVGdEpNSTNWdG93dURtWTBTZF9XVHg5bHZiMnRfdzctOGFtQnI2Ui1vb2hnY2VBM2E1TjFyZ1BxTWQ?oc=5",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmZuQjFEVXEyRFZuTkQta1VWcFRkWlBEYzkzRHdWeXdfbllkNGVWLXpFcVZPUGhfRHEzWUlPbWh4dWhtbGdQV0xOS3VQYmhxZU4wMEJ5a1cyU1FINDE0N2htTHBWXzNwanIxVDhUT2h0LWRRYWhqcWE4eWVoTTVQd0d5NjFtY2xkaU5B?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-20T23:06:00Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "df4c519ce6f7e360",
+   "d03d5828d2188cde"
+  ],
+  "id": "n-df4c519ce6f7e360"
+ },
+ {
   "titulo": "Fora da lista da ATP, pai de Jodar é premiado como melhor técnico do ano",
   "resumo": "Rafael Jodar Sr. recebeu um prêmio de melhor técnico do ano depois da polêmica por não ter sido indicado à premiação da ATP. Sob seu comando, o filho Rafael Jodar saiu da 168ª para a 10ª posição do ranking durante a temporada.",
   "categoria": "ATP",
@@ -711,6 +861,24 @@
    "122be9311749d628"
   ],
   "id": "n-fd3399e4b5d50f67"
+ },
+ {
+  "titulo": "Band analisa o que freou João Fonseca após a virada sobre Djokovic em Roland Garros",
+  "resumo": "Uma reportagem da Band discute o que parou João Fonseca depois da vitória de virada sobre Novak Djokovic em Roland Garros. O texto trata o resultado como histórico.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Band",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOEdMekNITkw0UnpvZmg1SDE2OVMzcllPbEczTG9OcW9mRmxkVnZCVHhacHg2b093VmZTYWhUclFHZG00X3JMRFpIWWVFUjFiNUtHa0w5blYzaTFXVmNzLTRBVHBwTEJzaER4WTFVSnZrN3BJU0hFQUcxRU5vR1JmUEpIUjZQYjhqM2RyYnczSGtYV1FpQ3dWWXFBMlJ5bmFiT0E3SjhvbER5TlFIcHBlSWdSYVkxUEpJb3dKOUdsbw?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-20T21:00:00Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "2be914290f8987f9"
+  ],
+  "id": "n-2be914290f8987f9"
  },
  {
   "titulo": "Federico Coria anuncia aposentadoria para fevereiro, em Rosário",
@@ -798,6 +966,60 @@
   "id": "n-033ad6b8418b5f59"
  },
  {
+  "titulo": "Wawrinka, Nishikori e Monfils estão entre os tenistas que se aposentaram em 2026",
+  "resumo": "Um levantamento do site espanhol Punto de Break lista os jogadores do circuito masculino que se despediram em 2026. Entre eles estão Stan Wawrinka, Kei Nishikori, Gael Monfils, David Goffin, Roberto Bautista Agut e Daniel Evans. Também aparecem Mikhail Kukushkin, Bernabé Zapata e os duplistas Rajeev Ram e Joe Salisbury.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/tenistas-aposentaram-2026/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-20T20:15:53Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "08082d441bc349d9"
+  ],
+  "id": "n-08082d441bc349d9"
+ },
+ {
+  "titulo": "Guga Kuerten construiu fortuna com empresas fora do esporte",
+  "resumo": "O Diário do Comércio destaca que Gustavo Kuerten, tricampeão de Roland Garros, acumulou fortuna com empresas fora do esporte.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Diário do Comércio",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTkFERUNoTXdqdldjQks3RC1wbENDQmJMMzlrWmFMcGROWk01STFxWkI2MWplSXhnSVdXc2hSbDd6Z1lTUlZ1elVZN3pTOXpMQm1SVFdlV1RYQTFFN2dnbXhPblJFV3E2OTJBY2E2MXBpOWZxU005em1wZzJhUHhoU1FySWw3MTFGYTBaT3lVSG15SkQxSHZYT1JlWmtPUkp2c1dLR2RmWHFQdHBQSmtmZzNuSFpCS015cG5ORG5mOFFGakxXYnBmMXZB?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-20T20:09:00Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "1e8e6b2deb777a51"
+  ],
+  "id": "n-1e8e6b2deb777a51"
+ },
+ {
+  "titulo": "Cirstea explica por que desistiu da aposentadoria e seguirá jogando em 2027",
+  "resumo": "Sorana Cirstea disse que ainda sente alegria ao entrar em quadra e que continua amando o tênis. A romena de 36 anos havia anunciado a aposentadoria, mas voltou atrás em novembro, depois de vencer o Transylvania Open e chegar ao 15º lugar do ranking, o melhor da carreira. Ela começa 2027 no WTA de Adelaide, em janeiro.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/sorana-cirstea-explains-why-she-200000929.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-20T20:00:00Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "6205c77b93f143b4"
+  ],
+  "id": "n-6205c77b93f143b4"
+ },
+ {
   "titulo": "Kites, de Bencic e Bublik, são bicampeões da World Tennis League",
   "resumo": "Os Kites venceram os Eagles por 21 a 15 na final deste domingo, em Bengaluru, na Índia, e conquistaram a World Tennis League pela segunda edição seguida. A equipe campeã foi liderada por Belinda Bencic e Alexander Bublik. Os Eagles tinham Paula Badosa e Nick Kyrgios na competição de exibição.",
   "categoria": "Outros",
@@ -832,6 +1054,24 @@
    "54481881093cbcb7"
   ],
   "id": "n-54481881093cbcb7"
+ },
+ {
+  "titulo": "Djokovic, Sabalenka e Swiatek podem cair no ranking após o Australian Open",
+  "resumo": "Novak Djokovic e Aryna Sabalenka defendem 1.300 pontos cada um no Australian Open, segundo o Tennis365. Uma eliminação precoce pode tirar o sérvio, hoje 12º, do top 20. Iga Swiatek, nona do mundo, defende 430 pontos e pode deixar o top 10 se cair cedo.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/atp-tour/novak-djokovic-aryna-sabalenka-iga-swiatek-alarming-rankings-collapse",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-20T19:30:56Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "0b70ea08f04deaa9"
+  ],
+  "id": "n-0b70ea08f04deaa9"
  },
  {
   "titulo": "Mateus Alves leva virada na final e é vice do Challenger de La Paz",
@@ -918,6 +1158,24 @@
   "id": "n-6e779443959054ad"
  },
  {
+  "titulo": "Musetti é apontado como azarão ao título do Australian Open de 2027",
+  "resumo": "Uma análise publicada pelo Yahoo Sports coloca Lorenzo Musetti como possível surpresa na briga pelo título do Australian Open de 2027. O texto lembra que o ex-número 4 do mundo foi o grande nome da Itália nas Finais da Copa Davis de 2026, com algumas das melhores atuações da carreira.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/why-lorenzo-musetti-dark-horse-180000876.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-20T18:00:00Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "562949a90633d39a"
+  ],
+  "id": "n-562949a90633d39a"
+ },
+ {
   "titulo": "Luisa Stefani coloca título de Grand Slam como meta, mas evita obsessão",
   "resumo": "A brasileira Luisa Stefani estabeleceu a conquista de um título de Grand Slam como meta para 2027. Ela ressalta, porém, que não quer transformar o objetivo em obsessão.",
   "categoria": "Brasileiros",
@@ -976,6 +1234,24 @@
    "7ca493bd885db290"
   ],
   "id": "n-7ca493bd885db290"
+ },
+ {
+  "titulo": "Alcaraz lidera ranking alternativo, à frente de Sinner e Zverev",
+  "resumo": "Em uma classificação alternativa divulgada pelo Tennis365, Carlos Alcaraz aparece como número 1 do mundo. Jannik Sinner fica em segundo e Alexander Zverev cai para terceiro. A lista não é o ranking oficial da ATP.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/atp-tour/carlos-alcaraz-ranking-world-no-1-jannik-sinner-alexander-zverev",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-20T17:00:26Z",
+  "criadoEm": "2026-12-21T14:37:39Z",
+  "idsRobo": [
+   "24b5e277028cb4fc"
+  ],
+  "id": "n-24b5e277028cb4fc"
  },
  {
   "titulo": "Guto Miguel faz balanço de 2026 e se diz motivado para o próximo ano",
