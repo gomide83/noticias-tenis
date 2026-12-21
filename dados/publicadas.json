@@ -1,5 +1,373 @@
 [
  {
+  "titulo": "Djokovic encerra parceria com o técnico Viktor Troicki antes da temporada de 2027",
+  "resumo": "Novak Djokovic não terá mais Viktor Troicki em sua equipe em 2027. O compatriota havia sido contratado pouco antes de Roland Garros de 2026, torneio em que Djokovic perdeu para João Fonseca na terceira rodada. O sérvio fechou o ano com 21 vitórias, 10 derrotas e um título, e começa a nova temporada em Adelaide.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/novak-djokovic-splits-coach-ahead-121500728.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/novak-djokovic-should-consider-hiring-andre-agassi-as-his-new-coach-after-splitting-with-viktor-troicki/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T13:08:53Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "0d67d43bcd21c267",
+   "87e5ad3b19fe27d7"
+  ],
+  "id": "n-0d67d43bcd21c267"
+ },
+ {
+  "titulo": "Flavio Cobolli terá novo técnico ao lado do pai em 2027",
+  "resumo": "O italiano Flavio Cobolli mudou sua equipe e terá um novo treinador, que trabalhará junto com seu pai. Em 2026, ele chegou ao 6º lugar do ranking, o melhor da carreira, e foi finalista de Roland Garros, mas terminou o ano com sete derrotas seguidas.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-flavio-cobolli-moves-past-juan-carlos-ferrero-rejection-with-new-coach-alongside-his-father/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/flavio-cobolli-makes-change-coaching-000000029.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T13:06:14Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "3938f8faadb432b3",
+   "19c5fb8e2e39046d"
+  ],
+  "id": "n-3938f8faadb432b3"
+ },
+ {
+  "titulo": "Wawrinka se despede do tênis em Genebra ao lado de Federer, Murray e Monfils",
+  "resumo": "Stan Wawrinka fez no sábado, em Genebra, seu evento de despedida, com a presença de Roger Federer, Andy Murray e Gael Monfils. O suíço venceu um set de exibição contra Monfils e depois deixou uma mensagem especial para Federer. A quadra pintada de branco gerou reclamações de quem assistiu ao evento.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/wawrinka-deixa-mensagem-federer-despedida/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-something-ill-never-forget-gael-monfils-gets-emotional-after-sharing-court-with-stan-wawrinka-one-last-time/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/stan-wawrinka-emotional-message-roger-federer-cheeky-dig",
+    "idioma": "en"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/stan-wawrinka-message-roger-federer-100147992.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T12:54:22Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "a8357ae1b741a995",
+   "687f22ab470a59da",
+   "0c5e9248c0c02157",
+   "792423001581fd5f",
+   "218c84b8a79dd48d",
+   "cbcfa1346487fb93"
+  ],
+  "id": "n-a8357ae1b741a995"
+ },
+ {
+  "titulo": "Orlando Luz e Rafael Matos fazem reta final da pré-temporada em Itajaí",
+  "resumo": "A dupla brasileira Orlando Luz e Rafael Matos realiza as últimas semanas de pré-temporada em Itajaí, em Santa Catarina. Depois de uma temporada histórica em 2026, os dois têm estreia prevista para o ATP 250 de Auckland.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/luz-e-matos-iniciam-reta-final-da-pre-temporada-em-itajai.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T12:47:12Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "ff94f9cc18e66f70"
+  ],
+  "id": "n-ff94f9cc18e66f70"
+ },
+ {
+  "titulo": "Jornal italiano diz que Sinner pode voltar só no fim de 2027; previsão é contestada",
+  "resumo": "O jornalista Gabriele Parpiglia, do Quotidiano Nazionale, publicou que Jannik Sinner só voltaria às quadras no fim de 2027 e que o médico Alberto Zangrillo deixou a equipe do italiano por divergências sobre o tratamento. A previsão foi contestada: segundo a Sky Sport Itália, ele segue no caminho para retornar no Masters 1000 de Monte Carlo. Sinner não joga desde o título de Wimbledon e passou por uma artroscopia no joelho direito em novembro.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/sinner-poderia-voltar-apenas-fim-2027/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Ubitennis",
+    "link": "https://www.ubitennis.net/2026/12/confusion-and-speculation-intensify-over-jannik-sinners-return/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/tournament-where-jannik-sinner-aiming-080000764.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/jannik-sinners-right-hand-man-quits-snub-source-claims-return-end-2027",
+    "idioma": "en"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-renowned-news-outlet-faces-backlash-for-publishing-claims-of-jannik-sinner-missing-entire-2027-season/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T12:33:00Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "8804c1716d180816",
+   "977244ee01e2192a",
+   "d6aa7bc9a1b44d59",
+   "f31c2c35a0e8c7f7",
+   "e2c7fdf5c363716c",
+   "a2ed722eaab0942e",
+   "68ab3befd0be0342",
+   "dc0f33bce48ea211"
+  ],
+  "id": "n-8804c1716d180816"
+ },
+ {
+  "titulo": "Estados Unidos vão sediar as finais da Billie Jean King Cup a partir de 2027",
+  "resumo": "A World Tennis anunciou nesta segunda-feira um acordo de vários anos para levar a fase final da Billie Jean King Cup aos Estados Unidos a partir de 2027. Será a primeira vez que o país recebe o evento no formato atual, adotado em 2021.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/estados-unidos-receberao-as-finais-da-bjk-cup-a-partir-de-2027.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T12:30:16Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "1488fa6f1ea74909"
+  ],
+  "id": "n-1488fa6f1ea74909"
+ },
+ {
+  "titulo": "Thiago Wild termina 2026 como o segundo com mais títulos de Challenger",
+  "resumo": "Thiago Wild fecha a temporada com cinco troféus de Challenger, a segunda maior marca do ano. O paranaense venceu em Piracicaba, Zug, Gênova, Santa Cruz e Montevidéu, e ainda foi vice em Antofagasta e na Costa do Sauípe. Ele subiu mais de 100 posições e termina o ano em 87º do ranking.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/wild-segundo-mais-titulos-challenger-26/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T12:25:28Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "94f6bacbe6106b53"
+  ],
+  "id": "n-94f6bacbe6106b53"
+ },
+ {
+  "titulo": "Mateus Alves e Bruno Fernandez lideram saltos de brasileiros no ranking da ATP",
+  "resumo": "Finalista do Challenger de La Paz, na Bolívia, Mateus Alves ganhou 37 posições e chegou ao 344º lugar do ranking. Bruno Fernandez, semifinalista do mesmo torneio, subiu 62 postos e agora é o 595º. O Brasil termina o ano com oito jogadores entre os 300 melhores, liderados por João Fonseca (46º) e Thiago Wild (87º).",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/alves-fernandez-saltos-ranking/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T12:04:00Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "9e5fd60acd9021e9"
+  ],
+  "id": "n-9e5fd60acd9021e9"
+ },
+ {
+  "titulo": "Djokovic é confirmado no ATP 500 de Doha, em fevereiro",
+  "resumo": "Novak Djokovic foi confirmado em mais um torneio do início da temporada de 2027. O sérvio disputará o ATP 500 de Doha, no Catar, a partir de 15 de fevereiro. O evento é jogado em quadra dura, assim como seus dois primeiros compromissos do ano.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/djokovic-confirmado-atp-doha/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T11:42:15Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "a280a4423ac32c98"
+  ],
+  "id": "n-a280a4423ac32c98"
+ },
+ {
+  "titulo": "Zverev é eleito o Esportista do Ano na Alemanha e se emociona",
+  "resumo": "Número 1 do mundo, Alexander Zverev recebeu neste domingo o prêmio de Esportista do Ano de 2026 na Alemanha, pela segunda vez na carreira. Ele se emocionou ao receber o troféu das mãos da mãe, Irina. Na temporada, o alemão venceu dois Grand Slams: Roland Garros e US Open.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/zverev-esportista-ano-alemanha-emociona/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-alexander-zverev-gets-teary-eyed-as-his-mother-presents-him-with-a-prestigious-award-for-2026-season/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T11:09:23Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "3844e69d0ef689d0",
+   "d0336aa1c8d78faf"
+  ],
+  "id": "n-3844e69d0ef689d0"
+ },
+ {
+  "titulo": "Australian Open define convidados para o qualifying",
+  "resumo": "A organização do Australian Open definiu os convites para o qualifying, que será disputado na semana de 11 de janeiro, em Melbourne. Quinze deles foram para tenistas australianos, e ainda resta uma vaga a definir no feminino.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/definidos-convites-quali-australian-open/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T10:58:15Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "eae4e83bf7819f85"
+  ],
+  "id": "n-eae4e83bf7819f85"
+ },
+ {
+  "titulo": "Fritz e De Minaur ficam fora do Six Kings Slam; Musetti entra na chave",
+  "resumo": "O Six Kings Slam, torneio de exibição na Arábia Saudita marcado para 27 a 30 de dezembro, perdeu dois participantes. Taylor Fritz desistiu por causa de uma lesão sofrida na preparação para a nova temporada; pelo sorteio, ele enfrentaria Alexander Zverev. Alex De Minaur também está fora e será substituído pelo italiano Lorenzo Musetti.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Ubitennis",
+    "link": "https://www.ubitennis.net/2026/12/taylor-fritz-pulls-out-of-saudis-six-kings-slam-amid-reports-of-a-second-withdrawal/",
+    "idioma": "en"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-really-disappointed-taylor-fritz-delivers-concerning-update-before-pulling-out-of-thirteen-five-m-event/",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/beleaguered-six-kings-slam-suffers-double-blow-two-atp-stars-pull-out",
+    "idioma": "en"
+   },
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/musetti-six-kings-slam/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/musetti-substitui-de-minaur-no-six-kings-slam-fritz-tambem-desiste.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T10:02:09Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "5a554dd981f5e1f8",
+   "d4e9ad51a95bc60b",
+   "7ecf9249038fec56",
+   "b495e610f488f0fb",
+   "9651fd14596501a5",
+   "e8991fcfbf10f10f"
+  ],
+  "id": "n-5a554dd981f5e1f8"
+ },
+ {
+  "titulo": "WTA premia Pegula, Muchova, Andreeva e a técnica Conchita Martínez",
+  "resumo": "Jessica Pegula se tornou a primeira tenista a conquistar três honrarias da WTA. Karolina Muchova foi premiada por esportividade, e Mirra Andreeva, por divulgar o tênis feminino. Conchita Martínez foi eleita a melhor treinadora pela segunda vez.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Jornal Diário do Povo",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNVlLYy1LbVZsUWRIeFJHeUNkdHBPUE1zbXZoTm9yb0lka1p6cmNiWlI2OC1HTGE4MC1PRUxCZWdiRUtoWE1nbHpzS1h4X1VuUHlGZDF2M1cwOXhCbEN6NlhOUEZYMzQwRnFQM3VkamFCOWd4cmM1VVhpSE1TbzNCTTEwUUFCOGtUN2Fqdk1jSXhfOGppeS16eUlwQl9reWxlZWt6M05VQUpVRnRsRVVuVWgxWUtwS2J0cUFTRlpmU1d1UQ?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T05:03:00Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "31aa88a47735fa29",
+   "4ea58ef9c31dc682",
+   "af95f4ecbbdfa49f"
+  ],
+  "id": "n-31aa88a47735fa29"
+ },
+ {
+  "titulo": "Costa do Sauípe Open é eleito o melhor Challenger 125 do mundo",
+  "resumo": "O Costa do Sauípe Open, torneio disputado no Brasil, foi eleito o melhor Challenger 125 do mundo.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Jornal Diário do Povo",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2xSX3dOYnlITXpzMlVmSS0wSldCQmNoOVFNaExyLTNSVmdLSEExR3FFQVl4UkxHeVdfM1BaZUNtM01udmt1akV3UUl3eTRuU1RIX1VaM0c2TWgyV0N1VGpoSV9ST3ZvdG10UU1BUzhrQVRIdzZ3NjJHMklmRUxkUHFxOHZhNlJzT3N6Umc3czBxTXQtTm1OcjJfMk1wcWF0UVBTVzdYbjhzMEFtWUE?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T03:06:00Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "cfffd39c121b66db"
+  ],
+  "id": "n-cfffd39c121b66db"
+ },
+ {
+  "titulo": "Australian Open já tem cinco baixas importantes, com Sinner e Keys na lista",
+  "resumo": "O Australian Open, que começa em 17 de janeiro, em Melbourne, já soma cinco ausências de destaque. No masculino, estão fora Jannik Sinner, que se recupera de cirurgia no joelho, e Matteo Berrettini, com lesão no cotovelo. No feminino, não jogam Madison Keys, campeã de 2025 e afastada para cuidar da saúde mental, Hailey Baptiste, com lesão no joelho, e Alina Korneeva, com lesão na perna.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/australian-open-soma-cinco-baixas/",
+    "idioma": "pt"
+   },
+   {
+    "nome": "Jornal Diário do Povo",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYS1aa1EwUU5obFdmdzRpek8yNUhIa3dBLVZfX1otQ25YNHRvYWEzZlRKX0xjR3F0Zmx4T0Z3bFVCS0NFbEJYN1VnRHJsdUxRVllhU1lLejNwQ0FiU0Qxdzc1YkRTalR2bUIxalJ6MjM4ZnA5LW14Mm9wU1ZJMW0yMDNBMERvVlBnUlVxLTRHQ0NnakpDbWI2aWx5UlJKTjJFcVNOV21BLVBZZ1dRekM4OXdEb3ZGU1pFSkE?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T01:12:06Z",
+  "criadoEm": "2026-12-21T13:11:17Z",
+  "idsRobo": [
+   "b0f2e75efa0cc8e2",
+   "a6d8646c95ffd56f"
+  ],
+  "id": "n-b0f2e75efa0cc8e2"
+ },
+ {
   "titulo": "Sam Querrey avalia a temporada 2026 de Ben Shelton",
   "resumo": "O ex-tenista Sam Querrey analisou o ano de Ben Shelton, que teve em 2026 a melhor temporada da carreira, com quatro títulos, incluindo a defesa do título no Canadá. Querrey também opinou se o americano é hoje o quarto melhor jogador do circuito ATP.",
   "categoria": "ATP",
