@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "Alcaraz pode superar marca de Murray no Australian Open e busca feito raro",
+  "resumo": "Carlos Alcaraz tenta se tornar apenas o terceiro jogador da Era Aberta a completar duas vezes o Grand Slam de carreira, ou seja, vencer cada um dos quatro grandes torneios ao menos duas vezes. Segundo o Tennishead, o espanhol também pode ultrapassar Andy Murray em um quesito importante no Australian Open de 2027.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Tennishead",
+    "link": "https://tennishead.net/how-carlos-alcaraz-can-overtake-andy-murray-in-key-area-at-the-australian-open-next-year/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T15:00:00Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "03dba66b858bd46e"
+  ],
+  "id": "n-03dba66b858bd46e"
+ },
+ {
+  "titulo": "Marta Kostyuk é capa da edição de inverno da Vogue Ucrânia",
+  "resumo": "A grande temporada de 2026 levou Marta Kostyuk à capa da edição de inverno da Vogue Ucrânia, com a manchete “A Caminho do Topo”. É a estreia da tenista de 24 anos em uma capa da revista. Neste ano, ela entrou no top 10 do ranking da WTA.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/grande-ano-coloca-kostyuk-na-capa-da-vogue-ucraniana.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T14:36:32Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "e17e63e697ca1b06"
+  ],
+  "id": "n-e17e63e697ca1b06"
+ },
+ {
   "titulo": "Rafael Jodar é premiado como “Promessa do Esporte” em Madri",
   "resumo": "O espanhol Rafael Jodar, de 20 anos, foi premiado como “Promessa do Esporte” pela Comunidade de Madri. Segundo o jornal Marca, a presidente da região, Isabel Díaz Ayuso, entregou ao tenista o troféu Sete Estrelas do Desporto.",
   "categoria": "ATP",
@@ -16,6 +52,24 @@
    "0c6661f3b97a2b41"
   ],
   "id": "n-0c6661f3b97a2b41"
+ },
+ {
+  "titulo": "Badosa mantém o sonho de ser número 1 e cita Madison Keys como exemplo",
+  "resumo": "Paula Badosa disse ao jornal AS que 2026 foi uma de suas piores temporadas em resultados, mas que melhorou ao longo do ano. A espanhola de 29 anos, ex-número 2 do mundo, chegou a cair para o 142º lugar em junho e terminou o ano em 55º. Ela afirmou que ainda sonha em ser número 1 e ganhar Grand Slams e citou Madison Keys, campeã do Australian Open de 2025 perto dos 30 anos.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/paula-badosa-points-madison-keys-sends-clear-message-ambitions",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T14:00:01Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "f17b3395226c1698"
+  ],
+  "id": "n-f17b3395226c1698"
  },
  {
   "titulo": "Balanço de 2026 aponta evolução do tênis masculino brasileiro",
@@ -230,6 +284,30 @@
   "id": "n-a8357ae1b741a995"
  },
  {
+  "titulo": "Venus Williams relembra casamento e presente especial de Serena",
+  "resumo": "Venus Williams celebrou o primeiro aniversário de casamento com Andrea Preti publicando fotos da cerimônia e lembrando um presente especial da irmã, Serena. Entre outras novidades das férias do circuito, Elina Svitolina apresentou um livro para jovens leitores e Carlos Alcaraz passeou pela Costa Rica.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://www.yahoo.com/entertainment/celebrity/articles/very-special-gift-serena-williams-124815609.html",
+    "idioma": "en"
+   },
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-off-season-diaries-venus-williams-reveals-serenas-gift-elina-svitolina-unveils-her-book-and-carlos-alcaraz-explores-costa-rica/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T12:48:15Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "d902b2ecca5e1f97",
+   "7c9cf01b4f778d81"
+  ],
+  "id": "n-d902b2ecca5e1f97"
+ },
+ {
   "titulo": "Orlando Luz e Rafael Matos fazem reta final da pré-temporada em Itajaí",
   "resumo": "A dupla brasileira Orlando Luz e Rafael Matos realiza as últimas semanas de pré-temporada em Itajaí, em Santa Catarina. Depois de uma temporada histórica em 2026, os dois têm estreia prevista para o ATP 250 de Auckland.",
   "categoria": "Brasileiros",
@@ -348,6 +426,24 @@
   "id": "n-fff3429da90f0bdb"
  },
  {
+  "titulo": "Sobrinha de Pete Sampras quer seguir carreira no tênis profissional",
+  "resumo": "A sobrinha de Pete Sampras tem como objetivo se tornar tenista profissional. Em reportagem do Tennis365, ela falou de uma vantagem que ainda não aproveitou nesse caminho.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/pete-sampras-niece-reveals-untapped-advantage-targets-tennis-career",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T12:15:40Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "21e2a6c10db479b9"
+  ],
+  "id": "n-21e2a6c10db479b9"
+ },
+ {
   "titulo": "Mateus Alves e Bruno Fernandez lideram saltos de brasileiros no ranking da ATP",
   "resumo": "Finalista do Challenger de La Paz, na Bolívia, Mateus Alves ganhou 37 posições e chegou ao 344º lugar do ranking. Bruno Fernandez, semifinalista do mesmo torneio, subiu 62 postos e agora é o 595º. O Brasil termina o ano com oito jogadores entre os 300 melhores, liderados por João Fonseca (46º) e Thiago Wild (87º).",
   "categoria": "Brasileiros",
@@ -364,6 +460,24 @@
    "9e5fd60acd9021e9"
   ],
   "id": "n-9e5fd60acd9021e9"
+ },
+ {
+  "titulo": "Wawrinka se declara fã de Alcaraz: “É capaz de fazer tudo em quadra”",
+  "resumo": "Stan Wawrinka elogiou Carlos Alcaraz e disse que o espanhol é capaz de fazer tudo em quadra. Segundo o Bola Amarela, o suíço será mais um fã do jogador.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Bola Amarela",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdS1PM3dXWXlLdEwwV09pNWwtNndfV3BKLWRQUl95UHl3V3VRR01rTXpaN21pcFdxVVYyUUx4MzhRRlllLWYzWkdiOWR1Z3NrQkVnOTVqWlliMjFYUEdLTzFnMmdWR2szRGtRS1UzaUJnajhaR1dLWGtmbWVnRUxtZnprNllJUVk0UEotS3NRSVBKcnc?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-21T11:57:53Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "fbdac2dc8ec37345"
+  ],
+  "id": "n-fbdac2dc8ec37345"
  },
  {
   "titulo": "Medvedev defende calendário mais curto e cita a Fórmula 1 como inspiração",
@@ -448,6 +562,24 @@
    "eae4e83bf7819f85"
   ],
   "id": "n-eae4e83bf7819f85"
+ },
+ {
+  "titulo": "Rune celebra ter ex-preparador físico de Murray na equipe para 2027",
+  "resumo": "Holger Rune se disse muito feliz por contar em 2027 com Matt Little, ex-preparador físico de Andy Murray. O dinamarquês, atual 324º do mundo, ficou fora na maior parte do ano por causa de uma ruptura no tendão de Aquiles. Desde a volta, em outubro, chegou às quartas de final na Basileia, e agora diz que precisa recuperar totalmente a movimentação.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/one-best-atp-star-andy-murrays-incredible-former-coach-team",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T10:20:23Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "3aab03bcd6b5389b"
+  ],
+  "id": "n-3aab03bcd6b5389b"
  },
  {
   "titulo": "Fritz e De Minaur ficam fora do Six Kings Slam; Musetti entra na chave",
@@ -681,6 +813,24 @@
   "id": "n-427630554b9cd19b"
  },
  {
+  "titulo": "Premiação do Six Kings Slam é comparada aos ganhos de Alcaraz na ATP em 2026",
+  "resumo": "Com o Six Kings Slam prestes a começar, o Yahoo Sports comparou o prêmio que Carlos Alcaraz pode receber no evento com o total que ele ganhou na ATP em 2026. Lorenzo Musetti, Daniil Medvedev e Novak Djokovic também jogam a exibição na Arábia Saudita.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/prize-money-carlos-alcaraz-could-020000241.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T02:00:00Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "36a8c737208c57ac"
+  ],
+  "id": "n-36a8c737208c57ac"
+ },
+ {
   "titulo": "Australian Open já tem cinco baixas importantes, com Sinner e Keys na lista",
   "resumo": "O Australian Open, que começa em 17 de janeiro, em Melbourne, já soma cinco ausências de destaque. No masculino, estão fora Jannik Sinner, que se recupera de cirurgia no joelho, e Matteo Berrettini, com lesão no cotovelo. No feminino, não jogam Madison Keys, campeã de 2025 e afastada para cuidar da saúde mental, Hailey Baptiste, com lesão no joelho, e Alina Korneeva, com lesão na perna.",
   "categoria": "Grand Slam",
@@ -733,6 +883,24 @@
    "9c7c8953e1ab94d6"
   ],
   "id": "n-2a1c321359525f28"
+ },
+ {
+  "titulo": "Djokovic completa três anos sem conquistar um Grand Slam",
+  "resumo": "Novak Djokovic já está há três anos sem ganhar um título de Grand Slam. O 24º e mais recente veio com vitória sobre Daniil Medvedev. Um levantamento publicado no Yahoo Sports lista todos os jogadores que derrotaram o sérvio em Slams desde então.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/every-player-beaten-novak-djokovic-010000782.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-21T01:00:00Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "4edacd8c21aafa89"
+  ],
+  "id": "n-4edacd8c21aafa89"
  },
  {
   "titulo": "Querrey diz que Shelton atrai mais torcida do que Djokovic",
@@ -863,6 +1031,24 @@
   "id": "n-fd3399e4b5d50f67"
  },
  {
+  "titulo": "Tennis365 vê seis meses decisivos para o futuro de Raducanu",
+  "resumo": "Uma análise do Tennis365 afirma que Emma Raducanu terá seis meses cruciais pela frente, que podem definir seu futuro no tênis. O texto discute por que a britânica poderia se sentir tentada a encerrar a carreira em 2027. Trata-se da opinião do site, e não de um anúncio da jogadora.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/wta-tour/emma-raducanu-retirement-2027",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-20T21:00:37Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "28e8c602a89324ac"
+  ],
+  "id": "n-28e8c602a89324ac"
+ },
+ {
   "titulo": "Band analisa o que freou João Fonseca após a virada sobre Djokovic em Roland Garros",
   "resumo": "Uma reportagem da Band discute o que parou João Fonseca depois da vitória de virada sobre Novak Djokovic em Roland Garros. O texto trata o resultado como histórico.",
   "categoria": "Brasileiros",
@@ -879,6 +1065,24 @@
    "2be914290f8987f9"
   ],
   "id": "n-2be914290f8987f9"
+ },
+ {
+  "titulo": "História: Adrian Quist e os dez títulos seguidos no Australian Open",
+  "resumo": "O Yahoo Sports relembrou a trajetória do australiano Adrian Quist, dono de dez títulos consecutivos no Australian Open. A primeira conquista citada é de 1936, e nas duplas ele jogou ao lado de Don Turnbull.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/player-won-10-consecutive-australian-210000622.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-20T21:00:00Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "36f522a1c5683dbc"
+  ],
+  "id": "n-36f522a1c5683dbc"
  },
  {
   "titulo": "Federico Coria anuncia aposentadoria para fevereiro, em Rosário",
@@ -1000,6 +1204,24 @@
    "1e8e6b2deb777a51"
   ],
   "id": "n-1e8e6b2deb777a51"
+ },
+ {
+  "titulo": "Gauff revela em qual universidade teria jogado tênis",
+  "resumo": "Coco Gauff publicou uma foto de dez anos atrás com camisa e boné do Miami Hurricanes e contou que teria jogado pela Universidade de Miami se tivesse seguido o caminho universitário. A americana não passou pelo tênis universitário: virou profissional aos 15 anos.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/coco-gauff-reveals-where-she-200836657.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-20T20:08:36Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "7637c837d10aa12b"
+  ],
+  "id": "n-7637c837d10aa12b"
  },
  {
   "titulo": "Cirstea explica por que desistiu da aposentadoria e seguirá jogando em 2027",
@@ -1126,6 +1348,42 @@
    "821732828126cf5a"
   ],
   "id": "n-f759858846937664"
+ },
+ {
+  "titulo": "Medvedev conta que em 2025 sentiu que não conseguia mais vencer nos Grand Slams",
+  "resumo": "Daniil Medvedev disse ao Sports.ru que percebeu em 2025 que não conseguia mais ganhar nem uma partida nos Grand Slams. Naquele ano, o russo caiu na estreia em Roland Garros, Wimbledon e US Open e chegou ao 18º lugar do ranking. Em 2026 ele se recuperou: conquistou quatro títulos da ATP e voltou ao top 5.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/daniil-medvedev-admits-discovered-harsh-190000706.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-20T19:00:00Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "33c5db4bdb9db87f"
+  ],
+  "id": "n-33c5db4bdb9db87f"
+ },
+ {
+  "titulo": "Vacherot mira as quartas de um Grand Slam em 2027",
+  "resumo": "Valentin Vacherot disse ao Tennis Legende que seu objetivo para 2027 é chegar pelo menos às quartas de final de um Grand Slam, mas que ainda não pode colocar o título como meta. Em 2026, ele venceu sua primeira partida em chave principal de Slam no Australian Open, onde foi à terceira rodada, e perdeu Wimbledon por uma fratura por estresse no pé esquerdo. Campeão do ATP 500 da Basileia, terminou o ano no top 30 e começa 2027 em Hong Kong e Adelaide.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/valentin-vacherot-responds-asked-thinks-190000086.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-20T19:00:00Z",
+  "criadoEm": "2026-12-21T15:07:34Z",
+  "idsRobo": [
+   "eceeb8bb0826bee4"
+  ],
+  "id": "n-eceeb8bb0826bee4"
  },
  {
   "titulo": "Zverev é apontado como vítima em caso de suposta fraude de ex-piloto de Fórmula 1",
