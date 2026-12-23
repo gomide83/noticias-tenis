@@ -1,14 +1,8 @@
 {
- "atualizadoEm": "2026-12-22T20:49:14Z",
+ "atualizadoEm": "2026-12-23T01:17:34Z",
  "totalFontes": 22,
  "fontesComFalha": [
-  "L'Équipe",
-  "Google Notícias: tênis",
-  "Google Notícias: ATP e WTA",
-  "Google Notícias: João Fonseca",
-  "Google Notícias: Bia Haddad",
-  "Google Notícias: Sinner, Alcaraz e Djokovic",
-  "Google Notícias: ténis (Portugal)"
+  "L'Équipe"
  ],
  "vistos": {
   "d76863300539b3f3": "2026-12-15T11:58:40Z",
@@ -17,9 +11,319 @@
   "361a4ead0e7de34f": "2026-12-18T06:30:13Z",
   "4d46cb8e1fbaed28": "2026-12-19T01:39:43Z",
   "db02a850970ff73f": "2026-12-20T06:12:30Z",
-  "d49071d836781fd8": "2026-12-21T07:12:02Z"
+  "d49071d836781fd8": "2026-12-21T07:12:02Z",
+  "7923288209dc1516": "2026-12-23T01:17:34Z"
  },
  "noticias": [
+  {
+   "titulo": "December 23, 2003: Zina Garrison makes history as first Black captain of US Fed Cup team",
+   "link": "https://www.tennismajors.com/billie-jean-king-cup/december-23-2003-zina-garrison-makes-history-as-first-black-captain-of-us-fed-cup-team-313425.html",
+   "fonte": "Tennis Majors",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-23T01:17:34Z",
+   "trecho": "After a stellar playing career, Garrison took over as captain from Billie Jean King. But there would be a bitter ending to King's reign as Fed Cup captain",
+   "id": "7923288209dc1516",
+   "coletadoEm": "2026-12-23T01:17:34Z",
+   "dataEstimada": true
+  },
+  {
+   "titulo": "Gasquet diz que Nadal em Roland Garros era o maior desafio de todos e compara com Djokovic e Federer",
+   "link": "https://www.tenisnews.com.br/gasquet-diz-nadal-maior-desafio-todos/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-23T00:54:12Z",
+   "trecho": "Richard Gasquet, ex-top 5 do mundo e já aposentado, descreveu qual é o maior desafio de todos no tênis. Ele viveu a época do Big 3 e enfrentou todos. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! O tenista comparou enfrentar Rafael Nadal em Roland Garros com Novak Djokovic no piso duro ou […]",
+   "id": "b3c2175b43cb6ed4",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Filho de Hewitt é um dos convidados no torneio de Adelaide e verá homenagem ao pai",
+   "link": "https://www.tenisnews.com.br/definidos-convidados-adelaide/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-23T00:31:04Z",
+   "trecho": "A organização do ATP 250 de Adelaide, na Austrália, definiu os convites para a chave principal do evento jogado na semana do dia 11 de janeiro e que antecede o Australian Open. Entre eles está o do jovem de 18 anos, Cruz Hewitt, filho de Lleyton Hewitt, que foi campeão do torneio, foi ex-número 1 […]",
+   "id": "378e4f8f0bee9dd2",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "The ATP top 10 when Grigor Dimitrov last played Australian Open qualifying 16 years ago",
+   "link": "https://sports.yahoo.com/tennis/articles/atp-top-10-grigor-dimitrov-000000549.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-23T00:00:00Z",
+   "trecho": "Grigor Dimitrov is set to compete in Australian Open qualifying for the first time since 2011. Dimitrov advanced to the main draw that year after...",
+   "id": "e7b13280820e898d",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Rafael Jodar picks the one skill Rafael Nadal had that he really ‘loved’",
+   "link": "https://sports.yahoo.com/tennis/articles/rafael-jodar-picks-one-skill-000000349.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-23T00:00:00Z",
+   "trecho": "Rafael Jodar has praised the mental strength that his fellow Spaniard Rafael Nadal showed during his tennis career. Widely regarded as one of the greatest...",
+   "id": "f3be36b8451550ca",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Former Australia tennis prodigy Akira Santillan handed record seven-year doping ban",
+   "link": "https://www.theguardian.com/sport/2026/dec/23/former-australia-tennis-prodigy-akira-santillan-seven-year-doping-ban",
+   "fonte": "The Guardian",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-22T23:45:03Z",
+   "trecho": "Japan’s world No 372 admitted using banned substance clenbuterol ITIA said it is largest sanction it has issued for anti-doping breaches Akira Santillan, once seen as one of the big young hopes of Australian tennis, has been handed a seven-year ban, the longest suspension ever handed out by the sport’s prosecutors for doping offences. Tokyo-born, Brisbane-raised Santillan, who has switched his allegiance between Japan and Australia during his career, admitted using the banned substance clenbuter",
+   "id": "50551b156af9896c",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "João Fonseca faz avaliação física no COB antes de embarcar para a Austrália",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjlTQ2FBZkdHcHR4MTMyUmdZMW1xWFM1SnZSUTJqbDI3cW5RWENQYmNubkthUEhqTmV5MG1FaEhKSnJoSW1Gcjk0NXJiSkpXVnk1LXpHVURuQnRYNlN3VzNma1V1TFlZdGV3NGdzc2lHNFVGQzhseDF4REcyaDdybDhsTUhoZC1Bdnp1dk1Jc3BVaDVGUTZiRTBnTkdlWnNBcVJRY0NrUEhpdFp1ZWNOdEV4Qlo?oc=5",
+   "fonte": "BrasilTenis",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T23:37:51Z",
+   "trecho": "",
+   "id": "c6d0230c2e0d6ff6",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Australian Open terá quatro brasileiros no qualifying",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ1lxODFEZDM0MnVtdEM4Y0luVWtzY3hjSkxCN01RazZRd2FEVG1tSXlsTm9YM292SjJTb2ozWHNBSWRkemJZbW9HMkxtNzJqWkFPNDhzUmNVVlJncC11QkVHNERHX3hHVFdKam10MW0ydWJhcmh6bzkzYWtEQUR2V2hjSFFZQjlLbG5jd3VWZWk4cEp6aEp3?oc=5",
+   "fonte": "BrasilTenis",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T23:36:04Z",
+   "trecho": "",
+   "id": "1ef861b406754ab3",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Guto Miguel começará 2027 como Nº 1 do mundo. Storck terá melhor ranking",
+   "link": "https://www.tenisnews.com.br/guto-miguel-comecara-2027-como-no-1-do-mundo-storck-tera-melhor-ranking/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T23:27:23Z",
+   "trecho": "O goiano Guto Miguel abrirá a temporada 2027 como numero 1 do ranking juvenil. O mato-grossense Leonardo Storck ganhou posições e finalizará o ano entre os 20 melhores do mundo no juvenil. A dupla brasileira lidera a lista entre os tenistas sul-americanos. Guto Miguel fecha o ano como número 1, enquanto Storck é o 17° […]",
+   "id": "4e90337ec60d5b38",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Sabalenka dá nota 5 para temporada e é taxativa sobre excesso de torneios",
+   "link": "https://www.tenisnews.com.br/sabalenka-nota-5-taxativa-excesso-torneios/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T22:42:23Z",
+   "trecho": "Em entrevista ao First & Red, Aryna Sabalenka, atual número três do mundo, classificou como bem mediana sua temporada de 2026 onde perdeu a liderança do ranking e ficou sem títulos desde o final de março. “Eu classificaria a temporada como uma montanha-russa. Houve muitos momentos difíceis, tanto física quanto mentalmente. Por isso, daria uma […]",
+   "id": "7e121027734aca36",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Panatta: «Sinner é um exemplo a seguir, mesmo quando não está em competição»",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjZxWlNrdUJlOTNxQ3U0QkwtcjBoaUJVT29TeE9jbTlqSDJHemR6MHk3RzVCNjluWWg1bUluN1dZaFhjMVI3dzhRek4yQ0I2dFFLS2VmM1kzYjJ1aUdWVktUWUFTYng5MXc3OFRSS2o2RGRJNHNUY2h4VUJXcFh2aS1ZVFZXZmhuc2MwVDMyVm1xNnhGWEgzSTI5UQ?oc=5",
+   "fonte": "Bola Amarela",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T22:26:45Z",
+   "trecho": "",
+   "id": "3c42a0a8c20f80bf",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Elena Rybakina finalmente é a jogadora mais completa do circuito WTA?",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSRXAtTWI3bFplM2dQZ19mdUxJTUhhWGZNckFGZm5vUFhRWWxWUTlweWNwbWhFYXNjby12bE9WdzJzRDB4U1pTY25NNUx0NHphY2E5VlJGekl1N2pWMWhVaWhxMl9xU3RTMGVFLVdkbmZPb1hNX3c?oc=5",
+   "fonte": "Playmaker Brasil",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T22:24:29Z",
+   "trecho": "",
+   "id": "4cad2dfd6d0c4ecf",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Heide lidera quatro brasileiros inscritos no qualifying do Australian Open de 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1o3QUoyUnRTSXdEbU9ScDlKNkd3VGs2TU5hZXVITjdkcGFlVEd2WmkyZlBtSVFwVVBzak9Lc2ZUZWRRc1c4TV9NdzI2bkkzU2RjclZIbVFiYnpIWEVVenQ3YWszUjNZdFdfVVhMREV3RzZtbzN5VWNiQ01DcDlTS3dYRGpzVjdJSVJMa0RZeFkwLWItd0kyUEdtMVpIeXNMeHhFZDYxWXVQdWc?oc=5",
+   "fonte": "Site GLP4",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T22:04:05Z",
+   "trecho": "",
+   "id": "21d4f1a6de7b59f2",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "He was the Filipino player who took on Rod Laver at the Australian Open 46 years before Alex Eala was born",
+   "link": "https://sports.yahoo.com/tennis/articles/filipino-player-took-rod-laver-220000316.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-22T22:00:00Z",
+   "trecho": "Alex Eala was born on May 23, 2005, and 21 years later, she’s a bona fide top-20 player with Grand Slam ambitions. She’s taken Filipino...",
+   "id": "72f2367c185466d5",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Alexander Zverev celebrates winning German sports honour after his fantastic 2026 season",
+   "link": "https://sports.yahoo.com/tennis/articles/alexander-zverev-celebrates-winning-german-220000507.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-22T22:00:00Z",
+   "trecho": "Alexander Zverev continues to reap the rewards from his fantastic 2026 season on the ATP Tour. Zverev is the year-end number one, rising to the...",
+   "id": "5e672b21ca0aa96b",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "3 Top Players Withdraw From Six Kings Slam Exhibition in Saudi Arabia",
+   "link": "https://sports.yahoo.com/tennis/articles/3-top-players-withdraw-six-215909046.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-22T21:59:09Z",
+   "trecho": "Three of the best tennis players have withdrawn from the lucrative Six Kings Slam exhibition tournament. The four-day event will be held in Riyadh, Saudi Arabia, featuring six top ATP players. This will be the third edition. The tournament was originally scheduled to take place in October, but was postponed due to security concerns in …",
+   "id": "fb05768997032cb3",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Australian Open oferecerá auxílio para alimentação e hospedagem dos tenistas",
+   "link": "https://tenisbrasil.uol.com.br/australian-open-oferecera-auxilio-para-alimentacao-e-hospedagem-dos-tenistas.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T21:44:00Z",
+   "trecho": "Melbourne (Austrália) – Os jogadores que disputarem o Australian Open de 2027 terão direito a uma ajuda de custo diária de até 600 dólares australianos para despesas com hospedagem e alimentação durante o torneio. Os benefícios foram divulgados pela organização e são independentes da premiação em dinheiro, que ainda não teve seus valores anunciados para […] O post Australian Open oferecerá auxílio para alimentação e hospedagem dos tenistas apareceu primeiro em TenisBrasil .",
+   "id": "6bad91bc0320825f",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Alcaraz impressionado com a base de Guto Miguel",
+   "link": "https://www.tenisnews.com.br/alcaraz-impressionado-base-guto-miguel/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T21:39:27Z",
+   "trecho": "Em entrevista para a CazéTV, Carlos Alcaraz se mostrou impressionado com a base de jogo que Luis Guto Miguel possui com apenas 17 anos de idade. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! O bate-papo foi ao ar esta semana e foi feito antes do duelo do Super Match no final de […]",
+   "id": "7802f35a53ae2193",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Monteiro anuncia fim da parceria com treinador após cinco anos",
+   "link": "https://tenisbrasil.uol.com.br/monteiro-anuncia-fim-da-parceria-com-treinador-apos-cinco-anos.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T21:17:21Z",
+   "trecho": "Rio de Janeiro (RJ) – O cearense Thiago Monteiro anunciou o encerramento de sua parceria com o treinador espanhol Ruben Ramirez Hidalgo, que o acompanhou nos últimos cinco anos. A separação foi comunicada pelo próprio tenista nas redes sociais nesta terça-feira, durante o início da preparação para a temporada 2027, que será a última de […] O post Monteiro anuncia fim da parceria com treinador após cinco anos apareceu primeiro em TenisBrasil .",
+   "id": "b10b2189872b51d9",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Alcaraz: the Davis Cup and Olympic gold are the two titles he wants most",
+   "link": "https://www.tennismajors.com/atp/alcaraz-the-davis-cup-and-olympic-gold-are-the-two-titles-he-wants-most-868493.html",
+   "fonte": "Tennis Majors",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-22T21:14:08Z",
+   "trecho": "In an interview with Brazilian channel CazéTV, recorded during his visit to São Paulo, the Spaniard names the Masters 1000 events still missing from his record, then the two goals that matter more to him. He also explains what Roger Federer's game meant to him.",
+   "id": "91f8a7e4f1365a18",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Lucas Miedler vence prêmio de melhores pontos do ano da ATP e supera João Fonseca",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTkzam5OMFlzLUVpQ2VfZjBaQmg4cEsyQTBKa3h2cmVPcE5SanI2M2d0SjhJWldQdEh0QUI0ckxwXzFsZkRtS3JVTlpIanJnQ3plX2JpQk9nNVBoa1YxemRid1ZKRm1EdTgyZzlBbFc1cGVWNGhNUlJySWR0VmhnSU9LeHBaaGVMbktuTzMzVTlRc1Rlb3NIWkZNeV9RVGlDWWtsZ0V2THlyTjV3VU5XVkZXSQ?oc=5",
+   "fonte": "Jornal Diário do Povo",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T21:05:00Z",
+   "trecho": "",
+   "id": "1be4af0a6989ecb0",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Sinner escolhe torneio de retorno ainda em 2027",
+   "link": "https://www.tenisnews.com.br/sinner-escolhe-torneio-de-retorno-ainda-em-2027/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T21:04:46Z",
+   "trecho": "Ao contrário do que informaram os mais recentes rumores do tênis, Jannik Sinner está trabalhando para retornar ao circuito profissional ainda em 2027 e já tem o torneio foco na volta. É isso que garante uma reportagem mais recente da Sky Sports Italia. Segundo apurou o canal, Sinner voltará para a casa dos pais, nos […]",
+   "id": "a88ae6b6c84bdf37",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Jannik Sinner’s 2027 tennis schedule",
+   "link": "https://www.tennis365.com/tennis-features/jannik-sinner-2027-schedule-tennis",
+   "fonte": "Tennis365",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-22T21:00:29Z",
+   "trecho": "Where will Jannik Sinner play in 2027? The post Jannik Sinner’s 2027 tennis schedule appeared first on Tennis365 .",
+   "id": "5d5352d36b38947c",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Pego no doping, tenista japonês sofre suspensão recorde",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVNGd01BM1Zma0d1RTZUbWQ4TU9IamZNeEl5enkyd2RsYzU4R0tWRURyT2Y5UnVyb1R5LU45ZXpLbW5XSkl5NHRzOUhSRGFZUnRibXBfWFpnZlMwRUlNcTEwcklaTVJNclBJckVETHpNY3FCVW9KVmx3VjVHY2JreWJDY0JzeWdWNUJTaHlxQUxJaDJsLUJMNmtTNGxYdmpVWEtpa0hRWkJEQQ?oc=5",
+   "fonte": "LANCE!",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T20:59:18Z",
+   "trecho": "",
+   "id": "8a78e34a982091a1",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Rafael Nadal Gets Back On Court to Face Ben Shelton At MGM Slam 2027",
+   "link": "https://www.ubitennis.net/2026/12/rafael-nadal-gets-back-on-court-to-face-ben-shelton-at-mgm-slam-2027/",
+   "fonte": "Ubitennis",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-22T20:53:53Z",
+   "trecho": "Rafael Nadal expects some clarity on his body during this tournament 22-time Grand Slam Champion Rafael Nadal is set to return to court in February at the MGM Slam exhibition event in Las Vegas. This will be the Spaniard’s first game in over two years, and he expects clear answers about his body and recovery […]",
+   "id": "2eabb7741343ac0a",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Natal terá exibição com Rybakina, Sabalenka, Swiatek e outras estrelas",
+   "link": "https://tenisbrasil.uol.com.br/natal-tera-exibicao-com-rybakina-sabalenka-swiatek-e-outras-estrelas.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T20:52:43Z",
+   "trecho": "Incheon (Coreia do Sul) – O Natal terá uma programação especial para os fãs de tênis. Seis das principais jogadoras do circuito feminino se reúnem entre os dias 25 e 27 de dezembro para disputar o The Six, torneio-exibição na Coreia do Sul. O elenco conta com Elena Rybakina, Aryna Sabalenka, Iga Swiatek, Mirra Andreeva, […] O post Natal terá exibição com Rybakina, Sabalenka, Swiatek e outras estrelas apareceu primeiro em TenisBrasil .",
+   "id": "1f70870ac08c417a",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Medvedev usa a Fórmula 1 como exemplo e afirma: «Todos os torneios deviam ter a mesma importância»",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGNRVWhibzVvX01IdUotMm56ODFONFN6aEpDeEdwMXNLYmhLLUp1U1BmN05ZSkpGVVFJZEVad1Z2UklhTVNLTmQtS3d1SU05SlB4UHgyNTdQQXZ5YW9wRGJ1LVhXdjBoSHJzNzd3WlVlVk81UmZRWVluYXVCNGN3RkdHLXNOdWVIRGtMcjZMZkRfVW1ndnQ2YlBFNjJHb0xJbHhjbTQyZFFJNlViRmFjVzFpSmNlZFRFNXc?oc=5",
+   "fonte": "Bola Amarela",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T20:47:59Z",
+   "trecho": "",
+   "id": "e61b118b24d05f45",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
+   "titulo": "Japonês recebe a maior suspensão da história por doping",
+   "link": "https://www.tenisnews.com.br/japones-recebe-a-maior-suspensao-da-historia-por-doping/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T20:47:28Z",
+   "trecho": "O anúncio da Agência Internacional de Integridade no Tênis (ITIA), de que o japonês Akira Santillan recebeu uma suspensão de sete anos afastado das quadras em razão de múltiplas violações do código antidoping do esporte, trouxe à tona que esta é a maior punição já imposta a um atleta pelo órgão. Leia mais:Mais três tenistas […]",
+   "id": "71936332bd6649d6",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
   {
    "titulo": "Ruud replaces Fritz at the Six Kings Slam: the full Riyadh field and schedule",
    "link": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
@@ -54,6 +358,17 @@
    "coletadoEm": "2026-12-22T20:49:14Z"
   },
   {
+   "titulo": "Billie Jean King Cup troca China por EUA como sede da fase final, após prejuízo de US$ 53 milhões",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQThnNTF0TDVKLWZSalplMFBBdF9tV1RqYWxNTzdWcWRDc0tpOW5FMmlLUlVZNTEzcWxHR1VSWlVJVnBENTlUTEtfbUx5bDcyQzVRSzNhR080eTZxZWk3c3VYOXQ3YXljVk5CSGVES3k5SmE0bmxPYV8tb09mVVZYQWxuanRDNjdtRXh5dlBNTVhpQ3M4cXA0VnlKQzJFWlFsMG1RUTJLRndqenNJTktDVjlrak5ubERJOVduM3NTTlRvVm45dVBSS0NFMWN2WGM?oc=5",
+   "fonte": "Máquina do Esporte",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T20:06:00Z",
+   "trecho": "",
+   "id": "d0fc929d3b7b449e",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
    "titulo": "The eight players who beat Rafael Nadal in his final season and how they’ve done since",
    "link": "https://sports.yahoo.com/tennis/articles/eight-players-beat-rafael-nadal-200000613.html",
    "fonte": "Yahoo Sports",
@@ -63,6 +378,17 @@
    "trecho": "Rafael Nadal was unable to win a single title in the final season of his tennis career in 2024. Nadal won 22 Grand Slam titles...",
    "id": "25ac5af923b13092",
    "coletadoEm": "2026-12-22T20:49:14Z"
+  },
+  {
+   "titulo": "‘An enigma’ – Former world No 1 baffled by mysterious absence of WTA star who beat Serena Williams and Coco Gauff",
+   "link": "https://www.tennis365.com/tennis-news/enigma-no-1-baffled-mysterious-absence-wta-star-beat-serena-williams-coco-gauff",
+   "fonte": "Tennis365",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-22T20:00:00Z",
+   "trecho": "\"I don't know what's going on.\" The post ‘An enigma’ – Former world No 1 baffled by mysterious absence of WTA star who beat Serena Williams and Coco Gauff appeared first on Tennis365 .",
+   "id": "eb6b9b136cdadf51",
+   "coletadoEm": "2026-12-23T01:17:34Z"
   },
   {
    "titulo": "Tênis pode ser jogado distante de Los Angeles na Olimpíada",
@@ -153,6 +479,17 @@
    "coletadoEm": "2026-12-22T20:49:14Z"
   },
   {
+   "titulo": "Gauff, Shelton e Tsitsipas: veja as estrelas que abrirão a temporada de tênis em 2027",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcVNMeTJHLXFTTVdGYmdqc0JCUS1PZjRpM2tScU4tMXk5S0Jkd3FjcTRfNXhHVk9sRUZLXzhfa2FCb0ZQNHAyVW1hVFl6ZHBiUFV2eFZ6aVFBakhVbnpfZS1LeFFyNHdwT1hkVnVkRFVEeEc3OUloa0pXVzExSVpSSGp0ZkFCeF9wTkRlTnhRYVpjak9CYkZuM3RuT2lsVTlkOFd2MUVvcVFVQ2d6WXA5RjdLT3lCZU5ZbHJBYjltXzFtS2VsZ2c?oc=5",
+   "fonte": "Rádio Itatiaia",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T19:15:47Z",
+   "trecho": "",
+   "id": "6675ad4c877f00cf",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
    "titulo": "Jódar se une a Fils, Cobolli e Musetti na exibição de Kooyong",
    "link": "https://tenisbrasil.uol.com.br/jodar-se-une-a-fils-cobolli-e-musetti-na-exibicao-de-kooyong.html",
    "fonte": "TenisBrasil",
@@ -162,6 +499,17 @@
    "trecho": "Melbourne (Austrália) – O espanhol Rafael Jódar é a mais recente atração confirmada na exibição de Kooyong, que será disputada entre os dias 12 e 14 de janeiro, na semana que antecede o Australian Open. O francês Arthur Fils e os italianos Flavio Cobolli e Lorenzo Musetti também estarão em Melbourne para a disputa do […] O post Jódar se une a Fils, Cobolli e Musetti na exibição de Kooyong apareceu primeiro em TenisBrasil .",
    "id": "41a8073b2fc6b674",
    "coletadoEm": "2026-12-22T20:49:14Z"
+  },
+  {
+   "titulo": "Após 43 anos, Brasil reencontrará Grã-Bretanha por vaga na fase final da Billie Jean King Cup",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYS1pcmpwM0VXY0Q2c1ItRzdTTEliUkZsNzBQNFpjbnR4YXZ1dmZnMkNvd1hySGdYTXllU0pYTl90N2tjajQ2b0tZT1ZXay05MjBydVBsaGJLSHM5bEFoUXptTmx6NW1uekRQTGlVcjA0S2x4VmxFdnd5WUt1a1FQZmM4WklmNl9Db0VvY08yR0N2Q3NScGZwSUpFUWJsUXloR0tyOTJBV2RFMlZwNW81ZXltazBfR1BG?oc=5",
+   "fonte": "Site GLP4",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T19:13:11Z",
+   "trecho": "",
+   "id": "c3a358104dd7b928",
+   "coletadoEm": "2026-12-23T01:17:34Z"
   },
   {
    "titulo": "Svitolina explica o que mudou nas relações no circuito",
@@ -175,6 +523,17 @@
    "coletadoEm": "2026-12-22T20:49:14Z"
   },
   {
+   "titulo": "Paolini fica fora das duplas do Australian Open e mira volta ao top 10",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2ZNZzlsUHNlWlpiUGNULW44ZERmSmFMcFRFdkN2eXEycVdPZExyeWs3NUhGQXJ1bElGTEt3d1dZR1pwOEhKRzdhbzd5eUNTZGwwS0kxbWdWSGJxODluTzlFaTFDX3JXQy1xRmJEbGVwX0Vocll4OFRueE8xOUtkbWEzM2ItWnZlMnNVYkM3R2RlUG1RWW5XaFZmRHFjc1VuVzg1YmNXTzZVckViWVRUbUtpZw?oc=5",
+   "fonte": "Jornal Diário do Povo",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T19:07:00Z",
+   "trecho": "",
+   "id": "db8586f368137f53",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
    "titulo": "Roger Federer’s former coach explains why rivalry with Novak Djokovic was ‘entirely’ in Swiss star’s hands",
    "link": "https://www.tennis365.com/tennis-news/roger-federers-former-coach-rivalry-novak-djokovic-entirely-swiss-hands",
    "fonte": "Tennis365",
@@ -184,6 +543,17 @@
    "trecho": "Ivan Ljubicic's comments may upset some Novak Djokovic fans... The post Roger Federer’s former coach explains why rivalry with Novak Djokovic was ‘entirely’ in Swiss star’s hands appeared first on Tennis365 .",
    "id": "39bf217b96ae9db6",
    "coletadoEm": "2026-12-22T20:49:14Z"
+  },
+  {
+   "titulo": "EXCLUSIVE: Serena Williams Reveals Her Life Has Always Been 'Touched by Gold' In New Documentary",
+   "link": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/exclusive-serena-williams-reveals-her-190004878.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-22T19:00:04Z",
+   "trecho": "In an exclusive interview with Athlete Lifestyle On SI, the four-time Olympic gold medalist shares how her passion for gold has driven her on and off the court, including a connection to her life-threatening health scares.",
+   "id": "851c82f0171406f8",
+   "coletadoEm": "2026-12-23T01:17:34Z"
   },
   {
    "titulo": "Rafael Jodar to join Nick Kyrgios at tournament just before the Australian Open",
@@ -384,6 +754,17 @@
    "coletadoEm": "2026-12-22T20:49:14Z"
   },
   {
+   "titulo": "Brasil conhece adversária na Billie Jean King Cup; veja confronto",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUdKMVcySVdfWEFTdG9PWE1XSmVpa19TNDhPM0YwQms3NFNkQXN6S0lERW1fRlBiUHdndHpLal9laldoVC1rOFRsRjNrbDhlaXVSSEc5Z29LNkJPbmx1VWJ4WmlVMWRTeGpuZ25wMzc0OUZDRy1OWEdxa3lPeVVwaEY4dERlLVg1VTR0VjdkZzk3WTZjODI5ZzBZT3A4SWxTWlE?oc=5",
+   "fonte": "LANCE!",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T16:26:36Z",
+   "trecho": "",
+   "id": "7dd28e0d8e87df78",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
    "titulo": "Six Kings Slam comete gafe brutal em anúncio de Musetti",
    "link": "https://www.tenisnews.com.br/six-kings-slam-comete-gafe-brutal-musetti/",
    "fonte": "Tenis News",
@@ -404,6 +785,17 @@
    "trecho": "Ben Shelton and Rafael Nadal are set to play each other in a Las Vegas exhibition event on February 28 next year. Rafael Jodar and...",
    "id": "e3fb17c4d8555b1d",
    "coletadoEm": "2026-12-22T20:49:14Z"
+  },
+  {
+   "titulo": "Após João Fonseca, mato-grossense Leonardo Storck surge como novo talento no circuito profissional de tênis",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOENjWFhzdlgyMnF0SUFPYW1Yc2J6WEpONlk5Nmh1RDJTMjBtQ3ZOSU5JNlhhWjFueWxPSnhmYXBabnhOWVUta1p2MFZWZ2Z1dk5JbVhWXzNBdzBfYUN0WnRRM2xpeWxQVHFXdy1KVlZEYkoteXd1LTBocVQ2dDR2ZDJ3Rm51SC1iajlWQjVscXZvbVh2cDg2MW9QQnpLVnVDa2htNm0wYy00VTZVVmxaY0NfUzFkbVI2cVlIdlkwOWtnZ0NyLWRiLWFKTEQ3Ny1Sa0dTWGRIOGhBbVBUZ0pjbzdWeDBUYkxpSlJFMUUzYjdqd3hZV2hldw?oc=5",
+   "fonte": "MT Esporte",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T15:58:35Z",
+   "trecho": "",
+   "id": "084b68451699cfcd",
+   "coletadoEm": "2026-12-23T01:17:34Z"
   },
   {
    "titulo": "Sabalenka desafia WTA: “Nada me obrigará a jogar”",
@@ -437,6 +829,17 @@
    "trecho": "Foram definidos, nesta terça-feira, os dois substitutos de Alex De Minaur e Taylor Fritz para a disputa do Six Kings Slam, torneio de exibição com estrelas realizado neste final de ano em Riad, na Arabia Saudita. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! Lorenzo Musetti foi confirmado como um deles após sua […]",
    "id": "ad2fd1224a94cd91",
    "coletadoEm": "2026-12-22T20:49:14Z"
+  },
+  {
+   "titulo": "Jannik Sinner oficialmente fora do Open da Austrália após cirurgia ao joelho",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ3ZLcFpEM3dnb1llWmp1Y1RpX05GT2wxQWxSQXN4M2FUdW1oa3hFMVpwdzBjdWhtd2J5akpaeHpieUJVWFp2V1REMVlGZ2xESkhZVW1ZUloyMmZzWE1ENHJMWmlmNVNFXzJpZU45bWhwc0kxLXBwTVpTeWc3Wk5ZQ2ljTk14LTE4cGx0SlJUdlR4MUFvLUpLUmhwb2xFanNoZXhDemV1c095R0Z2?oc=5",
+   "fonte": "Lente Desportiva",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T15:45:00Z",
+   "trecho": "",
+   "id": "6dfcf2baaad1440f",
+   "coletadoEm": "2026-12-23T01:17:34Z"
   },
   {
    "titulo": "Tennis player Santillan banned 7 years for doping and false medical evidence",
@@ -514,6 +917,17 @@
    "trecho": "Los Angeles (EUA) – A pouco mais de um ano e meio dos Jogos Olímpicos de 2028, o tênis pode mudar de sede. As instalações do complexo de Carson, na região metropolitana de Los Angeles, não estariam agradando aos organizadores, que teriam três alternativas fora da Califórnia: Nova York, Cincinnati e Charlotte. A informação foi […] O post Los Angeles desagrada e tênis olímpico pode mudar de local apareceu primeiro em TenisBrasil .",
    "id": "87be9b43796f3646",
    "coletadoEm": "2026-12-22T14:56:35Z"
+  },
+  {
+   "titulo": "Tênis: Brasil terá Grã-Bretanha pela frente na briga por vaga nas Finais da Billie Jean King Cup",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb3daTC1EU0ZOcy03NG5rYUpQdFZFX1ZYU29hQ0xmVEpkTFJWSGJvZW44MnFJeVZJdkNxQ3VQNDhpWmtSQzM5Yy0zVHMxTnl5N1QxWE1Wb3paUkZKWHFXT2tjUFNNNXVKT3o3TVJQSnVJRktaUC1kNkQzbk02ZjFMOU02YWJlTjI4VThlWktUX1VmcjVwYWx1Y3pmb19NTHNnelRpcXBMV1lTSTYyT3VVanp5Zm1WRGxsS3pGOENSSERVT0E3azV1eExyUQ?oc=5",
+   "fonte": "Surto Olímpico",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T14:23:38Z",
+   "trecho": "",
+   "id": "ca1db26bdfa3beb8",
+   "coletadoEm": "2026-12-23T01:17:34Z"
   },
   {
    "titulo": "Mais três tenistas são suspensos por doping",
@@ -690,6 +1104,17 @@
    "trecho": "Bengaluru (Índia) – Invicta na campanha do bicampeonato dos Kites na World Tennis League, Belinda Bencic reconheceu que precisa mudar sua postura nos torneios de Grand Slam. A suíça, que não chegou às quartas de final em nenhum dos quatro principais eventos do circuito nesta temporada, atribuiu parte de suas dificuldades ao excesso de cobrança. […] O post Bencic admite excesso de cobrança nos Grand Slam apareceu primeiro em TenisBrasil .",
    "id": "c87871c844990087",
    "coletadoEm": "2026-12-22T14:56:35Z"
+  },
+  {
+   "titulo": "Tenista cuiabano, Leonardo Storck dá salto no ranking mundial após temporada de conquistas no tênis",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSnRHS3pON0t6Mk1neVA4V25MM2ZYRU9LWUJfcVd0VDVRQTFCMUdXd3VDc1R1eUk3ZWhQbkJobWlPSGR4Q1ZlamdRaUFOZHJjczVBNUo2amJRYlpmYlFzVlZxbDlDZVVlUXhFNVZvRVNGUEFkYk84TjVwbzNjOWhVTjRjSHhWdlJQTjdXUnJqN1RTNGxDOXVlbzFwaS1RMVlPeUxPMWl6QlQ3RXRDSHNTRXRJd2xURm9FU2pqOW5pYUtRXzZvQzRsUU1sR1p4Y3h3VDlXS1pXdw?oc=5",
+   "fonte": "Rdnews",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T13:11:00Z",
+   "trecho": "",
+   "id": "a66c9c1171e61d1b",
+   "coletadoEm": "2026-12-23T01:17:34Z"
   },
   {
    "titulo": "Serena Williams, Simone Biles & Other American Olympics Legends Getting Left Out of Top-10 GOAT List Angers Rennae Stubbs",
@@ -989,6 +1414,17 @@
    "coletadoEm": "2026-12-22T14:56:35Z"
   },
   {
+   "titulo": "Alcaraz: «O meu ídolo sempre foi Nadal mas nunca ninguém teve o estilo do Federer»",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMnJxRjVhbEp3NmhVOXM4MHBBV1R0dHhlMU9yRjI3ZXRTcEtUZFM4WmJ4MlBkZHhtS09qMXprcTBmT3hhWkFiWXJJOGVmX2tROHZfaVFfQi1paGpIOG4zQ0xyM1JkcDZCa1d5cUd5bUJlWlA0bnYxUFdTYzBZQjFLdTRuTjQxamh4ZjgtWUVNOUFKbU1KcmZMUWl6MXJUWHloaFE3cA?oc=5",
+   "fonte": "Bola Amarela",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T10:32:59Z",
+   "trecho": "",
+   "id": "d76704d19b83deaf",
+   "coletadoEm": "2026-12-23T01:17:34Z"
+  },
+  {
    "titulo": "“Ben Shelton Getting Cooked” – Fans React As American Joins Rafael Nadal In Las Vegas For ‘Bizarre’ Exhibition Battle",
    "link": "https://sports.yahoo.com/tennis/articles/ben-shelton-getting-cooked-fans-102046715.html",
    "fonte": "Yahoo Sports",
@@ -1064,6 +1500,17 @@
    "trecho": "Britain's Jack Draper enters Australian Open qualifying, having missed out on a main-draw place because of his injury struggles.",
    "id": "123d44dd52fc553b",
    "coletadoEm": "2026-12-22T14:56:35Z"
+  },
+  {
+   "titulo": "Rafael Nadal bate Djokovic e vence pela nona vez o Masters 1.000 de Roma",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT2NXYmthNFpSZ0ZLWWVnZ0JNaEUxc1V1Q1kwcUtaU0ZraGdmRmZOYVRQeWJUa2N2NTJaVDloMDlDV3dDakM4WDdtN2dXbVFrQkRSNThlODhMaC1ja0phRzVwRlpxTmZBdzZodHFiOHgyc3pUbTF6eklDQWRpSDYwM29ocG1hdjFXRXFGckpwNkhnanhfVlFtRUpfS3VXUVVmWUVJblFjN0wyWTNBV2sxc0l2eHBCVThNTVY4Y2RHaVBTYVhwWmVF?oc=5",
+   "fonte": "RTP",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T09:06:04Z",
+   "trecho": "",
+   "id": "1982a52123eed068",
+   "coletadoEm": "2026-12-23T01:17:34Z"
   },
   {
    "titulo": "US college tennis: Congress votes to cap international players at 20% of each team from 2029",
@@ -1306,6 +1753,17 @@
    "trecho": "Magda Linette survived a scare on her trip, but it left her in an unpredictable place. The Polish player was on a transatlantic flight that had to make an emergency landing in Iceland, and she saw the stop as beyond her circumstances. “When I board a plane, I usually know where and when I’ll land,” […] The post Emergency Landing Throws Magda Linette’s Travel Plans Into Chaos With Unexpected Detour appeared first on EssentiallySports .",
    "id": "8da5cd64f1ded280",
    "coletadoEm": "2026-12-22T06:37:25Z"
+  },
+  {
+   "titulo": "Djokovic enfrenta uma pressão imensa no Aberto da Austrália de 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNek84WUJFc2N4V2NvdmYzOExKbnIwazZyR3N1RHd0UllDbE1fUkhSS1RKaEJtOFFvY1FPU2dlTS1EQWhGM3ozT0pvVGRmRmRmV2hCMUJEM0NHb3p4cEdTSDUxR3NpSGdSSUNYTmdXOHpVdjhNOWV1amQxcEFkRWV1Z29B?oc=5",
+   "fonte": "Vietnam.vn",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-22T03:35:11Z",
+   "trecho": "",
+   "id": "4214477f57149a5c",
+   "coletadoEm": "2026-12-23T01:17:34Z"
   },
   {
    "titulo": "Djokovic confirma três torneios no início da temporada 2027",
@@ -4652,314 +5110,6 @@
    "trecho": "Pela primeira vez depois da cirurgia no joelho, realizada em 24 de novembro, Jannik Sinner apareceu sem muletas. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! Ele esteve no jogo de futebol entre Milan e Como e recebeu uma homenagem do time milanês com uma camisa do clube e seu nome estampado. Em […]",
    "id": "f41240301478bb42",
    "coletadoEm": "2026-12-20T06:12:30Z"
-  },
-  {
-   "titulo": "Genie Bouchard explains what made Serena Williams so tough to play against",
-   "link": "https://sports.yahoo.com/tennis/articles/genie-bouchard-explains-made-serena-010000269.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-20T01:00:00Z",
-   "trecho": "While there is a debate to be had on the men’s side, there aren’t too many arguments over who the greatest women’s tennis player of...",
-   "id": "a940953e8349cb8f",
-   "coletadoEm": "2026-12-20T06:12:30Z"
-  },
-  {
-   "titulo": "She reached four consecutive Australian Open finals but never won the title",
-   "link": "https://sports.yahoo.com/tennis/articles/she-reached-four-consecutive-australian-010000193.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-20T01:00:00Z",
-   "trecho": "Andy Murray is not the only player who reached a number of Australian Open finals without winning the title. Murray lost all five Australian Open...",
-   "id": "2fc7483995bec811",
-   "coletadoEm": "2026-12-20T06:12:30Z"
-  },
-  {
-   "titulo": "João Fonseca na Austrália: quando começa a temporada do brasileiro em 2027?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQnYzWFlRQ1NhajBISjhySnpNWGt6UWYxQXVIdGpZM0I1enpzNE4tMHdJWm1mRmRSZGRNTWszSU9FVFVZTlRaTjRQUDJXR25RRVRFcGNob1FUZHRsLXlIYTVMSmJLZ2NSa1lPZU1WZ0pBNm50RjFWZ0lhNi1Pb3NXQk1zZEF1N2dEZUxZMDRHcUxwbmpJMWZVMGpnMW9MYzA?oc=5",
-   "fonte": "Site GLP4",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-20T00:37:46Z",
-   "trecho": "",
-   "id": "f9344bea2fcb969d",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "What Matteo Berrettini said after losing the 2021 Wimbledon final as he misses another Grand Slam with injury",
-   "link": "https://sports.yahoo.com/tennis/articles/matteo-berrettini-said-losing-2021-000000838.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-20T00:00:00Z",
-   "trecho": "Matteo Berrettini will miss the 2027 Australian Open due to injury. The Italian still hasn’t recovered from an elbow injury he picked up during the...",
-   "id": "e318b7b1cb6aad4e",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Tenista brasileiro Mateus Alves avança à final de challenger na Bolívia",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM2VLQW9zWm5fM3FHdlNhUHdRTGhNS2tHck1xbWZxQm93SkNna2YyY0pkdEhXVjRLVGZQVjF2cmRWam10V1ZUVTJ2WTJlWFI1M3IwZTUwS2RLeTdncE9QYklIZ2dJelhIZmF4a0dRX08yWXE3azdGOG1SY1R5UndiWXZzOGtYT01PQ0lGQjhQbmszTkM0aVZtLTljbG1xdUxUdGtmOERoVV96X3djTFB1bjdoWVhBbWpwZVF3OFp0Nl94TXo5dXROYUt5cUYtQmw3dG9ici1IV3lBX3hvR3N3VEdGV04xQUJtNEdad0xoTVl1RWhrYnVv?oc=5",
-   "fonte": "GZH",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T23:58:23Z",
-   "trecho": "",
-   "id": "369ba22368617359",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Berrettini withdraws from the 2027 Australian Open: “The elbow injury is still not 100%”",
-   "link": "https://www.tennismajors.com/atp/berrettini-withdraws-from-the-2027-australian-open-the-elbow-injury-is-still-not-100-868430.html",
-   "fonte": "Tennis Majors",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-19T23:52:28Z",
-   "trecho": "The Italian, a semi-finalist in Melbourne in 2022, says he needs more rest after the right elbow problem that forced him out of the Paris Masters in November. The Australian Open starts on 17 January.",
-   "id": "c39854f894790224",
-   "coletadoEm": "2026-12-21T17:11:33Z"
-  },
-  {
-   "titulo": "Sérvia é suspensa até 2043 por manipulação de resultados",
-   "link": "https://www.tenisnews.com.br/servia-suspensa-ate-2043/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T23:44:00Z",
-   "trecho": "A Agência Internacional de Integridade do Tênis informou uma nova punição por manipulação de resultados no circuito profissional. Nikol Palecek recebeu uma suspensão de 18 anos e uma multa de US$ 70.000 por manipular três de suas próprias partidas e tentar manipular outras sete. A ITIA informa que a atleta está impedida de competir, treinar […]",
-   "id": "40558bce4ada58d0",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "TCU Men's Tennis Lands British Rising Star Rhys Lawlor",
-   "link": "https://sports.yahoo.com/womens-college-basketball/articles/tcu-mens-tennis-lands-british-234114304.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-19T23:41:14Z",
-   "trecho": "TCU men's tennis adds British standout Rhys Lawlor, a Wimbledon junior sensation and professional doubles champion, to its 2027 recruiting class.",
-   "id": "4fbd3f22156bbea0",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Panatta exalta Sinner: “É um exemplo mesmo quando não joga”",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWlGLUF3Q0Z4cWF4WXNqZlNvT2JEOTBGN0Y3RUVibUVTckM4MUdfVnVCbmdMb3g5bGZpclhRQVdEUUdCeUZpeDVqSDllNnJab25VVEVwVWVwRXJlQndqeTg0Rkd4VzJxcU95T2FEdDZ4MmVQeF9BTUx3dERBQkRfRld2R2FRV19mTjZoQlNuOW80dHZodXROcVA4WQ?oc=5",
-   "fonte": "BrasilTenis",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T23:28:02Z",
-   "trecho": "",
-   "id": "823d921b2f32b76c",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Argentinas fazem final do W15 de Mogi das Cruzes. Brasileiras buscam troféu nas duplas",
-   "link": "https://www.tenisnews.com.br/argentinas-final-w15-mogi/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T23:08:00Z",
-   "trecho": "A programação deste sábado (19) do Brasil Tennis Classic – W15 de Mogi começou com as semifinais de simples, que classificaram duas argentinas para a decisão do torneio: Josefina Estevez e Sol Larraya Guidi. Durante o dia, também foram disputadas as partidas de quartas de final e semifinais de duplas, definindo uma final com três […]",
-   "id": "a0cbebd286eddb8b",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Svitolina desiste da World Tennis League por problemas de saúde",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNamlKQ3gybnI3UTlpcXdCY211Q1g4V0hBc0hwcUtKSDlwTlhJNGpjYklsNHEzNEktUjY0SWowX3A3OUgxX2JnanFHczFPaThwYVVzank0RENldE5MTlMtOTlPR0k2MWxpNkotRVIxWVBac2VYVjVHb3VMVXNqMlJibzBETHVlcjJGZ2NMSy1BWlp0ZW5keEZWWDNKQzlhZFJNNVl3?oc=5",
-   "fonte": "Jornal Diário do Povo",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T23:08:00Z",
-   "trecho": "",
-   "id": "4a9bd741628f9437",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "A doação de Luka Doncic após a explosão de uma fábrica na Sérvia atrai elogios de Novak Djokovic",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWHJyRzdQSFJVMFE5bkVWMDR5ZGgtYnJYMlAyTUFxYmtRZGVsRXVWam5OR1ZhSXhWSThzOC1sUmFzVldtT1JvakJycFZCb1hpY1FoWklnZXZYUUt3VnhKUXNDaWlLWEdnaXQ2eXBiaHJLVzZvWU50TzlxcmhZNWNDb0d2WXFrR0N1X2t3bjU3bmMxeEw1TE1BeUFnM1JvVEk0X3BiR1hPVU5GUDNjaEV6b1NRNDF1ck1pZGw3SHlLa1Z3MDhtVFhZelpRcm1zU01qbGExMmpqLTlJSGtaWEZWUw?oc=5",
-   "fonte": "Segunda Base",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T23:03:29Z",
-   "trecho": "",
-   "id": "1b6ffb072c95e1a3",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "The ATP player who inflicted the heaviest defeat of Roger Federer’s career in just 53 minutes",
-   "link": "https://sports.yahoo.com/tennis/articles/atp-player-inflicted-heaviest-defeat-230000227.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-19T23:00:00Z",
-   "trecho": "Roger Federer was not always on the winning side of one-sided scorelines in his career. Federer is considered to be one of the greatest tennis...",
-   "id": "502fcae94dd1e76a",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Federer reunites with retiring Wawrinka in doubles for career-capping exhibition night",
-   "link": "https://sports.yahoo.com/tennis/articles/federer-reunites-retiring-wawrinka-doubles-225614773.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-19T22:56:14Z",
-   "trecho": "GENEVA (AP) — Roger Federer was the star guest for Stan Wawrinka's career-capping exhibition match night on Saturday as they recreated their 2008 Olympics gold medal-winning doubles partnership.Wawrinka and Federer teamed up to play Andy Murray and Gaël Monfils in a crowd-pleasing two-setter of stellar retirees in the arena that was Switzerland's home venue in their run to the 2014 Davis Cup title.",
-   "id": "21dd3d428c6e0ab9",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Luka Doncic’s ‘significant’ donation after Serbian factory explosion draws praise from Novak Djokovic",
-   "link": "https://sports.yahoo.com/general/articles/luka-doncic-significant-donation-serbian-225424877.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-19T22:54:24Z",
-   "trecho": "Lakers star Luka Dončić’s powerful philanthropic act has earned the respect of a tennis legend. An Instagram post from Serbian news outlet Sportal was captioned (in translated English), “As Sportal...",
-   "id": "0be5e11f87cccdb4",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Guga Kuerten, aos 50 anos, ganhou mais de R$ 80 milhões em prêmios e 3 Roland Garros no tênis e hoje comanda negócios que podem faturar R$ 50 milhões por ano",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iYXJ2LWtLaXllZ1pXSmJac3dyVkR6enlKMkpXS2oxc3BuUklUZ0tBRVNEQ2duT3UtQjdXSTZOSFM3VFJBSEpKSVhwY21NWTlrWVRGTkpDbktjeFBsdTV4cW1YbmVsOXBvN1lSZlgzdzdrZFpsaGswLXRR?oc=5",
-   "fonte": "Super Rádio Tupi",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T22:48:23Z",
-   "trecho": "",
-   "id": "73db37d890b60962",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Wawrinka se despede em festa com Federer, Monfils e Murray",
-   "link": "https://tenisbrasil.uol.com.br/wawrinka-se-despede-em-festa-com-federer-monfils-e-murray.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T22:31:37Z",
-   "trecho": "Genebra (Suíça) – Stan Wawrinka teve uma despedida especial diante do público suíço neste sábado. Em evento batizado de ‘One Last Backhand’ (Um Último Backhand), o tricampeão de Grand Slam venceu uma partida de duplas ao lado de Roger Federer, superando a parceria formada por Andy Murray e Gael Monfils por 6/3 e 6/2. O […] O post Wawrinka se despede em festa com Federer, Monfils e Murray apareceu primeiro em TenisBrasil .",
-   "id": "40c81a02f0c85fed",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Wawrinka se despede do tênis em grande estilo na companhia de Federer, Murray e Monfils",
-   "link": "https://www.tenisnews.com.br/wawrinka-despede-tenis/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T22:19:46Z",
-   "trecho": "O suíço Stanislas Wawrinka, ex-top 3 e vencedor de Grand Slams, realizou neste sábado seu evento oficial de despedida do tênis profissional. O evento ocorreu na cidade de Genebra, na Suíça. Primeiramente, Stan pariticipou de uma sessão de autógrafos com o público presente. A seguir, em uma quadra com pintura inusitava, fez um set de […]",
-   "id": "6b5f0d1d5af71e07",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "“Psyched Venus Williams Out Mercilessly” – Fans React To Serena Williams’ Pregnancy Confession To Sister Before Australian Open 2017 Final",
-   "link": "https://sports.yahoo.com/tennis/articles/psyched-venus-williams-mercilessly-fans-221252054.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-19T22:12:52Z",
-   "trecho": "In her latest documentary, “Serena Williams: Touched By Gold,” the 23-time Grand Slam champion discussed playing seven weeks pregnant with Olympia during her 2017 Australian Open championship run. Williams defeated her sister, Venus Williams, in straight sets, 6-4, 6-4, to move past Steffi Graf’s Open era record of 22 Grand Slam singles titles.",
-   "id": "1f4a3e660d1503b7",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "‘Melhores do Ano’: Zverev é o destaque do tênis masculino em 2026",
-   "link": "https://tenisbrasil.uol.com.br/melhores-do-ano-zverev-e-o-destaque-do-tenis-masculino-em-2026.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T22:00:24Z",
-   "trecho": "São Paulo (SP) – A temporada de Alexander Zverev foi considerada o grande acontecimento do tênis masculino em 2026. Os títulos de Roland Garros e US Open, somados à conquista inédita da liderança do ranking mundial, fizeram o alemão aparecer com ampla vantagem na votação popular e entre os especialistas convidados na tradicional pesquisa “Melhores […] O post ‘Melhores do Ano’: Zverev é o destaque do tênis masculino em 2026 apareceu primeiro em TenisBrasil .",
-   "id": "197da8fe6b66021a",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Nick Kyrgios questions ‘really stupid’ controversy Serena Williams once had at the US Open, ‘it doesn’t make sense’",
-   "link": "https://sports.yahoo.com/tennis/articles/nick-kyrgios-questions-really-stupid-220000681.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-19T22:00:00Z",
-   "trecho": "Nick Kyrgios has given his verdict on the Serena Williams controversy during the US Open final in 2018. Williams has been involved in a number...",
-   "id": "29bf5cace52c07e2",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Definidos os finalistas do Challenger de Blumenau, com rara coincidência",
-   "link": "https://www.tenisnews.com.br/definidos-finalistas-challenger-blumenau/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T21:34:07Z",
-   "trecho": "Foram definidos neste sábado os finalistas do Challenger 50 de Blumenau (SC), torneio jogado no saibro do Tabajara Tênis Clube. Vindo de título no Corcovado Tennis Open, torneio da mesma categoria realizado no Rio de Janeiro na semana anterior, o espanhol Oriol Roca Batalla, 232 do mundo e cabeça de chave 1 da competição, triunfou […]",
-   "id": "10f670a965edd54a",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "Corretja vê 2027 como possível melhor temporada de Alcaraz",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObU5YdDVkT25CLW96TEpRNFZEVWppY3JLd01rQXpHdW91bHhUVXVjQnBXSm5xV3Frem8waVJjd1VDS3U4SzU0TDNKang5LUNRWjlfYnJxYlc1QjZ1Z0JTaFFETnd1X3F0SmQ1WFlZcGJ0bHgwS2RPZ0E1VzNnT214czZnLVpxM1ZPV1kwdXN3RkhEam1LWGxxdGU4Um9SeVo2akR4VFJCcURYMnVJQjlGOQ?oc=5",
-   "fonte": "Jornal Diário do Povo",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T21:07:00Z",
-   "trecho": "",
-   "id": "1c1439f2dcb47b7e",
-   "coletadoEm": "2026-12-19T21:39:50Z"
-  },
-  {
-   "titulo": "Pedretti cai na semifinal do ITF W50 de Punta Cana",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUhPaDFraUhUaDFydFc5RExTeUpBd291d1ZuWlFhWk51Sng3aUhfXzNSajMwMUdsaVd6UXNNdTIzQVg2RXJUMl96RWIyeFRITV93eHFCRkVZZmVjVWhtUG55a1dvczZEWkFQWmc1anZuZHBpTmgxY1lSX2ZjWUI4N0phT3dQSzI0MTBHbzlXYl9qaWdSQTlZNDR5VlVBRjRMbWNKRTItbmY3aW1xc1I5STVhaVJEeHctQlM3QURB?oc=5",
-   "fonte": "Jornal Diário do Povo",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T21:05:00Z",
-   "trecho": "",
-   "id": "c753e96631c79959",
-   "coletadoEm": "2026-12-19T21:39:50Z"
-  },
-  {
-   "titulo": "Mirra Andreeva replaces Elena Rybakina as No 1, Iga Swiatek up to 2nd, Aryna Sabalenka drops to 8th – alternative rankings",
-   "link": "https://www.tennis365.com/tennis-news/mirra-andreeva-replaces-elena-rybakina-no-1-iga-swiatek-2nd-aryna-sabalenka-8th-alternative-rankings",
-   "fonte": "Tennis365",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-19T21:00:25Z",
-   "trecho": "A look at the alterative UTR women's rankings. The post Mirra Andreeva replaces Elena Rybakina as No 1, Iga Swiatek up to 2nd, Aryna Sabalenka drops to 8th – alternative rankings appeared first on Tennis365 .",
-   "id": "b1311df08fbd63f5",
-   "coletadoEm": "2026-12-20T00:52:35Z"
-  },
-  {
-   "titulo": "The 11 players who helped break British tennis record in 2026",
-   "link": "https://sports.yahoo.com/tennis/articles/11-players-helped-break-british-210000282.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-19T21:00:00Z",
-   "trecho": "British players won a record-breaking 19 Challenger Tour titles in 2026. Great Britain broke the record they set a year earlier, when they won 15...",
-   "id": "b76b9c07af1ca976",
-   "coletadoEm": "2026-12-19T21:39:50Z"
-  },
-  {
-   "titulo": "David Ferrer reveals how his relationship is with Casper Ruud after becoming his coach ahead of 2027",
-   "link": "https://sports.yahoo.com/tennis/articles/david-ferrer-reveals-relationship-casper-210000326.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-19T21:00:00Z",
-   "trecho": "Casper Ruud is set to work with former Spain Davis Cup captain David Ferrer next season. Ferrer, whose last Davis Cup tie at the helm...",
-   "id": "de473f3106908e9c",
-   "coletadoEm": "2026-12-19T21:39:50Z"
-  },
-  {
-   "titulo": "Mateus Alves vence semifinal e vai à decisão do Challenger de La Paz",
-   "link": "https://www.olimpiadatododia.com.br/tenis/782944-mateus-alves-vence-semifinal-e-vai-a-decisao-do-challenger-de-la-paz/",
-   "fonte": "Olimpíada Todo Dia",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-19T20:53:45Z",
-   "trecho": "Brasileiro derrotou o mexicano Alex Hernández em sets diretos, enquanto Bruno Fernandez foi eliminado por Juan Pablo Ficovich; final será neste domingo (20) O post Mateus Alves vence semifinal e vai à decisão do Challenger de La Paz apareceu primeiro em Olimpíada Todo Dia .",
-   "id": "47ccc22dfac41cdd",
-   "coletadoEm": "2026-12-19T21:39:50Z"
   }
  ]
 }
