@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T21:29:37Z",
+ "atualizadoEm": "2026-12-25T01:45:57Z",
  "totalFontes": 22,
  "fontesComFalha": [
   "L'Équipe"
@@ -12,9 +12,143 @@
   "4d46cb8e1fbaed28": "2026-12-19T01:39:43Z",
   "db02a850970ff73f": "2026-12-20T06:12:30Z",
   "d49071d836781fd8": "2026-12-21T07:12:02Z",
-  "7923288209dc1516": "2026-12-23T01:17:34Z"
+  "7923288209dc1516": "2026-12-23T01:17:34Z",
+  "f6b008333e1f738c": "2026-12-25T01:45:57Z"
  },
  "noticias": [
+  {
+   "titulo": "December 25, 1942: The day Francoise Durr was born",
+   "link": "https://www.tennismajors.com/wta-tour-news/december-25-1942-the-day-francoise-durr-was-born-313600.html",
+   "fonte": "Tennis Majors",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-25T01:45:57Z",
+   "trecho": "On December 25, 1942, Francoise Durr, one of the greatest French tennis players in history, was born. Discover a little more about her and particularly the unorthodox technique she had",
+   "id": "f6b008333e1f738c",
+   "coletadoEm": "2026-12-25T01:45:57Z",
+   "dataEstimada": true
+  },
+  {
+   "titulo": "Draper desiste do Australian Open de 2027 e prevê retorno em janeiro",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2dJa2VyeTl0b2s2LUxpZjlYM2Y2ajMwQTVucUdUMV95VEJnNnRDakFqZXNjSmtYUjlNMEIzckllb2RNVDRMRWUwNXdkZU1RNDVFbjcwUjhyeVVYaU5PUHA1RkNaZHFwaTlFY3VVY01NWHJ2NVZuR2hJb0JpNjQ0LXRVeUZMdjNhVl95TW9kcTMwYXJPaUtXMVhaNjNFalB1aU1BZ1VmVFFqc2Q2MWlTQ25B?oc=5",
+   "fonte": "Jornal Diário do Povo",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-25T01:04:00Z",
+   "trecho": "",
+   "id": "69ae97c6e4dec669",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
+  {
+   "titulo": "Fritz vence desafio inusitado contra youtuber em set de tênis",
+   "link": "https://tenisbrasil.uol.com.br/fritz-vence-desafio-inusitado-contra-youtuber-em-set-de-tenis.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-25T00:27:19Z",
+   "trecho": "Los Angeles (EUA) – Atual número 9 do mundo, o norte-americano Taylor Fritz participou de um desafio inusitado contra o criador de conteúdo Winston Du. Em um set com uma regra especial, o youtuber começou todos os games com vantagem de 40 a 0, precisando vencer apenas mais um ponto para fechar o game. Já […] O post Fritz vence desafio inusitado contra youtuber em set de tênis apareceu primeiro em TenisBrasil .",
+   "id": "51a500d73877e0f7",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
+  {
+   "titulo": "“What a Joke,” “Ridiculous”: Fans React as Baylor Signs ATP World No. 194 Juan Manuel La Serna Amid College Tennis Debate",
+   "link": "https://sports.yahoo.com/college-sports/articles/joke-ridiculous-fans-react-baylor-002417621.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-25T00:24:17Z",
+   "trecho": "Baylor University’s decision to sign ATP World No. 194 Juan Manuel La Serna has sparked debate among college tennis fans about international recruitment and opportunities for American players.",
+   "id": "887ad5a7fc7acf91",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
+  {
+   "titulo": "A tenista Zhang Zhizhen ficará de fora do Aberto da Austrália de 2027 devido a um erro de inscrição.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOC16Vm9pMmZGNzYxZ2IwUHJkTWNCUE5Pc3preHl1T1lzUjhaeG5XNUd0SlV0c0pXUDlBVDZRUm5jU2ZnVlV0RV9wd2JCLUtpNHR4cnp4VHp4UzVHdWpQc2FIOHdBUzZ1SWFBa1RPbVVVUTBxSjdtZ1h0T0R6UnhqczlxSTdKb1hFdjdmR2dhNA?oc=5",
+   "fonte": "Vietnam.vn",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-25T00:17:45Z",
+   "trecho": "",
+   "id": "67efa1d70d11a514",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
+  {
+   "titulo": "The two matches Novak Djokovic once described as the ‘heaviest defeats’ of his career",
+   "link": "https://sports.yahoo.com/tennis/articles/two-matches-novak-djokovic-once-000000372.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-25T00:00:00Z",
+   "trecho": "As a 24-time Grand Slam champion, Novak Djokovic has suffered few devastating defeats. The Serbian superstar has been largely triumphant on the professional circuit since...",
+   "id": "7789fc0583e9c7e4",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
+  {
+   "titulo": "Alcaraz lidera ranking de desempenho sob pressão em 2026",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzZaYnFrWk13X1E5VnI2SUp1cDdBalNqcEFyMFRwVFBtUXJjNldvQm5vNWVZZFZFZFJLT1Y2dGxUN01uSHhhTWRSR3NFeTJKRV9ONlVWOEYxbTBvNU1XM1hMekpleENfbjJXc091eWZzeXRITGt5eTZWTFZWUDdLczl3WklzSlEyc3lKV1BqOVU3bVI1QnZUcG5FSDFHSTdVVjBqaDVCVmRtT2pDaElfOFo4aG5LQQ?oc=5",
+   "fonte": "Jornal Diário do Povo",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-24T23:03:00Z",
+   "trecho": "",
+   "id": "468047b86612af11",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
+  {
+   "titulo": "Australian Open terá oito novidades para o público em 2027",
+   "link": "https://tenisbrasil.uol.com.br/australian-open-tera-oito-novidades-para-o-publico-em-2027.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-24T22:41:50Z",
+   "trecho": "Melbourne (Austrália) – Depois de receber um público recorde de mais de 1,3 milhão de pessoas na edição deste ano, o Australian Open prepara uma série de mudanças em Melbourne Park. A organização do primeiro Grand Slam da temporada detalhou na última terça-feira oito novidades para 2027, que vão da ampliação das arquibancadas ao uso […] O post Australian Open terá oito novidades para o público em 2027 apareceu primeiro em TenisBrasil .",
+   "id": "ef655b4c0eaa2405",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
+  {
+   "titulo": "Jack Draper makes big scheduling change and insists he has not suffered an injury setback",
+   "link": "https://www.tennis365.com/atp-tour/jack-draper-announcement-australian-open-comeback",
+   "fonte": "Tennis365",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-24T22:16:37Z",
+   "trecho": "Draper confirms he is out of the Australian Open. The post Jack Draper makes big scheduling change and insists he has not suffered an injury setback appeared first on Tennis365 .",
+   "id": "1006cd0e9b94f69d",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
+  {
+   "titulo": "Meet the Wimbledon champion who the Australian Open men’s singles trophy is named after",
+   "link": "https://sports.yahoo.com/tennis/articles/meet-wimbledon-champion-australian-open-220000503.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-24T22:00:00Z",
+   "trecho": "Norman Brookes was a seven-time Grand Slam champion and a six-time Davis Cup winner with Australasia. The Australian icon, born in St Kilda, Victoria, won...",
+   "id": "46a9e81c57d727ed",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
+  {
+   "titulo": "Aryna Sabalenka’s head-to-head record vs Naomi Osaka ahead of their exhibition match",
+   "link": "https://sports.yahoo.com/tennis/articles/aryna-sabalenka-head-head-record-220000359.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-24T22:00:00Z",
+   "trecho": "Aryna Sabalenka and Naomi Osaka will continue their exciting WTA rivalry this week at The Six exhibition in Seoul. Sabalenka and Osaka have praised Elena...",
+   "id": "c8f31d5b63f0b535",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
+  {
+   "titulo": "Fotógrafa brasileira se destaca entre as melhores fotos do mundo na temporada do tênis",
+   "link": "https://www.tenisnews.com.br/fotografa-brasileira-melhores-do-mundo-temporada/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-24T21:43:12Z",
+   "trecho": "A fotógrafa brasileira, nascida e que mora em Niterói (RJ), Viviane Lepsch, da Dream Fotografia, se destacou ao ter uma foto do torneio MT 400 do Rio de Janeiro, realizado no meio do ano na Rio Tennis Academy, como uma das dez melhores da temporada de acordo com a World Tennis. -> Clique Aqui e […]",
+   "id": "f1e6f8d14e8fc310",
+   "coletadoEm": "2026-12-25T01:45:57Z"
+  },
   {
    "titulo": "Cadastro aberto para a pré-venda de ingressos de Brasil x Holanda pela Copa Davis",
    "link": "https://www.tenisnews.com.br/cadastro-aberto-pre-venda-ingressos-brasil-holanda-copa-davis/",
@@ -1741,6 +1875,17 @@
    "trecho": "",
    "id": "e3f8c05c785da82a",
    "coletadoEm": "2026-12-23T21:17:24Z"
+  },
+  {
+   "titulo": "Sinner vence Djokovic e conquista Masters 1.000 de Xangai em ténis",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUZhbGRmTkRkY0d2dmtWRlNXTnFKNDUzRHlqQ0lkUlJwWERYY0xXamFDVWVSX3ZHT1pIZUc5dHp0blp1OThxUVVpYUE4bTNLOWNCUlhJODI0Vm53QlhmdDZHb3VaejU2V3BXVmNDMFNUUlR1WEd5a3NHX2hoWW9KSFU5OWstTTlDTW90b0JPUHhUbGZLUHNKRnFsdXVpSWxnUWVDb1JuQXJSdElJWFRhOF9jNmlzMUEzS19tS1oxcw?oc=5",
+   "fonte": "RTP",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-23T20:24:46Z",
+   "trecho": "",
+   "id": "e17630aed461ca51",
+   "coletadoEm": "2026-12-25T01:45:57Z"
   },
   {
    "titulo": "Roddick aponta ajustes para Jódar em 2027: “Precisa mudar”",
@@ -5262,325 +5407,6 @@
    "trecho": "Aryna Sabalenka experienced a rollercoaster 2026 season on the WTA Tour. Sabalenka suffered many uncharacteristic defeats throughout the campaign, but still managed to reach two...",
    "id": "9ba1865846cd48c1",
    "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "Meligeni analisa temporada de João Fonseca e aponta o que mais preocupa",
-   "link": "https://www.tenisnews.com.br/meligeni-analisa-temporada-fonseca/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-22T01:22:53Z",
-   "trecho": "Durante o New Balls Please desta segunda-feira, Fernando Meligeni fez sua análise sobre a temporada 2026 de João Fonseca, brasileiro atual 46 do mundo e que conviveu com algumas lesões durante todo o ano e se ausentou da reta final de temporada. “Temos que dividir em dois pontos: um das lesões e do final do […]",
-   "id": "1bac2260dfe8bcdf",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "What Roger Federer admitted was ‘really scary’ after winning the 2007 Australian Open",
-   "link": "https://sports.yahoo.com/tennis/articles/roger-federer-admitted-really-scary-010000956.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-22T01:00:00Z",
-   "trecho": "Roger Federer captured a second consecutive Australian Open title in 2007. The Swiss maestro – who went on to win 20 Grand Slam titles –...",
-   "id": "fd4416a0f327cec5",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "Draper é elogiado por time de Ruud após treinos na academia de Nadal",
-   "link": "https://tenisbrasil.uol.com.br/draper-e-elogiado-por-time-de-ruud-apos-treinos-na-academia-de-nadal.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-22T00:39:04Z",
-   "trecho": "Manacor (Espanha) – Sem jogar oficialmente desde agosto, Jack Draper parece estar recuperando a boa forma. Em seu podcast Off Court, Greg Rusedski contou nesta segunda-feira que ouviu elogios ao compatriota de integrantes da equipe do norueguês Casper Ruud, com quem o britânico vem treinando na academia de Rafael Nadal, em Mallorca. “Encontrei Casper nesta […] O post Draper é elogiado por time de Ruud após treinos na academia de Nadal apareceu primeiro em TenisBrasil .",
-   "id": "d5bcb842a45c1aa2",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "Novak Djokovic Makes Major Changes Ahead of 2027 Season as Adelaide Return Confirmed",
-   "link": "https://sports.yahoo.com/tennis/articles/novak-djokovic-makes-major-changes-001506149.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-22T00:15:06Z",
-   "trecho": "In preparation for beginning yet another season on the ATP Tour, it has been a fascinating off-season so far for 24-time Major champion Novak Djokovic. The Serbian has made several changes and has already announced when he will return to the tennis court to begin his 2027 season. Djokovic, who will turn 40 in 2027, …",
-   "id": "522cbe0515bc028b",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "Andrey Rublev’s 2026 Season Recap: His Worst Since 2018",
-   "link": "https://sports.yahoo.com/tennis/articles/andrey-rublev-2026-season-recap-000958199.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-22T00:09:58Z",
-   "trecho": "Andrey Rublev’s 2026 campaign stood as one of the worst of his career. The former world No. 5, a regular top-10 player for years, finished the year ranked No. 23, his first finish outside the top 20 since 2019. Rublev captured just one title—an ATP 250 in Bastad that ended a nearly 17-month drought—and reached …",
-   "id": "6bd062fc355b8a60",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "Nuno Borges’s 2026 Season Review: A Personal Record for Match Wins, But No Defining Moments",
-   "link": "https://sports.yahoo.com/tennis/articles/nuno-borges-2026-season-review-000734100.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-22T00:07:34Z",
-   "trecho": "In many respects, 2026 was the best season of Nuno Borges's career so far. He won more matches than in any other season (32); it was the first time he had a positive win/loss record in a year and even reached a first Masters 1000 quarterfinal, but it is still a season that will leave …",
-   "id": "34f81d33ba4154c2",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "João Fonseca faz avaliação física antes de embarque para a Austrália",
-   "link": "https://www.tenisnews.com.br/fonseca-avaliacao-fisica-embarque-australia/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-22T00:03:56Z",
-   "trecho": "O brasileiro João Fonseca realizou avaliação física antes de embarcar rumo à Austrália, onde disputa o ATP de Brisbane, a partir de 4 de janeiro, e o Australian Open, com início no dia 17. Atual 46 do ranking, o jovem carioca ficou afastado dos torneios na reta final de 2026 e chegou a ser dúvida […]",
-   "id": "acbcd22ea4b0be17",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "The record Mats Wilander holds at the Australian Open that is very unlikely to be beaten in the near future",
-   "link": "https://sports.yahoo.com/tennis/articles/record-mats-wilander-holds-australian-000000602.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-22T00:00:00Z",
-   "trecho": "Mats Wilander remains one of the greatest players in tennis history. The seven-time Grand Slam champion was one of a few elite Swedish players who...",
-   "id": "e0161458b399b77b",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "Lorenzo Musetti now admits how he felt after retiring while two sets up against Novak Djokovic at the Australian Open",
-   "link": "https://sports.yahoo.com/tennis/articles/lorenzo-musetti-now-admits-felt-000000005.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-22T00:00:00Z",
-   "trecho": "Lorenzo Musetti’s first Grand Slam of the 2026 season ended in cruel fashion. The Italian was one set away from reaching the Australian Open semifinals...",
-   "id": "c3824ae1180bfe43",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "Brasil enfrenta Grã-Bretanha fora de casa pelos Qualifiers da Billie Jean King Cup",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOblBobC1fOFBoeUtYRWtaYTFLTGVXa002Y3haclN4SUxrMWxvdTVaMFk0OUNqMmZYNkdlUVFLSHZvempYeUtyRDZmMFZaQmpWZ2NINFQyeFNBb2d0MFdBTEZfeUdXMFlqT2lCa1otbFhraHpsTWxsSHhYR2FrNDhxUXhwVW9pZmdfRTVXZklLdkVSVmxEbm9mV2pqRXJpNjBCMXJHY3JnMmc5bE1MZ1IyV3lR?oc=5",
-   "fonte": "Confederação Brasileira de Tênis",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T23:53:31Z",
-   "trecho": "",
-   "id": "db5637b64bdf0760",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "Definidos os convites para o torneio de Brisbane",
-   "link": "https://www.tenisnews.com.br/definidos-convites-atp-brisbane/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T23:37:12Z",
-   "trecho": "Foram definidos os tenistas contemplados com convite para a chave principal do ATP 250 de Brisbane, que começa no dia 4 de janeiro. em surpresas, os três beneficiados são australianos: o veterano James Duckworth (foto), Adam Walton e Alexei Popyrin estarão na disputa. Eles se juntam aos nomes de peso já garantidos na competição, como […]",
-   "id": "0b18cbbffb6eb598",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "Svitolina volta a falar de separação e elogia apoio de Monfils",
-   "link": "https://tenisbrasil.uol.com.br/svitolina-volta-a-falar-de-separacao-e-elogia-apoio-de-monfils.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T23:35:47Z",
-   "trecho": "Dubai (Emirados Árabes Unidos) – Alvo de críticas pelas revelações que fez sobre sua separação de Gael Monfils no início deste mês, Elina Svitolina voltou ao assunto. Em Dubai, onde mantém residência e já iniciou a pré-temporada, a ucraniana concedeu entrevista à revista Vogue. Desta vez, falou do apoio que recebeu do francês e lamentou […] O post Svitolina volta a falar de separação e elogia apoio de Monfils apareceu primeiro em TenisBrasil .",
-   "id": "db4124dd83183d3b",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "Svitolina volta a culpar a guerra por separação com Monfils em nova entrevista",
-   "link": "https://www.tenisnews.com.br/svitolina-volta-culpar-guerra-monfils/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T23:16:50Z",
-   "trecho": "Em entrevista à Vogue, a ucraniana Elina Svitolina voltou a dar declarações sobre o seu ex-marido, o francês Gael Monfils. A atleta se envolveu em diversas polêmicas nos últimos meses, dirigindo palavras ofensivas para colegas, como Aryna Sabalenka e Mirra Andreeva. A tenista voltou a colocar a Guerra entre Rússia e Ucrânia como uma das […]",
-   "id": "5d61d9472572fcdf",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "Tennis Tournament Director blown away by the impact of Alex Eala, ‘I have not even seen Roger or Rafa do that’",
-   "link": "https://sports.yahoo.com/tennis/articles/tennis-tournament-director-blown-away-230000172.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-21T23:00:00Z",
-   "trecho": "Alex Eala has quickly become one of the most popular players on the professional tennis circuit. Eala first made a name for herself at the...",
-   "id": "6b8cbe6086b1f5da",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "Djokovic quer mudanças para 2027 e termina ligação com Troicki",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmNoMGt4UnVqelRsQlRzTnllUjd0T09vaXZBbUZDekpiY2FfYTJDOWRjNTJ3M1ZlcGdPWUR4SFdnQm80UDhwdFk3WUFHRDR1RjYybG1acGNDRmRWc2JMMVBURXptNUNVbDZXYnlIemZ6Rl9qWmczSFhITFRibk9KU2c5anFxZzBoQXFEVEd3?oc=5",
-   "fonte": "Bola Amarela",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T22:57:53Z",
-   "trecho": "",
-   "id": "23506f0018f9561f",
-   "coletadoEm": "2026-12-22T06:37:25Z"
-  },
-  {
-   "titulo": "Mouratoglou sonha alto: «Quero levar o Tsitsipas a ganhar um Grand Slam»",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaUp3UE55SmVtU3k2MG1JRmNwbDdkVXlTWXQwS3VmRm5FZTJNTVROWFZLRkRIQnkyUFNrcWJfLWFtRDlFdFNJcVRweHlXbG9PalRRb3B6VzVXOGxSNDJLSFE4YWEzS0gwZ1VDMm56QkQ3a3BMeUN5RVVQMTNBblYxLUhxNEpUOWxBYkw1OW9tb1pyOG50Wll3?oc=5",
-   "fonte": "Bola Amarela",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T22:57:53Z",
-   "trecho": "",
-   "id": "21782ced65eaeba8",
-   "coletadoEm": "2026-12-22T14:56:35Z"
-  },
-  {
-   "titulo": "Vacherot quer brilhar em Grand Slam: “É hora de ser mais ambicioso”",
-   "link": "https://tenisbrasil.uol.com.br/vacherot-quer-brilhar-em-grand-slam-e-hora-de-ser-mais-ambicioso.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T22:56:53Z",
-   "trecho": "Bourg-de-Péage (França) – Depois de conquistar dois títulos no circuito da ATP, Valentin Vacherot quer dar um passo adiante nos torneios de Grand Slam. Em entrevista ao podcast Tennis Legend, o monegasco colocou entre suas metas para 2027 chegar pelo menos às quartas de final de um dos quatro grandes torneios. “É mais realista, por […] O post Vacherot quer brilhar em Grand Slam: “É hora de ser mais ambicioso” apareceu primeiro em TenisBrasil .",
-   "id": "dbd3e6cbb58a8616",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "WTA amplia igualdade de premiações e prepara expansão comercial em 2027",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUdfX2tjaUE0VUduc1lFeWxlejlsQVQzcGswUi1BM1FjcjJtWk14V3pnU0hSY0JxZHpzYVoyekdIU25Xa2I2ZlJlSFBXX1hDWnRoTlNPcTNpNlRvX0hxTlBJcU9qbUJ3X20zdjk1VU1oNEMwRDdiVWRXSTdMOG10TExXd0YwRXRoeUxCcWJHR29fTmlLVHk1X1QzdFJQRFE5MERHcUYwSGxsbWhRMUE?oc=5",
-   "fonte": "MKT Esportivo",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T22:50:30Z",
-   "trecho": "",
-   "id": "a2885ddd5e88f27e",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "WTA amplia premiação em 2027 e terá igualdade de valores em 12 dos principais torneios do tênis",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNanVVYzRlcGUzZEJuS2FwSmJlNEhxRTh1R0dPZloyQURJQ1ZhX0hGR19yTkpnMmlXT1dKZ016SW4wdnpJSS1JakpWck0wVkVfZUZLWUJkZW4xRlRUSlZkbENxdDFMZUlVLU55bmpzRWU4NUFLbUs1V0Zrc3EtREJKb3YycnRtUG4tNUxGc0ZsWXAzc3lWT3BZc18wMWM4VFE5b1Bnb1U0bUFVQ1Z1R3hLU2JoeWVhUkNWYU5LVXFBdnhpWmpDaHkzb1BjOEVhY0k?oc=5",
-   "fonte": "Máquina do Esporte",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T22:46:00Z",
-   "trecho": "",
-   "id": "bb526005f64e4b5e",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "Ranking atualizado de todos os tenistas brasileiros na ATP",
-   "link": "https://www.tenisnews.com.br/veja-o-ranking-da-atp-de-todos-os-brasileiros/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T22:31:00Z",
-   "trecho": "Atualizado em 21/12/2026 46 Joao Fonseca (BRA) 120087 Thiago Seyboth Wild (BRA) 680136 Gustavo Heide (BRA) 429181 Joao Lucas Reis Da Silva (BRA) 315186 Matheus Pucinelli De Almeida (BRA) 305218 Felipe Meligeni Alves (BRA) 264228 Thiago Monteiro (BRA) 253293 Igor Marcondes (BRA) 183303 Pedro Boscardin Dias (BRA) 174344 Mateus Alves (BRA) 158370 Eduardo Ribeiro (BRA) […]",
-   "id": "4d48e2102b78901b",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "Sobrinha de Sampras sonha com carreira profissional",
-   "link": "https://tenisbrasil.uol.com.br/sobrinha-de-sampras-sonha-com-carreira-profissional.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T22:27:14Z",
-   "trecho": "Nashville (EUA) – Quando Sophia Webster nasceu, Pete Sampras já havia encerrado a carreira profissional. Hoje, aos 21 anos, a sobrinha do ex-número 1 do mundo começa a disputar seus primeiros torneios no circuito profissional, paralelamente à carreira no tênis universitário norte-americano. A californiana defende a Universidade de Vanderbilt, no Tennessee, onde foi vice-campeã nacional […] O post Sobrinha de Sampras sonha com carreira profissional apareceu primeiro em TenisBrasil .",
-   "id": "925616339d9f7321",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "Historic 125-year-old golf course set for dramatic transformation after Wimbledon court victory",
-   "link": "https://sports.yahoo.com/golf/articles/historic-125-old-golf-course-220121293.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-21T22:01:21Z",
-   "trecho": "Wimbledon expansion plans move forward after an appeals court rejected a legal challenge to the massive project.",
-   "id": "f255ba016fa72e5c",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "Discover the magic behind Wallace & Gromit and Shaun the Sheep",
-   "link": "https://www.bbc.co.uk/iplayer/episodes/m0033hjn?at_mid=jQKGOajVA1&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-   "fonte": "BBC Sport",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-21T22:01:00Z",
-   "trecho": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-   "id": "13d0a97a0aebd2c2",
-   "coletadoEm": "2026-12-22T14:56:35Z"
-  },
-  {
-   "titulo": "Famous fans celebrate 50 years of Aardman's animation magic",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-   "fonte": "BBC Sport",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-21T22:01:00Z",
-   "trecho": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-   "id": "7c2ece41ab6282a9",
-   "coletadoEm": "2026-12-24T16:25:35Z"
-  },
-  {
-   "titulo": "Ranking de entradas WTA – 1ª a 30ª e brasileiras",
-   "link": "https://www.tenisnews.com.br/ranking-wta-1-30-brasileiras/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T22:00:00Z",
-   "trecho": "Atualizado em 21/12/2026 Veja também: 1 – Elena Rybakina (KAZ) 8,0992 – Mirra Andreeva (RUS) 7,8063 – Aryna Sabalenka (BLR) 6,6854 – Coco Gauff (EUA) 6,1635 – Jessica Pegula (EUA) 6,1606 – Elina Svitolina (UCR) 5,9217 – Linda Noskova (CZE) 4,7438 – Karolina Muchova (CZE) 4,6659 – Iga Swiatek (POL) 4,18810 – Marta Kostyuk (UCR) […]",
-   "id": "a5b2f590cec9a36d",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "What Casper Ruud’s team have been saying about Jack Draper’s level in training recently",
-   "link": "https://sports.yahoo.com/tennis/articles/casper-ruud-team-saying-jack-220000821.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-21T22:00:00Z",
-   "trecho": "Jack Draper has been playing “very well” in training lately, according to Casper Ruud’s team. That information has been shared by Greg Rusedski, who has...",
-   "id": "a478c5efa525dfde",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "Swiatek aposta na agressividade para a próxima temporada",
-   "link": "https://tenisbrasil.uol.com.br/swiatek-aposta-na-agressividade-para-a-proxima-temporada.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T21:54:24Z",
-   "trecho": "Varsóvia (Polônia) – Iga Swiatek quer passar menos tempo na defensiva em 2027. Em entrevista ao jornalista Marek Furjan, do podcast polonês Break Point, a ex-número 1 do mundo falou sobre as mudanças que vem fazendo em seu tênis ao lado do técnico espanhol Francis Roig. Swiatek começou o ano na segunda colocação do ranking […] O post Swiatek aposta na agressividade para a próxima temporada apareceu primeiro em TenisBrasil .",
-   "id": "984de0fbd74c59b7",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "Estados Unidos encaminha limitação de estrangeiros no tênis universitário",
-   "link": "https://www.tenisnews.com.br/eua-limitacao-estrangeiros-tenis-universitario/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T21:33:09Z",
-   "trecho": "Medida foi aprovada pelo Congresso dos Estados Unidos e irá para sanção do presidente Donald Trump. As novas regras passariam a valer a partir de julho de 2029 e limitam a 20% a presença de atletas estrangeiros nas equipes universitárias do país. O Senado deferiu a aprovação por 71 votos a 27, e a tendência […]",
-   "id": "ab45432022914cfe",
-   "coletadoEm": "2026-12-21T23:48:29Z"
-  },
-  {
-   "titulo": "Bouchard: “Sou fã de Federer, mas Djokovic é o maior”",
-   "link": "https://tenisbrasil.uol.com.br/bouchard-sou-fa-de-federer-mas-djokovic-e-o-maior.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-21T21:30:54Z",
-   "trecho": "Montréal (Canadá) – Por mais que Roger Federer tenha sido um de seus grandes ídolos no tênis, Eugenie Bouchard reconhece a superioridade de Novak Djokovic. Em entrevista ao site RG, a canadense também apontou Serena Williams como a adversária mais difícil que enfrentou no circuito. “Sou uma grande fã do Roger, sempre estive do lado […] O post Bouchard: “Sou fã de Federer, mas Djokovic é o maior” apareceu primeiro em TenisBrasil .",
-   "id": "91df3cf283ff969f",
-   "coletadoEm": "2026-12-21T23:48:29Z"
   }
  ]
 }
