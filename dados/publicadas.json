@@ -1,5 +1,59 @@
 [
  {
+  "titulo": "Australian Open de 2027 pode ser a última grande chance de Djokovic pelo 25º Grand Slam",
+  "resumo": "Uma análise do Playmaker Brasil discute por que o Australian Open de 2027 pode ser a última grande oportunidade de Novak Djokovic conquistar o 25º título de Grand Slam da carreira.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Playmaker Brasil",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kZUZvR19LV0pwZk1SVURZa1ZLZVdKWkFHTnJxZHBqVmNRRjFvX0dyMGVtVGlzWnpnRFBRaFlhcHIyT0NubkhpUTZTVnYwZ2Zwd3RWLS0xSzdWTEtmMlozVFF6Ukc2eURiSDMtejlDcHRQZ19WQ2lWRw?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-26T21:00:44Z",
+  "criadoEm": "2026-12-26T21:08:05Z",
+  "idsRobo": [
+   "de12856341ed7118"
+  ],
+  "id": "n-de12856341ed7118"
+ },
+ {
+  "titulo": "Brincadeira entre Sabalenka e Andreeva no The Six repercute nas redes",
+  "resumo": "Um vídeo descontraído de Aryna Sabalenka e Mirra Andreeva no The Six, exibição disputada em Seul, ganhou as redes sociais. Andreeva derruba sem querer a raqueteira de Sabalenka e corre para colocá-la de volta no lugar. A bielorrussa entra na brincadeira e finge bater na russa com um elástico de alongamento.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/o-momento-de-brincadeira-entre-sabalenka-e-andreeva-que-ganhou-as-redes/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-26T20:53:07Z",
+  "criadoEm": "2026-12-26T21:08:05Z",
+  "idsRobo": [
+   "3885e8a5c2263fec"
+  ],
+  "id": "n-3885e8a5c2263fec"
+ },
+ {
+  "titulo": "Rybakina pede mais exibições e planeja pular torneios do calendário oficial",
+  "resumo": "Durante o The Six, na Coreia do Sul, a número 1 do mundo, Elena Rybakina, disse que gostaria de ver mais eventos de exibição ao longo do ano. Para ela, esses jogos ajudam a avaliar a pré-temporada e a medir a forma antes dos principais torneios, além de entreter os fãs. Rybakina e seu treinador criticaram o calendário e revelaram que ela pretende deixar de disputar alguns torneios oficiais. A cazaque foi eliminada por Aryna Sabalenka na semifinal.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/rybakina-pede-por-mais-exibicoes/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-26T20:49:04Z",
+  "criadoEm": "2026-12-26T21:08:05Z",
+  "idsRobo": [
+   "7ab7472df3f356e5"
+  ],
+  "id": "n-7ab7472df3f356e5"
+ },
+ {
   "titulo": "Federer é o único tenista entre os 15 esportistas de maior fortuna da história",
   "resumo": "Com ganhos estimados em US$ 1,67 bilhão, Roger Federer aparece na lista dos dez esportistas com maior fortuna acumulada. A conta inclui a carreira e os negócios após a aposentadoria. O suíço é o único tenista entre os 15 primeiros.",
   "categoria": "Outros",
@@ -637,6 +691,24 @@
   "id": "n-5183d57706e691fd"
  },
  {
+  "titulo": "Sampras é o único a terminar seis temporadas seguidas como número 1 na Era Aberta",
+  "resumo": "O americano Pete Sampras é o único homem na Era Aberta a encerrar seis anos consecutivos na liderança do ranking. A sequência foi de 1993 a 1998. Ela acabou em 1999, quando Andre Agassi terminou a temporada em primeiro.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/only-man-open-era-finish-150000280.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T15:00:00Z",
+  "criadoEm": "2026-12-26T21:08:05Z",
+  "idsRobo": [
+   "376b807c6545a565"
+  ],
+  "id": "n-376b807c6545a565"
+ },
+ {
   "titulo": "Cobolli supera Sinner e leva o prêmio principal do SuperTennis Awards",
   "resumo": "O italiano Flavio Cobolli, 7º do ranking da ATP, recebeu o prêmio principal do SuperTennis Awards, à frente de Jannik Sinner. Cobolli fez a melhor temporada da carreira em 2026 e chegou à final de Roland Garros. A escolha gerou polêmica na Itália.",
   "categoria": "ATP",
@@ -689,6 +761,24 @@
    "83e3cd39e113d5ba"
   ],
   "id": "n-9c0a4fa9452fb40b"
+ },
+ {
+  "titulo": "Tony Roche, dono de 16 títulos de Grand Slam, foi técnico de Federer em seis conquistas",
+  "resumo": "Reportagem relembra a parceria entre Roger Federer e o australiano Tony Roche, contratado como técnico em 4 de janeiro de 2005. Campeão de 16 títulos de Grand Slam, Roche comandou o suíço em seis conquistas desse nível. Antes, ele havia trabalhado com Ivan Lendl e Pat Rafter.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/meet-16-time-grand-slam-140000848.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T14:00:00Z",
+  "criadoEm": "2026-12-26T21:08:05Z",
+  "idsRobo": [
+   "854a3e09e0247c32"
+  ],
+  "id": "n-854a3e09e0247c32"
  },
  {
   "titulo": "Murray sugere mudar o ranking, acabar com os cinco sets e encurtar os Masters",
@@ -1003,6 +1093,24 @@
   "id": "n-ceacccd507fca14a"
  },
  {
+  "titulo": "Em 2021, Djokovic foi o primeiro da Era Aberta a vencer cada Grand Slam ao menos duas vezes",
+  "resumo": "Reportagem relembra o feito de Novak Djokovic em Roland Garros de 2021: ele se tornou o primeiro homem da Era Aberta a conquistar cada um dos quatro Grand Slams mais de uma vez. O sérvio venceu Rafael Nadal na semifinal e Stefanos Tsitsipas na final, chegando ao 19º título de Grand Slam. Nadal igualou a marca em 2022, e Djokovic completou a terceira volta em 2023.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/historic-feat-novak-djokovic-became-090000087.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T09:00:00Z",
+  "criadoEm": "2026-12-26T21:08:05Z",
+  "idsRobo": [
+   "3a1a055429e1284b"
+  ],
+  "id": "n-3a1a055429e1284b"
+ },
+ {
   "titulo": "Ranking só com pontos de Grand Slam teria Djokovic e um britânico no top 10",
   "resumo": "Um levantamento mostra como ficaria o ranking da ATP se apenas os pontos dos Grand Slams fossem contados. A lista seria bem diferente da atual e teria Novak Djokovic e um tenista britânico entre os dez primeiros.",
   "categoria": "ATP",
@@ -1091,6 +1199,24 @@
    "99998b9c1391ec00"
   ],
   "id": "n-99998b9c1391ec00"
+ },
+ {
+  "titulo": "Os últimos cinco tenistas que venceram Alcaraz em Grand Slams",
+  "resumo": "Um levantamento lista as cinco derrotas mais recentes de Carlos Alcaraz em Grand Slams. Em 2024, ele perdeu para Alexander Zverev nas quartas do Australian Open e para Botic van de Zandschulp na terceira rodada do US Open. Em 2025, caiu diante de Novak Djokovic nas quartas do Australian Open e de Jannik Sinner na final de Wimbledon. A última derrota foi para Ben Shelton, em cinco sets, nas quartas do US Open de 2026.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/last-five-players-defeat-carlos-020000135.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T02:00:00Z",
+  "criadoEm": "2026-12-26T21:08:05Z",
+  "idsRobo": [
+   "3e59c013f2b1f97a"
+  ],
+  "id": "n-3e59c013f2b1f97a"
  },
  {
   "titulo": "Há 79 anos, Jack Kramer fazia sua estreia como profissional em Nova York",
@@ -1183,6 +1309,24 @@
   "id": "n-e586a703be6c2647"
  },
  {
+  "titulo": "Retrospectiva relembra as finais de Grand Slam de Murray antes do primeiro título",
+  "resumo": "Uma retrospectiva repassa todas as finais de Grand Slam que Andy Murray disputou antes de enfim conquistar seu primeiro título desse nível. O texto lembra que, por um tempo, parecia que o britânico encerraria a carreira sem uma grande conquista.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/looking-back-every-grand-slam-000000486.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T00:00:00Z",
+  "criadoEm": "2026-12-26T21:08:05Z",
+  "idsRobo": [
+   "c1b336f4d7c3d587"
+  ],
+  "id": "n-c1b336f4d7c3d587"
+ },
+ {
   "titulo": "Venus Williams conta que cresceu sem comemorar o Natal",
   "resumo": "Venus Williams disse que nunca comemorou o Natal e que, quando criança, ficava triste por não participar das festas. Ela e a irmã Serena foram criadas pelos pais, Richard Williams e Oracene Price, na fé das Testemunhas de Jeová.",
   "categoria": "Outros",
@@ -1253,6 +1397,42 @@
    "8408df641eb9057e"
   ],
   "id": "n-8408df641eb9057e"
+ },
+ {
+  "titulo": "Artigo aponta Rybakina x Sabalenka como a melhor rivalidade do tênis atual",
+  "resumo": "Um artigo publicado no Yahoo Sports defende que o duelo entre Elena Rybakina e Aryna Sabalenka é hoje a melhor rivalidade do tênis. As duas estiveram entre os destaques da temporada 2026 da WTA, ano em que Rybakina ultrapassou Sabalenka na liderança do ranking.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/why-elena-rybakina-vs-aryna-220000678.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-25T22:00:00Z",
+  "criadoEm": "2026-12-26T21:08:05Z",
+  "idsRobo": [
+   "25c739bbc60bbba6"
+  ],
+  "id": "n-25c739bbc60bbba6"
+ },
+ {
+  "titulo": "Reportagem relembra o retrospecto de Rod Laver no Australian Open",
+  "resumo": "Com o Australian Open de 2027 se aproximando, uma reportagem repassa o histórico de Rod Laver no torneio e discute o lugar dele entre os maiores de todos os tempos. O australiano dá nome à Rod Laver Arena, onde o título será disputado.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/rod-laver-australian-open-record-220000150.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-25T22:00:00Z",
+  "criadoEm": "2026-12-26T21:08:05Z",
+  "idsRobo": [
+   "c68a1e626b8b581d"
+  ],
+  "id": "n-c68a1e626b8b581d"
  },
  {
   "titulo": "Veja onde os principais tenistas começam a temporada 2027",
