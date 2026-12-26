@@ -1,5 +1,95 @@
 [
  {
+  "titulo": "Federer é o único tenista entre os 15 esportistas de maior fortuna da história",
+  "resumo": "Com ganhos estimados em US$ 1,67 bilhão, Roger Federer aparece na lista dos dez esportistas com maior fortuna acumulada. A conta inclui a carreira e os negócios após a aposentadoria. O suíço é o único tenista entre os 15 primeiros.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "TenisBrasil",
+    "link": "https://tenisbrasil.uol.com.br/federer-aparece-entre-os-10-esportistas-de-maior-fortuna-na-historia.html",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-26T20:16:59Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "d6679f338ae981aa"
+  ],
+  "id": "n-d6679f338ae981aa"
+ },
+ {
+  "titulo": "Final do The Six entre Sabalenka e Andreeva paga US$ 500 mil à campeã",
+  "resumo": "Aryna Sabalenka e Mirra Andreeva decidem a exibição The Six, na Coreia do Sul, às 2h deste domingo, no horário de Brasília. A campeã recebe US$ 500 mil (cerca de R$ 2,8 milhões) e a vice, US$ 300 mil (cerca de R$ 1,6 milhão). Os valores são brutos, antes dos impostos.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/sabalenka-andreeva-the-six-premio/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-26T20:11:55Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "d62c03ddd3c88276"
+  ],
+  "id": "n-d62c03ddd3c88276"
+ },
+ {
+  "titulo": "Alcaraz faz último treino em Murcia antes de viajar para o Six Kings Slam",
+  "resumo": "Carlos Alcaraz fez neste sábado, em Murcia, seu último treino antes de embarcar para Riad, onde disputa a exibição Six Kings Slam. Ele treinou com Carlos Hernández Mas, 590º do mundo e amigo dos tempos da academia de Juan Carlos Ferrero. Segundo o jornal AS, o técnico Samuel López pediu um treino em quadra rápida coberta na véspera da viagem. O espanhol estreia direto na semifinal.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/alcaraz-faz-ultimo-treino-em-casa-antes-de-embarcar-para-riade/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-26T20:02:02Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "074e577ec55e2e5f"
+  ],
+  "id": "n-074e577ec55e2e5f"
+ },
+ {
+  "titulo": "Técnico diz que jogo de Swiatek estava previsível e trabalha novas variações",
+  "resumo": "Francisco Roig, técnico de Iga Swiatek, avalia que o jogo da polonesa estava previsível demais. A equipe trabalha para abrir mais a quadra com ângulos, curtinhas, slices e subidas à rede. No saque, o foco é a regularidade do lançamento da bola e o ponto de contato, começando pelo segundo serviço.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/francisco-roig-pinpoints-biggest-issue-200000729.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T20:00:00Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "afc8a95c7440f7f6"
+  ],
+  "id": "n-afc8a95c7440f7f6"
+ },
+ {
+  "titulo": "Sabalenka aprova pré-temporada e diz sentir falta de jogar duplas",
+  "resumo": "Depois de vencer Elena Rybakina de virada na exibição The Six, Aryna Sabalenka disse estar satisfeita com o efeito do trabalho de pré-temporada em quadra. Ela contou que às vezes sente falta das duplas, que jogava com frequência. Não há planos de disputar a chave de duplas em Brisbane em 2027, e um retorno à modalidade depende de sua condição física.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/aryna-sabalenka-pre-season-boost-elena-rybakina-win-misses-wta-tour",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T19:15:57Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "9b810f37105888fa"
+  ],
+  "id": "n-9b810f37105888fa"
+ },
+ {
   "titulo": "Swiatek quer temporada mais calma; técnico diz que rivais já não a temem",
   "resumo": "Iga Swiatek disse que, para 2027, quer se concentrar no que precisa melhorar no jogo e deixar tudo mais calmo, sem pensar em resultados. Seu novo técnico, Francisco Roig, afirmou que as rivais já não temem a polonesa como antes e contou uma confissão que ela fez no início da parceria.",
   "categoria": "WTA",
@@ -405,6 +495,24 @@
   "id": "n-6c97ff9771c3a445"
  },
  {
+  "titulo": "Lista ordena as dez finais vencidas por Djokovic no Australian Open",
+  "resumo": "Uma lista publicada pelo Yahoo Sports classifica, da pior para a melhor, as dez finais vencidas por Novak Djokovic no Australian Open. O sérvio é o maior vencedor de finais do torneio e só foi perder uma decisão em Melbourne em janeiro de 2026.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/ranking-novak-djokovic-10-australian-160000434.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T16:00:00Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "3d21d8699bb442e1"
+  ],
+  "id": "n-3d21d8699bb442e1"
+ },
+ {
   "titulo": "Sabalenka vira sobre Rybakina e vai à final da exibição The Six",
   "resumo": "Aryna Sabalenka, 3ª do mundo, venceu a líder do ranking Elena Rybakina por 5/7 6/3 6/4 na semifinal do The Six, exibição em Incheon, na Coreia do Sul, que paga US$ 500 mil à campeã. Foi uma pequena revanche para a bielorrussa, derrotada por Rybakina nas finais do Australian Open e do US Open de 2026. Antes, Sabalenka havia vencido Naomi Osaka com facilidade.",
   "categoria": "WTA",
@@ -661,6 +769,42 @@
   "id": "n-70b55abcef67844e"
  },
  {
+  "titulo": "Ex-técnico de Roddick relembra detalhe doloroso da final de Wimbledon de 2009",
+  "resumo": "O ex-técnico de Andy Roddick voltou a falar, 14 anos depois, de um detalhe doloroso da final de Wimbledon de 2009, perdida para Roger Federer. A partida é considerada por muitos uma das melhores da história do torneio. Foi a terceira vez que os dois se enfrentaram na decisão em Londres.",
+  "categoria": "Grand Slam",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-tough-to-swallow-andy-roddicks-coach-waited-fourteen-years-to-revisit-one-painful-detail-from-roger-federer-final/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T12:09:41Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "e59482ec3c7b7052"
+  ],
+  "id": "n-e59482ec3c7b7052"
+ },
+ {
+  "titulo": "Nishikori aponta ponto fraco de Federer que não via no resto do Big Four",
+  "resumo": "Kei Nishikori, que enfrentou várias vezes os integrantes do Big Four, falou sobre as dificuldades de jogar contra eles. O japonês apontou no jogo de Roger Federer uma fraqueza principal que, segundo ele, os outros três não tinham.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/kei-nishikori-pinpoints-main-weakness-120000356.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T12:00:00Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "11e5836f61ef6000"
+  ],
+  "id": "n-11e5836f61ef6000"
+ },
+ {
   "titulo": "Zhang Zhizhen fica fora do Australian Open após empresário esquecer a inscrição",
   "resumo": "O chinês Zhizhen Zhang, 160º do mundo, não vai disputar o Australian Open de 2027 porque seu empresário esqueceu de fazer a inscrição. O tenista tinha vaga garantida no qualificatório do torneio. Zhang disse publicamente que perdoou o empresário, e o caso chamou a atenção de fãs nas redes sociais.",
   "categoria": "Grand Slam",
@@ -683,6 +827,24 @@
    "330f49312c769947"
   ],
   "id": "n-1059636f916a201b"
+ },
+ {
+  "titulo": "Florianópolis será sede do confronto do Brasil contra a Holanda pela Copa Davis",
+  "resumo": "Florianópolis vai receber o confronto entre Brasil e Holanda pela Copa Davis. A informação é do portal Bom Dia SC.",
+  "categoria": "Brasileiros",
+  "fontes": [
+   {
+    "nome": "Bom Dia SC",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV2FlMFBWci1PXzRjRHVOaGNEdkd3YXltNGdnMVpySEFUYXI5cnM5cUNPMGlzVnM2ak1Mc2xYMG02RnpoYVBKdlFlZVpMUDZfNTI3dUJibXRyS2xZXzdzdjk3cWx5dGQyS2ZxWFp3QlNuR3pEVnVraG00ekVabmMyZFFubEs4MmFVSU5LaHAyVnhzczB1NXpwS3B3?oc=5",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-26T11:54:00Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "2e83edb6afbda2ee"
+  ],
+  "id": "n-2e83edb6afbda2ee"
  },
  {
   "titulo": "Daria Saville volta ao circuito na United Cup nove meses após ser mãe",
@@ -731,6 +893,24 @@
    "1b87487ce5ac30aa"
   ],
   "id": "n-db2b3822de0f9757"
+ },
+ {
+  "titulo": "Alexandra Eala fala de momentos vulneráveis, e Sharapova aponta diferença entre as duas",
+  "resumo": "A filipina Alexandra Eala falou abertamente sobre momentos em que se sentiu muito vulnerável. Maria Sharapova, por sua vez, apontou uma diferença importante entre as duas e disse que há algo que ela própria não consegue fazer.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tennis365",
+    "link": "https://www.tennis365.com/tennis-news/alex-eala-very-vulnerable-moments-maria-sharapova-reveals-difference",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T10:32:56Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "665dcadf4b2467c4"
+  ],
+  "id": "n-665dcadf4b2467c4"
  },
  {
   "titulo": "Jack Draper desiste do Australian Open",
@@ -805,6 +985,60 @@
   "id": "n-422cd3a94b98977e"
  },
  {
+  "titulo": "Pai de jovem tenista critica sistema de recrutamento universitário nos EUA",
+  "resumo": "O pai de um tenista do ensino médio de Nova York criticou o sistema de recrutamento do tênis universitário americano, que considera falho. Segundo a reportagem, quase todas as vagas principais das equipes da primeira divisão são ocupadas por estrangeiros, alguns anos mais velhos e já com passagem pelo circuito profissional.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-how-broken-the-system-is-top-recruits-parent-exposes-american-college-tennis-crisis/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T09:09:12Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "ceacccd507fca14a"
+  ],
+  "id": "n-ceacccd507fca14a"
+ },
+ {
+  "titulo": "Ranking só com pontos de Grand Slam teria Djokovic e um britânico no top 10",
+  "resumo": "Um levantamento mostra como ficaria o ranking da ATP se apenas os pontos dos Grand Slams fossem contados. A lista seria bem diferente da atual e teria Novak Djokovic e um tenista britânico entre os dez primeiros.",
+  "categoria": "ATP",
+  "fontes": [
+   {
+    "nome": "Yahoo Sports",
+    "link": "https://sports.yahoo.com/tennis/articles/atp-rankings-look-only-grand-080000651.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T08:00:00Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "1dea5c238dab7c54"
+  ],
+  "id": "n-1dea5c238dab7c54"
+ },
+ {
+  "titulo": "Como Nadal, Eala evita descontar a frustração na raquete",
+  "resumo": "Conhecida pela calma em quadra, Alexandra Eala segue uma regra rígida: não descontar a frustração no equipamento, nem mesmo nos treinos. É uma postura também associada a Rafael Nadal.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "EssentiallySports",
+    "link": "https://www.essentiallysports.com/tennis-news-even-in-training-alexandra-eala-stays-true-to-rafael-nadals-example-with-one-strict-court-rule/",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T07:51:35Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "4c2a54c8de14748c"
+  ],
+  "id": "n-4c2a54c8de14748c"
+ },
+ {
   "titulo": "Andreeva encerra domínio de Swiatek em sets vencidos por 6-0",
   "resumo": "Mirra Andreeva terminou 2026 com 15 sets vencidos por 6-0, a maior marca da WTA no ano, segundo a OptaAce. Jessica Pegula, Marta Kostyuk e Sorana Cirstea vêm a seguir, com oito cada, e Iga Swiatek somou sete. A polonesa havia liderado essa estatística nas quatro temporadas anteriores.",
   "categoria": "WTA",
@@ -859,6 +1093,24 @@
   "id": "n-99998b9c1391ec00"
  },
  {
+  "titulo": "Há 79 anos, Jack Kramer fazia sua estreia como profissional em Nova York",
+  "resumo": "Em 26 de dezembro de 1947, Jack Kramer, então campeão de Wimbledon e do campeonato dos Estados Unidos, disputou sua primeira partida como profissional. O adversário foi Bobby Riggs. A casa ficou cheia apesar de uma forte nevasca histórica na cidade.",
+  "categoria": "Outros",
+  "fontes": [
+   {
+    "nome": "Tennis Majors",
+    "link": "https://www.tennismajors.com/atp/26-december-1947-on-this-day-jack-kramer-played-his-first-proffesional-match-313607.html",
+    "idioma": "en"
+   }
+  ],
+  "publicadoEm": "2026-12-26T01:45:34Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "c2c4706e39562c95"
+  ],
+  "id": "n-c2c4706e39562c95"
+ },
+ {
   "titulo": "WTA teve 13 campeãs inéditas em 2026, o dobro de 2025",
   "resumo": "Treze tenistas conquistaram o primeiro título da carreira no circuito da WTA em 2026, o dobro do número registrado em 2025, segundo levantamento divulgado nesta sexta-feira.",
   "categoria": "WTA",
@@ -893,6 +1145,24 @@
    "3f38969d9741dc1d"
   ],
   "id": "n-3f38969d9741dc1d"
+ },
+ {
+  "titulo": "Svitolina recebe ataques na internet após publicar fotos no Natal",
+  "resumo": "Elina Svitolina, top 10 do mundo, publicou no dia de Natal uma foto na neve e outra de biquíni, com uma legenda sobre aceitar todas as temperaturas. A postagem da ucraniana recebeu muitos comentários de ódio.",
+  "categoria": "WTA",
+  "fontes": [
+   {
+    "nome": "Tenis News",
+    "link": "https://www.tenisnews.com.br/svitolina-posta-foto-ousada-leva-hate-web/",
+    "idioma": "pt"
+   }
+  ],
+  "publicadoEm": "2026-12-26T00:54:05Z",
+  "criadoEm": "2026-12-26T20:38:14Z",
+  "idsRobo": [
+   "40a43fafc6bce0b4"
+  ],
+  "id": "n-40a43fafc6bce0b4"
  },
  {
   "titulo": "Possível volta de Serena ao Australian Open relembra suas algozes",
