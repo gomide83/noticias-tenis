@@ -1,20 +1,483 @@
 {
- "atualizadoEm": "2026-12-28T21:07:08Z",
+ "atualizadoEm": "2026-12-29T03:41:59Z",
  "totalFontes": 22,
  "fontesComFalha": [
   "L'Équipe"
  ],
  "vistos": {
-  "4d46cb8e1fbaed28": "2026-12-19T01:39:43Z",
   "db02a850970ff73f": "2026-12-20T06:12:30Z",
   "d49071d836781fd8": "2026-12-21T07:12:02Z",
   "7923288209dc1516": "2026-12-23T01:17:34Z",
   "f6b008333e1f738c": "2026-12-25T01:45:57Z",
   "c2c4706e39562c95": "2026-12-26T01:45:34Z",
   "5573ef6dc3046b05": "2026-12-27T05:33:32Z",
-  "c3303f5e4090dfca": "2026-12-28T02:22:11Z"
+  "c3303f5e4090dfca": "2026-12-28T02:22:11Z",
+  "038417805f1fa90d": "2026-12-29T03:41:59Z"
  },
  "noticias": [
+  {
+   "titulo": "December 29, 1958: The day Peru’s Alex Olmedo played for USA in the Davis Cup",
+   "link": "https://www.tennismajors.com/others-news/davis-cup-news/december-29-1958-perus-olmedo-represents-usa-in-davis-cup-313933.html",
+   "fonte": "Tennis Majors",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-29T03:41:59Z",
+   "trecho": "On this day in tennis history, a player from Peru represented the USA in Davis Cup action - and beat the two best players in the world",
+   "id": "038417805f1fa90d",
+   "coletadoEm": "2026-12-29T03:41:59Z",
+   "dataEstimada": true
+  },
+  {
+   "titulo": "Meligeni projeta Alcaraz como Nº 1 até o final de Roland Garros",
+   "link": "https://www.tenisnews.com.br/meligeni-projeta-alcaraz-numero-1-final-roland-garros/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T03:27:03Z",
+   "trecho": "Fernando Meligeni, ex-top 25 e semifinalista de Roland Garros, projetou Carlos Alcaraz como número 1 do mundo até o final de Roland Garros no programa New Balls Please com o tema de previsões para 2027. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! “O Zverev vai ficar até lá (número 1) em Madri […]",
+   "id": "aae831d0c61380e5",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Sabalenka desembarca em Brisbane e busca o tricampeonato",
+   "link": "https://www.tenisnews.com.br/sabalenka-desembarca-brisbane-tricampeonato/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T03:05:09Z",
+   "trecho": "Aryna Sabalenka, número três do mundo e atual bicampeã do torneio WTA 500 de Brisbane, na Austrália, desembarcou, nesta terça-feira pela manhã no horário local chegando cedo para sua disputa da primeira competição na temporada de 2027. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! A tenista veio direto de Incheon, na Coreia […]",
+   "id": "5a10c1f1f1edf3b0",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "AO 1 point Slam 2027: Entry list, rules, players, how to watch, 2026 results",
+   "link": "https://sports.yahoo.com/tennis/articles/ao-1-point-slam-2027-025459665.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-29T02:54:59Z",
+   "trecho": "Tennis' one-point, winner-takes-all shootout is heading back to Melbourne Park next month, and some of the game's biggest names have already signed up",
+   "id": "0456f55e9113e5a6",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic derrota o número um do mundo e chega à final em busca de um prêmio de 6 milhões de dólares.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTJUYXBOMWgzMGJxTHFCSmYtQVlpM3dZcHpka0phY2RISTJqQmNObG5HV0xCWmVrV1otcHk0bkJwV1NKWExoWEk3WlBHSWxhdG83WXdHeUphRHdsNGJpdUZqeGMzcFZhQlVLZGwwUjZIY3dYVERWRUI4VmVIMUlIN1N5dXRPdFVSTGJISHFoVklvbDh5UGN1Tm9FWi1ZMXN1?oc=5",
+   "fonte": "Vietnam.vn",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T02:32:05Z",
+   "trecho": "",
+   "id": "4ae83465eeb0df12",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic: “Por partidas como essa que eu continuo jogando”",
+   "link": "https://tenisbrasil.uol.com.br/djokovic-por-partidas-como-essa-que-eu-continuo-jogando.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T02:08:07Z",
+   "trecho": "Riad (Arábia Saudita) – A vitória sobre Alexander Zverev na semifinal do Six Kings Slam reforçou a motivação de Novak Djokovic para continuar competindo em alto nível. Aos 39 anos, o sérvio afirmou que partidas contra os principais jogadores do circuito estão entre os motivos que o fazem seguir nas quadras. “É fantástico estar novamente […] O post Djokovic: “Por partidas como essa que eu continuo jogando” apareceu primeiro em TenisBrasil .",
+   "id": "e7855724f9971717",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "He is the ATP player who beat Bjorn Borg in his only appearance at the Australian Open",
+   "link": "https://sports.yahoo.com/tennis/articles/atp-player-beat-bjorn-borg-020000259.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-29T02:00:00Z",
+   "trecho": "Bjorn Borg only played the Australian Open once in his entire tennis career. Borg is regarded as one of the greatest tennis players of all...",
+   "id": "2662da2d2a618af0",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Gauff C. vs Vekic D. 04/01/2027 assistir ao vivo, H2H e estatísticas | footboom1.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iU0l2VXRNTlhvalIxTjg5S0V0MGlCNTRRMnR2ZmNGUmRPRjNzSFlFX0x0SVNCbmYxeld6eURoMHRQSWtsMG1rRHVRdTYyRmFQMkstRFZkNDk1d0gweUpZODZhb2ZnOVR1b3lUc1NGQTJSWllYUDhwOTdHa3dicUE?oc=5",
+   "fonte": "Footboom",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T01:14:59Z",
+   "trecho": "",
+   "id": "c8971a5a82a9dc09",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic bate Zverev e vai à final com Musetti",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV0JaNWlOQjRFMTFsWWExamlSbURGcE1zdFF4NzZLelhKd3prWmlpbDFvcEtwSHVOQ0QtUEFma21JNi1IbzdMZlRqZDFSVkJzUVR1NjdGVWhieVRLLWRtWlF2anN2bk5PcHktSzhPMlkybkdqOFJ6NGtmTV90V250dTRZTHRONU40bmdBUEhzUFc?oc=5",
+   "fonte": "diadejogo.pt",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T00:54:14Z",
+   "trecho": "",
+   "id": "5c48aa7e94ee23a6",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Alcaraz e Zverev brigam pelo terceiro lugar no Six Kings Slam. Horário e onde assistir",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeXlvb2NYSWs1RzlBb0RNZXdwWFNJbVljcjZrZ0poSjVDRHFPTEx3U2ZkX3cwYTZQYkJQYkw3LURyTWp5Njd0YlAwRFdSXzBpVk5Va3J4OFlaRXRZdkRCSGdNUFVyUkNXSGhWNmFsVWdpR0lTNk9ZdXpYSFlLTC1VVFZaUTNuckM0a3Vxd2Z3UVZqTGls?oc=5",
+   "fonte": "BrasilTenis",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T00:46:09Z",
+   "trecho": "",
+   "id": "8bda80e9aba3db46",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic enfrenta Musetti na final do Six Kings Slam. Horário e onde assistir",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWHFqbHlkNUxFZDQ2RGItNFBab21pYkZVVENnUkV1OXF4dFByUHA0am1mV2V3LU1wNlduOXcxaldtQXZxY1dTTlpnR01ZTGFmYlFMVlNzQzhqOXBMaWxScGlLRzRvZVNock56UVhqWTNBM2FSWTJVLVg4TDNMOFVNa0Fka3d1RTMwbXpoSGFEV3lFNVJiWGtVSkNFRi1XTXBZeDZibWYzbm1IcTNDWExhVGpZSDkyUQ?oc=5",
+   "fonte": "BrasilTenis",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T00:45:12Z",
+   "trecho": "",
+   "id": "407e95ce63f86e13",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Novak Djokovic enfrenta Lorenzo Musetti na final do 'The Six'",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZEwxVGFEc2xsT2NzY093QlA0WnlxRGM5czRJRmNPcnhqVWZHVjFKLUVscXA1dlQ2MF9tSktLTjJwdThQX0RfcVJ5RnV4QVBfdlUxZUNjdkwtMEJPbmptNy1LSzg0a01oTlpGRkt0M1NLazZaajlhbG5hamI0YVFlQjZ2aW1PMGtnYW56MVNBOHdpVFlkZVNWZWJvZDJVajVMQWg1SWZyUEEyZWfSAaYBQVVfeXFMUGVzbVdOWEZSeWJsR2tSSUFObVNpeml6NVQtTVpiY0hjanpsUFpPekF5V2hSS09nUmFRNy1ZNEw3RXZTVngxM1dXQnphUU9ockttc1Q3NTZ6Rlg1eUtrcndhVUlFR1ZfX2pIMmYxaFZzMEVGRV95T244cHljeGZIcjU1ZzNOaFJrV1VlWndFVGhsT2xVTjdQY0tLT19LRElFaVZJZnVGQQ?oc=5",
+   "fonte": "Record",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T00:45:01Z",
+   "trecho": "",
+   "id": "0acc5815f407fbcd",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic prevê duros desafios para Sinner em recuperação de lesão",
+   "link": "https://www.tenisnews.com.br/djokovic-duros-desafios-sinner-lesao/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T00:37:01Z",
+   "trecho": "O sérvio Novak Djokovic, um dos maiores tenistas de todos os tempos, deu sua opinião sobre a situação que passa o italiano Jannik Sinner, lesionado no joelho e que se recupera de cirurgia. A última partida do número 2 mundial foi em julho. “É um logo tempo fora, quase um ano. Eu não tenho certeza […]",
+   "id": "3adf04bd0f92031f",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic derrota Zverev e segue na disputa pelo prêmio de 6 milhões de dólares no Grand Slam dos Seis Reis.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1R6c2FZSDA1V1R6R19YancyVkZuNEQ3c1d4VExhZzloQjlCMVZtYjJYc1hVMU9ObDJDZTM4ZmR3OWhzQXM5SlJOZEZWcklmUTgzYjV5eDlyek9lZG80TFNOYnFnTWVRNFhUMDFrRWs5SEo1TkUwdWhzd2FpaW8wZ1R5U1Z1cmJaazdUblVONE9tQQ?oc=5",
+   "fonte": "Vietnam.vn",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T00:34:01Z",
+   "trecho": "",
+   "id": "8bf39d0ffdbd735a",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Alcaraz sofreu uma derrota chocante para Musetti, ficando de fora da final do Grand Slam dos Seis Reis.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3lMaGlRNXhQOWRLTXE1OWZMTHlOcTB6OWs5YjRZQzlXZ0JBMlB4Z3Bnc25CVXRLQkJEa1RKeERWaXluYzJGRUgtZzJPVzdacUVMRGV6N1hMdkk0ajNKTTB1Q0VnSndJeDhnS3QwOURqQXAzVWxjUmNGbVJ1Zk8zWWZhbEZaXzJQSnc?oc=5",
+   "fonte": "Vietnam.vn",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T00:34:00Z",
+   "trecho": "",
+   "id": "9dc4cacbbfaababd",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "“Don’t Go Out With That Man” – Venus Williams Shares Dating Advice and Reveals What She Won’t Tolerate in a Partner",
+   "link": "https://www.yahoo.com/lifestyle/family-relationships/articles/don-t-man-venus-williams-001613833.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-29T00:16:13Z",
+   "trecho": "Venus Williams recently shared candid dating advice, warning women against settling for the wrong partner. She also revealed one thing she would never be willing to tolerate in a relationship.",
+   "id": "4f0d2f021149677d",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic bate Zverev e defronta Musetti na final do torneio de exibição The Six",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZS1OREtRMDBsVWNZT0JRREt1RWxFRG15QnR1eDZwVWxWbnBXd210TmtGWHh6UzNBWmhUcGdEVTk1REl6RHpaQTFUQTY0bFMxMmw1bzYxMDJQTlMxNE9jem9vUWhCc25PNzE5OVJ3ZHM1SjNSYXcwaXRVa0pLcFBzbGF4SlRuWHVieG5vTHpWNXExVUE5WncxZ0J0OHZQb2NuRFlIZjdLRjltZ3UwLWdGMlR1aXdHY1dRSlJhRDJzYjAxTVF6aXVn?oc=5",
+   "fonte": "O Jogo",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T00:07:00Z",
+   "trecho": "",
+   "id": "1b109f041a461950",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Alcaraz admite 'preocupação' com joelho após derrota para italiano em Riad",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcUdiRkphN2J3cnBQTWg1alB4c1RRRVl0TWhKU2pjOS03Wk1PemEtdlpsMEp5bnprT3VTSVhRdzNuZEFPNDJQeUZwYnZPaGVyN19JM0dRM0RYVWs1ck1QRENUME9QUUJZandBUmFwU3N4OTlzQlJpNmdCMXJRSlBMVjZxMGhmVHhma1E2bW9ybER4eWlYbTYyX0VfTGpvSVNhclJZX2JJckF2aWs0dEwtakRSUER5cjJLMVNUbnF1cTFVc2lQaHB2cnBsNnVJR3JhNUE?oc=5",
+   "fonte": "UOL",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T00:02:51Z",
+   "trecho": "",
+   "id": "f358115b1a10062b",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Svitolina volta a gerar polêmica em novas declarações",
+   "link": "https://www.tenisnews.com.br/svitolina-volta-gerar-polemica-novas-declaracoes/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-29T00:00:23Z",
+   "trecho": "Seguem os novos capítulos de declarações polêmicas da tenista ucraniana Elina Svitolina. Depois se gerar revolta de grande parte da comunidade do tênis por falas infelizes envolvendo seu ex-marido Gael Monfils e também colegas de circuito, como Aryna Sabalenka – à quem colocou em dúvida se é mulher – e Mirra Andreeva, desta vez Elina […]",
+   "id": "c80ed0cf57660162",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Alexandra Eala vs Iva Jovic could become the best WTA rivalry in 2027",
+   "link": "https://sports.yahoo.com/tennis/articles/alexandra-eala-vs-iva-jovic-000000965.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-29T00:00:00Z",
+   "trecho": "Alexandra Eala and Iva Jovic were among the standout young players in the 2026 WTA season. Both Eala and Jovic broke the WTA top 20...",
+   "id": "6460281530d3443c",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Doubles Grand Slam champion predicts if Carlos Alcaraz and Jannik Sinner would be the best doubles team in the world",
+   "link": "https://sports.yahoo.com/tennis/articles/doubles-grand-slam-champion-predicts-000000343.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-29T00:00:00Z",
+   "trecho": "Marcelo Arevalo has given his verdict on what would happen if Carlos Alcaraz and Jannik Sinner were a doubles team. Arevalo is a three-time Grand...",
+   "id": "1cb0d61170624025",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "‘Odiei o tênis durante os primeiros seis meses de 2026’, confessa Musetti",
+   "link": "https://www.tenisnews.com.br/odiei-tenis-confessa-musetti/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T23:38:29Z",
+   "trecho": "O italiano Lorenzo Musetti deu declarações reveladoras sobre o período em que conviveu com lesões no início da temporada 2026. Nesta segunda-feira, o atual 27 do mundo e ex-top 5 derrotou Carlos Alcaraz na semifinal do Six Kings Slam e enfrentará Novak Djokovic na decisão, na quarta-feira. “Não tirei férias este ano. Passei muito tempo […]",
+   "id": "7721bdfc9716a90e",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic derruba o número um mundial e marca encontro com Musetti na final milionária do Six Kings Slam",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdVF2UF9oQVVPYVZUWGRQd3o2bmNLU0t2elp1amQxM21xbW02dml4bWIza05tcU1yeWxMOGQzYXBwbjdZOEZScDVLdjBib3p1MTBMdVZaVGo3a05sVmgxdndzeERCekxWU0UxOW15YVhHMWVKTEtYRURWUGdZeEVRTE8tY2s4VnMxejJwaVRtRFlZWUcxWDhNSnhXSnEtR29RTktqUTdCMzNaTmVBZEtYbG9lSEZTd2hFWUlTcUVyRVl6blJUOUl5ZENkMFRabjRoYTlTY1JRSU5kREhqM21KZzdVdEpERGJn?oc=5",
+   "fonte": "A Bola",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T23:29:00Z",
+   "trecho": "",
+   "id": "fab9e9f18832fff8",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic vence Zverev e enfrenta Musetti na final do Six Kings Slam",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakowbGhzX3dfWUxSWmxRemxFSzNkZEFtUnFPSUZsaHpzMUdQaWthaEFHc09SNHBMdjlDam05bFZGdHY2SjloekMxZWFwTGFzWVcwTTRFY2w3SzRrSUZYeURJY1c2S0VrYkJhc3p5UDlMS1pTMTk4M0F0UVRuQlI3RlhKSVQ3azhnU181aV8xSlQ2LU1zZ3pRWFhGN1BZYndBX3N5QVdDVnFxQQ?oc=5",
+   "fonte": "BrasilTenis",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T23:25:00Z",
+   "trecho": "",
+   "id": "61a22a7315cced23",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic dá detalhes sobre mudanças em sua raquete",
+   "link": "https://www.tenisnews.com.br/djokovic-detalhes-mudancas-raquete/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T23:17:27Z",
+   "trecho": "Após vencer Alexander Zverev no Six Kings Slam, Novak Djokovic respondeu sobre as alterações realizadas em sua raquete. O veterano que é um dos maiores tenistas de todos os tempos duela com Lorenzo Musetti, na quarta-feira, valendo o título do torneio de exibição realizado na Arábia Saudita. “É a mesma raquete, mas as especificações são […]",
+   "id": "02a47d3d4b94266b",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Zverev segue em branco contra Djokovic, Sinner e Alcaraz em 2026",
+   "link": "https://www.tenisnews.com.br/zverev-fecha-ano-branco-djokovic-sinner-alcaraz/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T22:56:02Z",
+   "trecho": "O alemão Alexander Zverev, número 1 do mundo, aumentou sua marca negativa na temporada quando enfrentou Novak Djokovic, Jannik Sinner e Carlos Alcaraz. Mesmo fechando o ano na liderança e com dois Grand Slams conquistados, o alemão não conseguiu vencer seus três principais concorrentes do circuito. Em um total de nove duelos em 2026 contra […]",
+   "id": "9c63eda5c3f181a6",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Musetti vence Alcaraz pela primeira vez em quadra dura e vai à final do Six Kings Slam",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDdOYlN1ekc2QUQtTDhobU5iMFRJa2dTTWhhYmwtOXRqYVg2aS1vaUw3X2h6SWZINzd6YWMyQWFKak9wV1NYbHpEejMzX2tXU2hRUVhGd05lNnFwZ2t4SFE0TXlLdDNmSldhcXdHSjJQb3BnYXRUY0RTZll5U2dKMXotNTdOV3YwT21WS0FvRm11Tm5Ta0lDbnpXeWEwcGF2Qy1TazJ4RTdCRTNIYjc3cm0zNzNVdUFnejFMRExUVQ?oc=5",
+   "fonte": "LANCE!",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T22:46:15Z",
+   "trecho": "",
+   "id": "613aa31b2c9766ca",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Alcaraz preocupa e admite sentir dores no joelho: «Espero que melhore nos próximos dias»",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcGQxT3NiMXpUME9SbzJyNVBlTC13T2xITGI1b01XVl9NLTlIWUFmRVNqeUZnUWpWb25ES0FFNXdPY1R0TUNiQzExYk5LMF9jcTBzbzBKX1A1VzVyMjVneGV0QlU2ZnhkUFBsdHBkbU11dkdUT25sVjAxWk13UXJEdHREa2hXV0hnQUVDR280RDVXSXpZSGtrN2dKb0pVQWNoeGtZc3daWHJ4MnZY?oc=5",
+   "fonte": "Bola Amarela",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T22:41:15Z",
+   "trecho": "",
+   "id": "eb209d7ed3688411",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic elogia Zverev e brinca sobre longevidade: “Sou um jovem garoto”",
+   "link": "https://tenisbrasil.uol.com.br/djokovic-elogia-zverev-e-brinca-sobre-longevidade-sou-um-jovem-garoto.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T22:37:08Z",
+   "trecho": "Riad (Arábia Saudita) – Novak Djokovic elogiou Alexander Zverev após vencê-lo por 6/3 e 6/4 na semifinal do Six Kings Slam, nesta segunda-feira. Mesmo depois de superar o atual número 1 do mundo, o sérvio fez questão de reconhecer o momento do alemão e afirmou que ele merece ocupar o topo do ranking. “Esse é […] O post Djokovic elogia Zverev e brinca sobre longevidade: “Sou um jovem garoto” apareceu primeiro em TenisBrasil .",
+   "id": "1a235db62cd12d67",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "‘É uma grande vitória, não importa se é exibição’, vibra Djokovic após bater Zverev",
+   "link": "https://www.tenisnews.com.br/grande-vitoria-vibra-djokovic-bater-zverev/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T22:34:44Z",
+   "trecho": "O sérvio Novak Djokovic falou em entrevista após derrotar Alexander Zverev no Six Kings Slam, se garantindo na final do torneio de exibição realizado na Arábia Saudita. O veterano ex-número 1 do mundo bateu o atual líder com uma grande atuação, e irá brigar, na quarta-feira, com Lorenzo Misetti pelo título da competição, valendo a […]",
+   "id": "650af7b99d314bdc",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Alcaraz upset by Musetti as Djokovic takes down Zverev at Six Kings Slam",
+   "link": "https://www.skysports.com/tennis/news/12110/13628194/six-kings-slam-carlos-alcaraz-upset-by-lorenzo-musetti-as-novak-djokovic-takes-down-alexander-zverev",
+   "fonte": "Sky Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-28T22:15:00Z",
+   "trecho": "Carlos Alcaraz suffered an upset defeat by Lorenzo Musetti as Novak Djokovic turned back the clock to take down Alexander Zverev at the Six Kings Slam on Monday.",
+   "id": "94efe6f3145fbd1b",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Alcaraz e Zverev disputam 3º lugar no Six Kings Slam na Quarta-feira. Horário e Onde Assistir!",
+   "link": "https://www.tenisnews.com.br/alcaraz-zverev-3o-lugar-six-kings-slam/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T22:11:03Z",
+   "trecho": "Dois dos principais nomes do tênis na atualidade duelam nesta quarta-feira pelo terceiro lugar do Six Kings Slam, torneio de exibição realizado na Arábia Saudita. Horário e Onde Assistir à decisão entre Djokovic e Musetti Atual número 1 do mundo, Alexander Zverev duela com o terceiro colocado e ex-líder, Carlos Alcaraz, valendo o terceiro lugar […]",
+   "id": "f0bdb17b3bfe2652",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "João Fonseca e Thiago Wild fecham 2026 entre os 100 melhores do mundo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVTBCR3JLUnk1OWdYQjlZYTd1M1dfLVB2ZGw0UEpPWHZzd1FYcnBFR2txX2FhcWl3SXBGakdBYzY5aDlNdWtjNHlsQzU2cEtuTlYxV1E4Zkd1U0pPZXRzeVZvZzVOQVA2MENoWGhiWXhueDhfclk2TVJ6dE1DNlRLaFJDOTdHTC1hbXVnZ2VXMlpMOTZ2VVFaR2U4czlPOVlNUFFCQTlXUW5Xb0tyUFlxWEdIWGEtMFpUZlVZ?oc=5",
+   "fonte": "Galáticos Online",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T22:01:49Z",
+   "trecho": "",
+   "id": "c6e07bd7c0ff2f3a",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Daniil Medvedev responds when asked if he feels like the fourth best player on the ATP Tour right now",
+   "link": "https://sports.yahoo.com/tennis/articles/daniil-medvedev-responds-asked-feels-220000978.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-28T22:00:00Z",
+   "trecho": "Daniil Medvedev is currently the fifth highest ranked player on the ATP Tour. Medvedev had a disappointing season in 2025, dropping to world number 18,...",
+   "id": "0128ee729e392ddc",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Alcaraz demonstra preocupação com joelho e cogita pausas",
+   "link": "https://tenisbrasil.uol.com.br/alcaraz-demonstra-preocupacao-com-joelho-e-cogita-pausas.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T21:54:49Z",
+   "trecho": "Riad (Arábia Saudita) – A condição do joelho direito de Carlos Alcaraz preocupa o espanhol às vésperas da temporada 2027. Após ser eliminado por Lorenzo Musetti na semifinal do Six Kings Slam, nesta segunda-feira, o número 3 do mundo revelou que vem fazendo tratamento na região e não descartou abrir mão de alguns torneios no […] O post Alcaraz demonstra preocupação com joelho e cogita pausas apareceu primeiro em TenisBrasil .",
+   "id": "7ee3081fcc842cf0",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic de alto nível bate Zverev rumo à final do Six Kings Slam",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTFJU2JxR0xaLWlGMXlNdHFTTXRpbXh3SWRUVEtuUzVZYnpFWTRubVFBQkQwWU5zZ3pZeDdYMDhjaWx0SHpTd0toQXFOallmRmhpS0VveVNzS1o1WGVGUEtYdFdWbFVobzE4ZktoX0t2M2lNNDIxbEp3em8wX2dFOV9fWHBQY1hZdk1WZ0c4dExMblFHZHBlcTBQaldnZEtQLWpZ?oc=5",
+   "fonte": "Raquetc",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T21:47:36Z",
+   "trecho": "",
+   "id": "fa2a143cc83c74d6",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Ex-nº 4 do mundo e após superar vários traumas, Dokic anuncia noivado",
+   "link": "https://tenisbrasil.uol.com.br/ex-no-4-do-mundo-e-apos-superar-varios-traumas-dokic-anuncia-noivado.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T21:47:04Z",
+   "trecho": "Melbourne (Austrália) – A australiana Jelena Dokic, ex-número 4 do mundo, está noiva de Yane Veselinov, que trabalha como gerente de operações no setor de hospitalidade em Melbourne. O casal tornou público o relacionamento em julho de 2025, quando Dokic postou uma selfie com seu parceiro. O anúncio foi feito no Instagram, onde o casal […] O post Ex-nº 4 do mundo e após superar vários traumas, Dokic anuncia noivado apareceu primeiro em TenisBrasil .",
+   "id": "a6c7c4bd2d982ea3",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Melo define parceiro e viaja terça para o início da temporada na Oceania",
+   "link": "https://tenisbrasil.uol.com.br/melo-define-parceiro-e-viaja-terca-para-o-inicio-da-temporada-na-oceania.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T21:35:52Z",
+   "trecho": "Belo Horizonte (MG) – O mineiro Marcelo Melo embarca nesta terça-feira (29) para a Oceania, onde dará início à temporada 2027 do circuito mundial. Ele jogará os ATP 250 de Brisbane, na Austrália, e Auckland, na Nova Zelândia, antes de seguir para Melbourne para a disputa do Australian Open, primeiro Grand Slam do ano. O […] O post Melo define parceiro e viaja terça para o início da temporada na Oceania apareceu primeiro em TenisBrasil .",
+   "id": "f65db6e2377d9f96",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Programação de Quarta-feira com a final do Six Kings Slam",
+   "link": "https://www.tenisnews.com.br/programacao-quarta-six-kings-slam/",
+   "fonte": "Tenis News",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T21:21:55Z",
+   "trecho": "Confira a programação de quarta-feira para o Six Kings Slam, torneio de exibição realizado na Arábia Saudita, que terá sua decisão. A transmissão é por conta da NetFlix. Início 13h30 – Carlos Alcaraz (ESP) vs Alexander Zverev (ALE) [DISPUTA 3º]A seguir -Novak Djokovic (SRB) vs Lorenzo Musetti (ITA) [FINAL]",
+   "id": "8d1e9221fbc84f81",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Novak Djokovic Stands Up for Alexander Zverev After Beating Him; Commentator Flags Injury Concern for World No. 1",
+   "link": "https://www.essentiallysports.com/tennis-news-novak-djokovic-stands-up-for-alexander-zverev-after-beating-him-commentator-flags-injury-concern-for-world-no-one/",
+   "fonte": "EssentiallySports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-28T21:16:19Z",
+   "trecho": "Alexander Zverev vs Novak Djokovic had every ingredient of a heavyweight contest. It was one of the best servers on tour against arguably the greatest returner of all time, and the world No. 1 against a 24-time Grand Slam champion. Guess who came out on top? The 39-year-old Serbian. Djokovic defeated Zverev 6-3, 6-4 in […] The post Novak Djokovic Stands Up for Alexander Zverev After Beating Him; Commentator Flags Injury Concern for World No. 1 appeared first on EssentiallySports .",
+   "id": "9149796fc2f0576e",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Fora do Australian Open, Berrettini curte as férias no Rio de Janeiro",
+   "link": "https://tenisbrasil.uol.com.br/fora-do-australian-open-berrettini-curte-as-ferias-no-rio-de-janeiro.html",
+   "fonte": "TenisBrasil",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T21:14:23Z",
+   "trecho": "Rio de Janeiro (RJ) – O italiano Matteo Berrettini aproveitou os dias de descanso no Rio de Janeiro para rever a cidade e curtir alguns de seus pontos turísticos. Fora da disputa do Australian Open por conta de uma lesão, o ex-número 6 do mundo publicou registros de sua passagem pela capital fluminense, que enfrenta […] O post Fora do Australian Open, Berrettini curte as férias no Rio de Janeiro apareceu primeiro em TenisBrasil .",
+   "id": "f8dd942dea7feb76",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic vence Zverev e vai à final do Six Kings Slam",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOekt1ZkRZVUVvaTBqTml0OGptdnFuZDR5S1JDcWpPZnZHQUtYdmkyeDgyUG9jZTExNWJDQ0lNRVo1RHdXXzEzN1I5NGY2aXNTanBaMHJUelFSUGhScUNiZy1MZjBEWXVYZWxGai10OEpGRGJmMDliSVNHN0tDSVRKc3hB?oc=5",
+   "fonte": "SpaceMoney",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T21:07:00Z",
+   "trecho": "",
+   "id": "2bbab40f67169109",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
   {
    "titulo": "Djokovic bate Zverev e Alcaraz perde com Musetti no Six Kings Slam",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHV1MDFkam82UENqUjB3azRFNVVBOWlid0IzQ05DemV2ZHZhTExwSkY4LTJzSDFVMHp1QW9KQVROdGtiY2xqZDdoekNlYXVOTnZreVlGaEJackp4a0NSTGtFa2xZeDJvRmZtYi1UNmF1enpJeE9YMnBXUXdyUjFNQnJZOWpLblBTU0JpS193eE13VE1wOUJ1TE9zOU51dUVUU1p6Sk1xNVlHRElnRjdJ0gGvAUFVX3lxTFBYdXUwMWRqbzZQQ2pSMHdrNEU1VUE5aWJ3QjNDTkN6ZXZkdmFMTHBKRjgtMnNIMVUwenVBb0pBVE50a2JjbGpkN2h6Q2VhdU5Odmt5WUZoQlpySnhrQ1JMa0VrbFl4Mm9GZm1iLVQ2YXV6ekl4T1gycFdRd3JSMU1Cclk5aktuUFNTQmlLX3d4TXdUTXA5QnVMT3M5TnV1RVRTWnpKTXE1WUdESWdGN0k?oc=5",
@@ -25,6 +488,28 @@
    "trecho": "",
    "id": "491f416327d447e5",
    "coletadoEm": "2026-12-28T21:07:08Z"
+  },
+  {
+   "titulo": "The ‘extraordinary scene’ in the locker room after Novak Djokovic beat Rafael Nadal in the 2012 Australian Open final",
+   "link": "https://sports.yahoo.com/tennis/articles/extraordinary-scene-locker-room-novak-210000257.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-28T21:00:00Z",
+   "trecho": "To this day, there hasn’t been a longer Grand Slam singles final than Novak Djokovic’s bout with Rafael Nadal at the Australian Open in 2012,...",
+   "id": "5e302a59d0b79772",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Djokovic bate Zverev e garante vaga na final do Six Kings Slam",
+   "link": "https://ge.globo.com/tenis/noticia/2026/12/28/djokovic-bate-zverev-e-garante-vaga-na-final-do-six-kings-slam.ghtml",
+   "fonte": "ge",
+   "via": "",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T20:58:40Z",
+   "trecho": "Novak Djokovic x Alex de Minaur | Melhores momentos | Final | ATP 500 de Pequim Novak Djokovic está na final da terceira edição do Six Kings Slam. O sérvio venceu o alemão Alexander Zverev, atual número 1 do mundo, por 2 sets a 0, com parciais de 6/3 e 6/4, nesta segunda-feira (28), em Riade, na Arábia Saudita. Na decisão, o ex-líder do ranking terá pela frente o italiano Lorenzo Musetti. A partir do sexto game do primeiro set, Zverev passou a demonstrar incômodo na região lombar e levou a mão à",
+   "id": "4985719874cd5629",
+   "coletadoEm": "2026-12-29T03:41:59Z"
   },
   {
    "titulo": "Djokovic celebra vitória no Six Kings e decreta: ‘Zverev merece muito o Nº1’",
@@ -47,6 +532,17 @@
    "trecho": "",
    "id": "c8d9b82256af4783",
    "coletadoEm": "2026-12-28T21:07:08Z"
+  },
+  {
+   "titulo": "Novak Djokovic sends warning to rivals with Six Kings Slam win as Zverev makes unusual request after injury scare",
+   "link": "https://www.tennis365.com/tennis-news/novak-djokovic-warning-rivals-six-kings-slam-win-zverev-unusual-request-injury-scare",
+   "fonte": "Tennis365",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-28T20:49:50Z",
+   "trecho": "\"It's paying off.\" The post Novak Djokovic sends warning to rivals with Six Kings Slam win as Zverev makes unusual request after injury scare appeared first on Tennis365 .",
+   "id": "8740fddd179230be",
+   "coletadoEm": "2026-12-29T03:41:59Z"
   },
   {
    "titulo": "Djokovic supera Zverev e encara Musetti na final do Six Kings Slam",
@@ -102,6 +598,39 @@
    "trecho": "Novak Djokovic começou com tudo no Six Kings Slam, torneio de exibição preparatório para a temporada de 2027. A competição dá US$ 6 milhões ao campeão e uma raquete de ouro avaliada em US$ 250 mil. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! O número 12 do mundo e vencedor de 24 […]",
    "id": "35b6ba4f19d00edb",
    "coletadoEm": "2026-12-28T21:07:08Z"
+  },
+  {
+   "titulo": "Djokovic dá grandes indicações e despacha Zverev rumo à final do Six Kings Slam",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd3ZnVGFyU3lGazg1dm5LYlhMZ2ZJUHNtZjAta3dRZjZxWFJqOUpVRXoxOEIwVndyUHZnbkdONlFVeXNaUXlua2hpUGFCSzl2elhoaHdGankyYW5MR2RIc0dibmRJdVZDNnU0cWpJekpxOVE0dDBGclJLMkp6S3hHbGlpRl9YVHVhUFRseTRxRkEyVkw0QnBxc0Fod2VHaFVkYnluUg?oc=5",
+   "fonte": "Bola Amarela",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T20:23:34Z",
+   "trecho": "",
+   "id": "d83559567bcd85e8",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Musetti surpreende e derrota Alcaraz a caminho da final do Six Kings Slam",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlMxTGNkeUk3TVdLV3I5RURiZTlnTkNIXzFzTUJ5SmM0elY3RGxfd1pST2ltTHJpQXlBaVFEYV9BM0ZHbGFuYjlXakRHUExhQXJ4eEtPQTlQb0tpV0toZE9XVl9ZQW5LLVNMLXVXVkVLSlEtUkFnLVRnbHZFWWZKTXNDc0xIdVFBejNjOWpaMWZjUFloanc0N0NwUk0?oc=5",
+   "fonte": "Bola Amarela",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T20:23:34Z",
+   "trecho": "",
+   "id": "7d86710fb12cb693",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
+   "titulo": "Medvedev: «Era mais difícil ganhar um Grand Slam na época do Big Three do que agora»",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV2FLdDFQMGcwQVFqdFVHbTZKUE9BYy1zQ3FIc1praTdiQzlmaXc3NlRYVDhCWVlxWTFvWjRreEU0S1JEem9TWWpiY3hyTkN4ZUczek9sZzBSakRUMDFSNU1JbWZ3SkUzczlxX3RXMmpydnFEdkpZTWM5SzZjaGZlcGY3aXZ5VVIxanZlQzBPZkY4elg0MEcxTmQ4T3h0Vm5WcmtfWkhvNA?oc=5",
+   "fonte": "Bola Amarela",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T20:23:34Z",
+   "trecho": "",
+   "id": "c605b40bf13987c0",
+   "coletadoEm": "2026-12-29T03:41:59Z"
   },
   {
    "titulo": "Greg Rusedski gives his verdict on James Trotman becoming Great Britain’s Davis Cup captain after he misses out",
@@ -390,6 +919,17 @@
    "coletadoEm": "2026-12-28T21:07:08Z"
   },
   {
+   "titulo": "Novak Djokovic’s Surprise Career Move at Six Kings Slam Signals He’s Not Done Chasing No. 25",
+   "link": "https://sports.yahoo.com/tennis/articles/novak-djokovic-surprise-career-move-181833737.html",
+   "fonte": "Yahoo Sports",
+   "via": "",
+   "idioma": "en",
+   "publicadoEm": "2026-12-28T18:18:33Z",
+   "trecho": "Novak Djokovic made a quiet, unannounced change to his camp at the Six Kings Slam ahead of his Alexander Zverev clash and 2027 Australian Open push.",
+   "id": "b0903d97947cbc9c",
+   "coletadoEm": "2026-12-29T03:41:59Z"
+  },
+  {
    "titulo": "João Fonseca e Thiago Wild colocam Brasil no top 100 do tênis mundial",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFZzTlplNUJ1OHVvTGhiVndUSVNJUXBnbjZLaTVvODl5OC1PQURBUGxWMl95VWtKMUpNVnBVS01BMzdfRzRJOExtVjBNYlg0aUtFaW5kNm5kVVNpTkV6Q0FFMFl4Q09QcGhRV2ZSU18wVUtpaDRuaWVLLTJ3d0JyV1o2clp5V3JISDM1YTgtSkN1ekZhdTR3MWpsMVBRWDJRUGc?oc=5",
    "fonte": "deolhonacidade.net",
@@ -432,6 +972,17 @@
    "trecho": "Alexander Zverev has taken advantage of Jannik Sinner’s absence on the ATP Tour. Zverev lost to Sinner in the Wimbledon final in July, which was...",
    "id": "5ff8c33d297b52b8",
    "coletadoEm": "2026-12-28T21:07:08Z"
+  },
+  {
+   "titulo": "Benneteau não se empolga com Fils: «Não considero que seja um candidato a vencer um Grand Slam em 2027»",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2hvcWlvLVo3MVktT3NvaG0zTE9nbjNMZHVLSFRVejRVMkY4NXd4WkdCU0o4Q0FVSGtUQWxWVVNya21NVENUSkZvU0xuTUpzUGZiWkxoMWt0QzNLclVZN0lpdjBGR09DRjdTYnl3d3pGbHR1bWtaclhDM09uU29BemxQQVBieThBSUFuN29BdDRNUlNDbDU0ZnI4Wi1oYnRDZmlRbm1DcDJrb2tmZC1QcHliZU5vUWNScER0ckFmQU8?oc=5",
+   "fonte": "Bola Amarela",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T17:53:34Z",
+   "trecho": "",
+   "id": "c7c79b5c5e42d909",
+   "coletadoEm": "2026-12-29T03:41:59Z"
   },
   {
    "titulo": "Novak Djokovic x Alexander Zverev hoje não antes das 15h: onde assistir ao vivo à semifinal do Six Kings Slam",
@@ -531,6 +1082,17 @@
    "trecho": "Ex-número 1 do mundo e atual 5º colocado, o russo Daniil Medvedev fez um comparativo do cenário atual do circuito em relação à década anterior, dominada pelo chamado Big 3 – Novak Djokovic, Roger Federer e Rafael Nadal. “É muito difícil dizer, porque, quando o Big 3 e Murray estavam saudáveis, provavelmente era mais complicado […]",
    "id": "671c88a5d2e30286",
    "coletadoEm": "2026-12-28T21:07:08Z"
+  },
+  {
+   "titulo": "Djokovic x Zverev hoje: horário e onde assistir ao Six Kings Slam",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc2N1RndKTGY2bEszZkpvRjQyQnNmNkxISFllTUNXTWppcE15T0VOdEpycHBlU1k3ZG5qaXFRVkdKb3pMejlBOXoxekJPU01Od3B3VzZJbTRFdjdabVE4c3JVdWlYUzlPR19JMEZ0Y0F2elJJMWxDVm9id3JmQ3dGSUJVR3JpeXdKTGNYTE9aVmxRV3gtR0poYzR3N2xyVkFhd3gtT0Vn?oc=5",
+   "fonte": "Mix Vale",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T16:52:52Z",
+   "trecho": "",
+   "id": "264559358c734b32",
+   "coletadoEm": "2026-12-29T03:41:59Z"
   },
   {
    "titulo": "Djokovic recupera Marco Panichi para reforçar a preparação física em 2027",
@@ -729,6 +1291,17 @@
    "trecho": "Serena Williams ultimately topped the Open Era list for the most Grand Slam women’s singles titles. Williams, who made an astonishing return to tennis this...",
    "id": "da5ff470f37a6976",
    "coletadoEm": "2026-12-28T21:07:08Z"
+  },
+  {
+   "titulo": "Six Kings Slam: Djokovic defronta Musetti na final",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXVnbDRzTFA2SWZ1TkRoS2hKTEthWnptQ09kaS0wTkhSZXdzQUVfM0pNZHp1LUctb1Jmam0tZHZjNVJKMUhtenY0ZzhfY3o5bnRDaUdJLTN3bUhkeWpvYzAzUmpMSFc0eC11eUhCaWpPb0ZzNDJvNmtNQ0VPemw3S18yaHhSRHEydFNuWTZOYU92Zw?oc=5",
+   "fonte": "Sport TV",
+   "via": "Google Notícias",
+   "idioma": "pt",
+   "publicadoEm": "2026-12-28T14:49:00Z",
+   "trecho": "",
+   "id": "6b1df7b375d1ce39",
+   "coletadoEm": "2026-12-29T03:41:59Z"
   },
   {
    "titulo": "Zverev supera marca de Ferrero e Newcombe como Nº1 e se aproxima de Becker",
@@ -4427,260 +5000,6 @@
    "trecho": "Iga Swiatek and Mirra Andreeva are also in action at The Six in South Korea. Get the full schedule, TV channels, and live stream details.",
    "id": "a6164439b0430047",
    "coletadoEm": "2026-12-26T08:34:27Z"
-  },
-  {
-   "titulo": "Mischa Zverev diz que críticas públicas ao irmão não afetam a equipe",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdW1MeENJOC1samRKT09PaWFUNXJ5TElEMnJQdlBFSkJJRllDN0J4NVpFbEl3cFJZRkxjYmEweXFsTE9iVmMyRFJnSEU3aFk3SGRFandHcEgzVXllZlBycTVIQVRDMkpHMS16MWxueGlnaTlqWUlIRFpsd0ZhWC0xZl9MZEZtd3N5TUR6NTZaQUNjbWhSQ09BZFZ0NkljWGc?oc=5",
-   "fonte": "Jornal Diário do Povo",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-26T03:04:00Z",
-   "trecho": "",
-   "id": "83e3cd39e113d5ba",
-   "coletadoEm": "2026-12-26T08:34:27Z"
-  },
-  {
-   "titulo": "The last five players to defeat Carlos Alcaraz at a Grand Slam ahead of the 2027 Australian Open",
-   "link": "https://sports.yahoo.com/tennis/articles/last-five-players-defeat-carlos-020000135.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-26T02:00:00Z",
-   "trecho": "Carlos Alcaraz has become an almost unstoppable force on the Grand Slam stage in recent years. The Spaniard has collected seven Grand Slam titles since...",
-   "id": "3e59c013f2b1f97a",
-   "coletadoEm": "2026-12-26T08:34:27Z"
-  },
-  {
-   "titulo": "December 26, 1947: The day reigning Wimbledon and US Nationals champ Jack Kramer played his first professional match",
-   "link": "https://www.tennismajors.com/atp/26-december-1947-on-this-day-jack-kramer-played-his-first-proffesional-match-313607.html",
-   "fonte": "Tennis Majors",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-26T01:45:34Z",
-   "trecho": "Every day, Tennis Majors goes back in time to look back on a significant event for the tennis world. On December 26, 1947, Jack Kramer, facing Bobby Riggs, played his first professional match in front of a packed house despite the worst snowstorm that hit New York City",
-   "id": "c2c4706e39562c95",
-   "coletadoEm": "2026-12-26T01:45:34Z",
-   "dataEstimada": true
-  },
-  {
-   "titulo": "WTA 2026: 13 tenistas conquistam o primeiro título, o dobro de 2025",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MRjdtenRvNUVxTGVTVVNyOFdaNnM0OEdfUnN1WHBVRXZsQUZMV200V2pvaExKM1VPcDZEWko5ZkxlMDV1SXhsREJjNlNBUm8?oc=5",
-   "fonte": "懂球帝",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-26T01:40:15Z",
-   "trecho": "",
-   "id": "bcc85ffbd0423022",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Wilander diz que Alcaraz tem chances de ser o melhor da história",
-   "link": "https://www.tenisnews.com.br/wilander-diz-que-alcaraz-tem-chances-melhor-historia/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-26T01:12:21Z",
-   "trecho": "Ex-número 1 do mundo, o sueco Mats Wilander afirmou que Carlos Alcaraz tem chances de virar o melhor tenista da história. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! “Algo que aprendi sobre Carlos é que ele aproveita a vida. Ele não é apenas um tenista. Ele curte a vida fora das quadras, […]",
-   "id": "3f38969d9741dc1d",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "João Fonseca muda planos e desfalca torneio na Austrália",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWFlER2tVNlFoci1XX1lwOEFZZXJRX2JBRnB4bFF3ZWpSRVduMks4eTRoTjcxRXEyTkozNFd5Y2k3VXdyQVlDdmZwMTFfbXFROU5pSkNOVmx1RlhZR1NTUTJJRlMwSDJMaWhrUFVMSDBXa2tvcWlQTE9mR2o1d0JZOEdwQTd4QzVPQktiVktCQU5VMzFCWjhVRnFDWWxoblhBQ2lEYnQyTzBjZw?oc=5",
-   "fonte": "Galáticos Online",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-26T01:07:58Z",
-   "trecho": "",
-   "id": "71f4377a23c236a3",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Svitolina posta foto ousada e leva hate na web",
-   "link": "https://www.tenisnews.com.br/svitolina-posta-foto-ousada-leva-hate-web/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-26T00:54:05Z",
-   "trecho": "Elina Svitolina, top 10 do mundo, fez uma postagem em pleno dia de Natal com duas fotos sendo uma na neve e outra sensual de bíquini curto com a frase: “Aceitando todas as temperaturas”. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! Só que a postagem levou muitos hates dos internautas já bastante […]",
-   "id": "40a43fafc6bce0b4",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Sabalenka passa Natal e dança com suas rivais Rybakina, Osaka, Andreeva e Swiatek",
-   "link": "https://www.tenisnews.com.br/sabalenka-passa-natal-danca-rivais-rybakina-osaka-andreeva-swiatek/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-26T00:19:59Z",
-   "trecho": "Rivais em quadra, mas com um bom relacionamento fora. Pelo menos para este momento de Natal. Aryna Sabalenka postou foto com as demais tenistas do The Six, na Coreia do Sul, celebrando a data especial. Ela aparece com suas rivais Elena Rybakina, que lhe tomou o topo do ranking em setembor, Mirra Andreeva, que lhe […]",
-   "id": "db2b3822de0f9757",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Looking back at every Grand Slam final Andy Murray played before he finally won a major title",
-   "link": "https://sports.yahoo.com/tennis/articles/looking-back-every-grand-slam-000000486.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-26T00:00:00Z",
-   "trecho": "It felt for a while as though Andy Murray would ultimately finish his career as another nearly man in British tennis. With the nation’s drought...",
-   "id": "c1b336f4d7c3d587",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "The 13 players who have beaten Serena Williams at the Australian Open previously ahead of her potential return",
-   "link": "https://sports.yahoo.com/tennis/articles/13-players-beaten-serena-williams-000000055.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-26T00:00:00Z",
-   "trecho": "Serena Williams has enjoyed some of her greatest career successes at the Australian Open. Williams is a seven-time Australian Open singles champion, which is the...",
-   "id": "e586a703be6c2647",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "“I Have Never Celebrated Christmas” – Venus Williams Opens Up About Feeling “Sad” as a Child During the Holiday Season",
-   "link": "https://www.yahoo.com/lifestyle/family-relationships/articles/never-celebrated-christmas-venus-williams-233624055.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-25T23:36:24Z",
-   "trecho": "Venus Williams recently spoke about growing up without Christmas celebrations, describing how she felt sad about missing out on the festivities as a child. The tennis legend and her younger sister, Serena Williams, were raised in the Jehovah’s Witness faith by their parents, Richard Williams and Oracene Price.",
-   "id": "99d3f21c86ce4cb6",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Fora de Brisbane, João Fonseca tem três semanas para tentar estrear no Australian Open",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWhIS2lpTk0wRWxNRld0WHpPSzBGSHVBbmRvZTRpY1kzQTd1UzNYMFg3YlBRb0dEQnE1Vnl2c2lfdWdnaXBvWDEwbVY4cEM1ZkFSU0dKZWRBT1ExX2l1ZDZObFBHNEVqMG4wSWNDOXJRLUhlS2l0OHVjNW1hWXZKVUFzZHMzLWM3LU5rbHVWYTFlVEp3YlRKTWNnQk5oT2JsNUJQbTFzSHRwVTVpUE9j?oc=5",
-   "fonte": "Site GLP4",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-25T23:31:17Z",
-   "trecho": "",
-   "id": "65e95a7c6dbab5ff",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Rybakina é eleita atleta do ano no Cazaquistão após temporada histórica",
-   "link": "https://tenisbrasil.uol.com.br/rybakina-e-eleita-atleta-do-ano-no-cazaquistao-apos-temporada-historica.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-25T23:05:22Z",
-   "trecho": "Astana (Cazaquistão) – A temporada de 2026 rendeu mais um reconhecimento importante para Elena Rybakina. A tenista foi eleita Atleta do Ano do Cazaquistão no prêmio Uzdik-2026, organizado pelo Ministério do Turismo e dos Esportes do país. A cerimônia também homenageou outros nomes do esporte nacional. Rybakina recebeu a premiação ao lado do patinador artístico […] O post Rybakina é eleita atleta do ano no Cazaquistão após temporada histórica apareceu primeiro em TenisBrasil .",
-   "id": "531bbc6a94097e25",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Australian Open 2027 terá dez primeiros do tênis em cadeira de rodas",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOVFKSUs5Y0gwZFU2enRYZHB6UHRMdDNkVHdVYkE5UEFJZnBPclpIRzZkcXljRjF1ZzZnQ3FxUFlVTGNQbXBFMzA4YV9JUDRZQUprQVdUZUV0MWdSM0ZWNXFkczNPWDlBd3NzMWF4LXh0NWQ0OW9tYnBUTmQ5N0QwMjZkb0VTaG5wR2Q5ckU3M2RHcUxNWEViNFRvV0gzTmdmMnhqUjBPV3NrMGZiYWpndFoyNU9PVDFBOUE?oc=5",
-   "fonte": "Jornal Diário do Povo",
-   "via": "Google Notícias",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-25T23:04:00Z",
-   "trecho": "",
-   "id": "7e96b428c11281db",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Mischa defende equipe de Zverev e comenta críticas: “Não nos afetam”",
-   "link": "https://tenisbrasil.uol.com.br/mischa-defende-equipe-de-zverev-e-comenta-criticas-nao-nos-afetam.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-25T22:55:48Z",
-   "trecho": "Hamburgo (Alemanha) – A temporada de 2026 foi histórica para Alexander Zverev. Com títulos em Roland Garros e no US Open, o alemão também encerrou o ano na liderança do ranking mundial, tornando-se o primeiro tenista do país a alcançar o topo da lista desde Boris Becker. Em entrevista exclusiva ao Eurosport alemão, seu irmão […] O post Mischa defende equipe de Zverev e comenta críticas: “Não nos afetam” apareceu primeiro em TenisBrasil .",
-   "id": "56e8887364c771a7",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "A temporada 2027 pode ser ainda melhor para Thiago Wild",
-   "link": "https://www.tenisnews.com.br/a-temporada-2027-pode-ser-ainda-melhor-para-thiago-wild/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-25T22:31:06Z",
-   "trecho": "Enquanto a temporada 2027 começa turbulenta, com desistência, lesão, problemas da ordem mental e dúvidas para João Fonseca de como pode render e até mesmo em qual torneio começar, vejo a nova temporada chegar com boas perspectivas para Thiago Wild. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! O ano de 2026 foi […]",
-   "id": "8e50e214a97e9636",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "“I will miss Australia”: Draper delays his comeback and will miss a fifth Grand Slam in a row",
-   "link": "https://www.tennismajors.com/atp/i-will-miss-australia-draper-delays-his-comeback-and-will-miss-a-fifth-grand-slam-in-a-row-868516.html",
-   "fonte": "Tennis Majors",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-25T22:08:12Z",
-   "trecho": "Out since August with a bone bruise in his left arm and now ranked No. 159, the 2025 Indian Wells champion was due to play qualifying in Melbourne. He will instead start his season in Europe in mid-to-late January, and insists he has not suffered a setback.",
-   "id": "52f386af4be6fb0e",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "“My knee still isn’t at 100%”: Fonseca pulls out of Brisbane to protect his Australian Open chances",
-   "link": "https://www.tennismajors.com/atp/my-knee-still-isnt-at-100-fonseca-pulls-out-of-brisbane-to-protect-his-australian-open-chances-868517.html",
-   "fonte": "Tennis Majors",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-25T22:05:54Z",
-   "trecho": "Out since the Davis Cup in September, the 20-year-old Brazilian will not play the season-opening event in Brisbane (January 3-10). He says his left knee still limits his movement on court, and is aiming to be fit for Melbourne, where the main draw starts on January 17.",
-   "id": "1c4cedd494cb5ab8",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "‘Li coisas absurdas sobre o Sinner’, diz ex-top 20",
-   "link": "https://www.tenisnews.com.br/li-coisas-absurdas-sobre-sinner-diz-ex-top-20/",
-   "fonte": "Tenis News",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-25T22:04:47Z",
-   "trecho": "Omar Camporese, ex-tenista italiano que foi 18 do mundo, apontou o que, na sua visão , são previsões absurdas sobre a volta de Jannik Sinner. -> Clique Aqui e ENTRE em nosso canal do Whatsapp! Em entrevista ao ‘OA Sport’, Camporese contestou aqueles que afirmam que Jannik poderia perder praticamente toda a temporada de 2027, […]",
-   "id": "8408df641eb9057e",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Why Elena Rybakina vs Aryna Sabalenka is clearly the best rivalry in tennis right now",
-   "link": "https://sports.yahoo.com/tennis/articles/why-elena-rybakina-vs-aryna-220000678.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-25T22:00:00Z",
-   "trecho": "Elena Rybakina and Aryna Sabalenka were among the standout players in the 2026 WTA Tour season. Rybakina overtook Sabalenka as world number one during the...",
-   "id": "25c739bbc60bbba6",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Rod Laver’s Australian Open record in full and where he ranks among all-time greats",
-   "link": "https://sports.yahoo.com/tennis/articles/rod-laver-australian-open-record-220000150.html",
-   "fonte": "Yahoo Sports",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-25T22:00:00Z",
-   "trecho": "The 2027 Australian Open is right around the corner, where players will battle it out for the title on Rod Laver Arena. Rod Laver, the...",
-   "id": "c68a1e626b8b581d",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "“I still haven’t had full night sleeps”: Saville returns for Australia at the United Cup, nine months after giving birth",
-   "link": "https://www.tennismajors.com/wta-tour-news/i-still-havent-had-full-night-sleeps-saville-returns-for-australia-at-the-united-cup-nine-months-after-giving-birth-868512.html",
-   "fonte": "Tennis Majors",
-   "via": "",
-   "idioma": "en",
-   "publicadoEm": "2026-12-25T21:58:16Z",
-   "trecho": "The former world No. 20, who had her first child in March, is named in Team Australia's six-player squad for the United Cup in Sydney. It will be her first appearance for her country since the Paris 2024 Olympics, with Great Britain and France waiting in the group.",
-   "id": "7dcc38581a8018c7",
-   "coletadoEm": "2026-12-26T01:45:34Z"
-  },
-  {
-   "titulo": "Veja onde os 20 melhores da ATP e WTA vão iniciar a temporada 2027",
-   "link": "https://tenisbrasil.uol.com.br/veja-onde-os-20-melhores-da-atp-e-wta-vao-iniciar-a-temporada-2027.html",
-   "fonte": "TenisBrasil",
-   "via": "",
-   "idioma": "pt",
-   "publicadoEm": "2026-12-25T21:33:47Z",
-   "trecho": "Melbourne (Austrália) – O calendário do tênis mundial começa movimentado em janeiro de 2027, com a disputa dos primeiros torneios da temporada e a realização do Australian Open, primeiro Grand Slam do ano. Antes de viajar para Melbourne, os principais jogadores e jogadoras do circuito terão diferentes opções de preparação, com competições na Austrália e […] O post Veja onde os 20 melhores da ATP e WTA vão iniciar a temporada 2027 apareceu primeiro em TenisBrasil .",
-   "id": "8014b1a4f815010e",
-   "coletadoEm": "2026-12-25T21:35:02Z"
   }
  ]
 }
